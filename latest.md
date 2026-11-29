@@ -1,18 +1,18 @@
 ---
-title: "2026年11月28日 - TZ日报"
-date: 2026-11-28T22:05:22.773Z
+title: "2026年11月29日 - TZ日报"
+date: 2026-11-29T03:32:28.469Z
 draft: false
 ---
 
-# 2026年11月28日 - TZ日报
+# 2026年11月29日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/11/28 22:05:22
+> 📊 今日汇总 36 条 · 🕐 2026/11/29 03:32:28
 
 ---
 
 ## 📊 今日概览
 
-- **产品更新**: 10 条
+- **产品更新**: 8 条
 - **前沿研究**: 8 条
 - **行业展望**: 8 条
 - **GitHub热门**: 4 条
@@ -25,7 +25,7 @@ draft: false
 ### TechCrunch AI Products
 **[Anthropic否认Claude被“训练来破坏工作”](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**
 
-**Anthropic** 一直在努力应对针对该公司聊天机器人 **Claude** 的指控，即该机器人正在破坏某些类型的工作。
+**Anthropic** 一直在努力应对针对该公司聊天机器人 **Claude** 正在破坏某些类型工作的指控。
 
 📅 Sat, 28 Nov 2026 20:45:00 +0000
 
@@ -43,7 +43,7 @@ draft: false
 ### TechCrunch AI Products
 **[英伟达暂停向东南亚出货芯片](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)**
 
-英伟达已告知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚出货服务器，因为该公司加大了力度，以阻止人工智能芯片进入中国。
+英伟达已告知制造合作伙伴暂停向马来西亚、新加坡、泰国和印度尼西亚出货服务器，因为该公司正加紧努力，以防止人工智能芯片流入中国。
 
 📅 Thu, 26 Nov 2026 20:03:54 +0000
 
@@ -52,25 +52,16 @@ draft: false
 ### TechCrunch AI Products
 **[《侠盗猎车手6》证明了效率为何不是一种美德](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)**
 
-在**Anthropic**进入公开市场的同一天，一款精心打造的人工智能视频游戏成为了有史以来最成功的娱乐产品之一。
+在**Anthropic**进入公开市场的同一天，一款精心打造的人工智能视频游戏成为了有史以来最成功的娱乐产品**发布**之一。
 
 📅 Thu, 26 Nov 2026 16:00:00 +0000
 
 ---
 
-### TechCrunch AI Products
-**[标普考虑因治理和“关键人物”风险而下调英伟达的信用评级](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)**
-
-该信用评级机构可能会将英伟达的信用评级下调至AA-，即第四高评级。
-
-📅 Wed, 25 Nov 2026 22:44:32 +0000
-
----
-
 ### Hugging Face
-**[将 Trainium3 带上轨道：使用 LTX-2.5 生成视频](https://huggingface.co/blog/video-trainium3)**
+**[将 Trainium3 带上正轨：使用 LTX-2.5 生成视频](https://huggingface.co/blog/video-trainium3)**
 
-将 Trainium3 带上轨道：使用 LTX-2.5 生成视频
+将 Trainium3 带上正轨：使用 LTX-2.5 生成视频
 
 📅 Fri, 27 Nov 2026 00:00:00 GMT
 
@@ -86,27 +77,18 @@ draft: false
 ---
 
 ### Hugging Face
-**[基于Nemotron 3.5 Parse：开放数据、微调和更快的推理](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)**
+**[基于Nemotron 3.5 Parse：开放数据、微调和更快推理](https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin)**
 
-基于Nemotron 3.5 Parse：开放数据、微调和更快的推理
+基于Nemotron 3.5 Parse：开放数据、微调和更快推理
 
 📅 Thu, 26 Nov 2026 05:05:36 GMT
-
----
-
-### Hugging Face
-**[群、群组、团伙：如何构建、训练和评估多智能体系统](https://huggingface.co/blog/training-swarms)**
-
-群、群组、团伙：如何构建、训练和评估多智能体系统
-
-📅 Thu, 26 Nov 2026 00:00:00 GMT
 
 ---
 
 ### TechCrunch AI Products
 **[Sakana AI的首席执行官表示，其自主研发的模型不仅仅关系到日本的国家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)**
 
-Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力。
+Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。
 
 📅 Sat, 28 Nov 2026 14:00:00 +0000
 
@@ -117,9 +99,9 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 ### Science AI
 **[奇异的“拓扑”导线越细导电性越好](https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get)**
 
-新型导体有朝一日或许能够通过在缩小尺寸后更快地输送电子，从而实现更小型的计算机芯片
+新型导体有一天可能通过在缩小尺寸时更快地输送电子，从而实现更小型的计算机芯片。
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
@@ -128,7 +110,7 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 
 巴西的大规模试验证实了沃尔巴克氏菌在阻止多种蚊媒病毒传播方面的作用
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
@@ -137,34 +119,34 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 
 随着39米望远镜即将完工，欧洲南方天文台正在评估下一代仪器的投标。
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
 ### Science AI
-**[欧洲最早的农民会为死者供奉牛奶](https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead)**
+**[欧洲最早的农民会向死者供奉牛奶](https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead)**
 
-带凹坑的陶碗表明，5300年前人们更喜欢用乳制品而不是酒来祭祀。
+有凹坑的陶碗表明，5300年前人们更喜欢用乳制品而不是酒来祭祀。
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
 ### Science AI
 **[人类撞击小行星时，留下了体育场大小的陨石坑](https://www.science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater)**
 
-欧洲“赫拉”号航天器勘察了2022年美国宇航局一次关键行星防御试验留下的破坏
+欧洲“赫拉”号航天器勘察了2022年美国宇航局一次关键行星防御试验留下的破坏情况
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
 ### Science AI
 **[“极度恐惧”：尽管有完备的书面记录，科学家仍被移民和海关执法局逮捕](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)**
 
-不切实际的签证办理时间表和延误让刘荻陷入困境，也可能让其他在国内旅行且拥有合法身份的学者陷入困境。
+不切实际的签证办理时间表和延误让刘荻陷入困境，也可能让其他在国内旅行且具有合法身份的学者陷入困境。
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
@@ -173,29 +155,29 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 
 如果再多一点韧性、灵活性和独立性，这些微型机器就能在从间谍活动到搜救等各个领域发挥作用。
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
 ### Science AI
-**[科学家们争相追踪美国陆军计划爆破产生的铅羽流](https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast)**
+**[科学家们争相追踪美国陆军计划爆破产生的铅烟羽](https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast)**
 
-前所未有的叠氮化铅弹药爆炸可能将有害粉尘散播到60多公里以外
+前所未有的叠氮化铅弹药爆炸可能将有害粉尘扩散至60多公里以外
 
-📅 2026-11-28T22:02:15.531Z
+📅 2026-11-29T03:29:41.145Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Verge
-![几乎所有超值黑色星期五优惠本周末仍在进行中](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![几乎所有超值黑色星期五优惠仍在进行中](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SATURDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[几乎所有超值黑色星期五优惠本周末仍在进行中](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)**
+**[几乎所有超值黑色星期五优惠仍在进行中](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas)**
 
-95，JBL Fairphone 6 Plus Fairphone的最新款是对699的轻微**升级**，亚马逊（数字）**Google** Pixel 10A **Google**的新款Pixel 10A引入了更快的有线充电功能
+亚马逊售价 99 美元（数字版）**Google** Pixel 10A **Google** **推出**的全新 Pixel 10A 搭载了更快的有线充电功能，以及 Camera Coach 和 Auto Best Take 等全新 AI 工具
 
-📅 2026-11-28T19:02:00.000Z
+📅 2026-11-29T00:29:18.000Z
 
 ---
 
@@ -211,9 +193,9 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 ---
 
 ### The Information Technology
-**[OpenAI 在商业秘密纠纷中对苹果公司提起反诉](https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle)**
+**[OpenAI 在商业秘密之争中对苹果公司提起反诉](https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle)**
 
-**OpenAI**指控苹果公司窃取其商业秘密——四个月前，苹果公司曾对这家人工智能公司提出同样的指控，而后者此前曾指控Chat**GPT**的开发商窃取商业秘密，以
+**OpenAI**指控苹果公司窃取其商业秘密——四个月前，苹果公司也曾对这家人工智能公司提出同样的指控，而后者此前曾指控Chat**GPT**的开发商窃取商业秘密，以
 
 📅 2026-11-27T19:06:04.000Z
 
@@ -229,29 +211,11 @@ Sakana AI旨在通过本土人工智能模型来增强日本的产业竞争力�
 ---
 
 ### The Information Technology
-**[谷歌加强对Gmail数据的掌控](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)**
+**[谷歌加强对Gmail数据的控制](https://www.theinformation.com/articles/google-triggers-backlash-changes-agent-access-gmail-apps)**
 
-在感恩节前两天，**Google** 公布了对人工智能助手访问 Gmail 和其他 **Google** 运营的办公应用程序的新管控措施。一些开发者抱怨称，这可能会使开发利用此类业务数据的代理变得更加复杂。
+在感恩节前两天，Google**发布**了对AI助手访问Gmail和其他**Google**运营的办公应用程序的新控制措施，开发人员抱怨称，这可能会使开发利用此类业务数据的代理变得更加复杂。
 
 📅 2026-11-28T15:00:38.000Z
-
----
-
-### The Information Technology
-**[在促成黄仁勋重返英伟达后，特朗普将主持台积电亚利桑那州工厂的奠基仪式](https://www.theinformation.com/briefings/trump-lead-tsmc-arizona-groundbreaking-ceremony-bringing-huang-back-nvidia)**
-
-唐纳德·特朗普总统将于12月4日主持台湾积体电路制造股份有限公司（台积电）位于凤凰城的芯片厂扩建奠基仪式。预计台积电高管、供应商和客户将出席该仪式。
-
-📅 2026-11-26T03:21:48.000Z
-
----
-
-### The Information Technology
-**[标普发现英伟达的治理失误](https://www.theinformation.com/articles/s-p-discovers-nvidias-governance-lapses)**
-
-在黄仁勋辞职并任命哈维·琼斯为英伟达“首任董事长”时，在阐明显而易见的事实方面树立了新标准。
-
-📅 2026-11-25T22:31:16.000Z
 
 ---
 
@@ -264,23 +228,34 @@ Nvidia丑闻中仍未得到证实的说法是，Nvidia首席执行官Jensen Huan
 
 ---
 
-## 📦 GitHub热门
+### The Verge
+![Govee的智能户外灯正值节日之际，现正享受七折优惠](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/govee.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-### GitHub Active (Python)
-![learnhouse：面向所有人的下一代开源学习平台 ✨](https://avatars.githubusercontent.com/u/101737021?v=4)
+**[Govee的智能户外灯正值节日之际，现正享受七折优惠](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale)**
 
-**[learnhouse：面向所有人的下一代开源学习平台 ✨](https://github.com/learnhouse/learnhouse)**
+Govee 的彩色灯串也有多种尺寸可供选择。该应用程序还可以使用人工智能根据文本生成照明设计。
 
-⭐ 2,502 个星标 · 619 个分叉 · Python · 适合所有人的下一代**开源**学习平台 ✨
-
-📅 2026-11-28T22:04:05Z
+📅 2026-11-28T21:15:00.000Z
 
 ---
 
-### GitHub New (New AI)
-![🆕 waifu2x-image-upscaler-windows：免费的 AI 图片放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://avatars.githubusercontent.com/u/360289804?v=4)
+### The Verge
+![科技女孩的黑色星期五美甲指南](https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25553271/247186_Tippy_Type_AKrales_0089.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[🆕 waifu2x-image-upscaler-windows：免费的 AI 图片放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)**
+**[科技女孩的黑色星期五美甲指南](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday)**
+
+我之所以这么说，是因为你们中有些人曾在帖子中留言，询问我这些美甲是从哪里买的。Chill Tips甲贴Chillhouse的Chill Tips甲贴融合了俏皮和优雅的美甲设计。
+
+📅 2026-11-28T20:15:00.000Z
+
+---
+
+## 📦 GitHub热门
+
+### GitHub New (New AI)
+![🆕 waifu2x-image-upscaler-windows：免费的 AI 图像放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://avatars.githubusercontent.com/u/360289804?v=4)
+
+**[🆕 waifu2x-image-upscaler-windows：免费的 AI 图像放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)**
 
 ⭐ 1116 star (新项目) · C++ · Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks
 
@@ -295,29 +270,40 @@ Nvidia丑闻中仍未得到证实的说法是，Nvidia首席执行官Jensen Huan
 
 ⭐ 474 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-11-28T22:00:19Z
+📅 2026-11-29T03:26:30Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 reconai：敲响您家大门的AI 🛰️](https://avatars.githubusercontent.com/u/102741679?v=4)
+![🆕 reconai：敲开您家大门的AI 🛰️](https://avatars.githubusercontent.com/u/102741679?v=4)
 
-**[🆕 reconai：敲响您家大门的AI 🛰️](https://github.com/R3DRUN3/reconai)**
+**[🆕 reconai：敲开您家大门的AI 🛰️](https://github.com/R3DRUN3/reconai)**
 
-⭐ 14 star (新项目) · Python · AI that knocks on your own front door 🛰️
+⭐ 13 star (新项目) · Python · AI that knocks on your own front door 🛰️
 
 📅 2026-11-26T09:33:37Z
+
+---
+
+### GitHub New (New AI)
+![🆕 工作雷达：印度的实习和应届生技术岗位 + 远程工作，每天早上更新](https://avatars.githubusercontent.com/u/204708468?v=4)
+
+**[🆕 工作雷达：印度的实习和应届生技术岗位 + 远程工作，每天早上更新](https://github.com/4ditya-sharma/job-radar)**
+
+⭐ 9 star (新项目) · Python · Internships & fresher tech roles in India + remote, **update**d every morning
+
+📅 2026-11-27T15:10:20Z
 
 ---
 
 ## 💬 社交动态
 
 ### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源： http://twitter.com/**OpenAI**
+网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-11-28T22:03:41.853Z
+📅 2026-11-29T03:30:59.834Z
 
 ---
 
@@ -326,16 +312,25 @@ Nvidia丑闻中仍未得到证实的说法是，Nvidia首席执行官Jensen Huan
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-11-28T22:03:55.754Z
+📅 2026-11-29T03:31:05.816Z
 
 ---
 
 ### Hacker News
 **[Show HN：Venndetta，关于现实世界数据的每日文氏图谜题](https://trost.co/venndetta/)**
 
-每天都会**推出**4个新谜题，当天谜题**发布**后，您可以在档案库中玩过去的谜题。候选谜题由**Claude**代理进行研究，然后由另一名代理对照其来源逐一核查。
+每天都会**推出** 4 个新谜题，当天谜题**发布**后，您可以在存档中玩过去的谜题。候选谜题由 **Claude** 代理进行研究，然后由另一名代理根据其来源逐一核对。
 
 📅 Sat, 28 Nov 2026 21:47:13 +0000
+
+---
+
+### Hacker News AI
+**[人工智能机器人对英国餐厅预订造成严重破坏](https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse)**
+
+文章网址：https://www.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-**Meta**-muse评论网址：https://**new**s
+
+📅 Sun, 29 Nov 2026 01:59:35 +0000
 
 ---
 
@@ -362,25 +357,16 @@ Nvidia丑闻中仍未得到证实的说法是，Nvidia首席执行官Jensen Huan
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-11-28T22:03:41.853Z
+📅 2026-11-29T03:30:59.834Z
 
 ---
 
 ### X: OpenAI
-**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-警告：目标网址返回错误 520：未知
+警告：目标网址返回错误 520：
 
-📅 2026-11-28T22:03:41.853Z
-
----
-
-### X: OpenAI
-**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-Markdown 内容
-
-📅 2026-11-28T22:03:41.853Z
+📅 2026-11-29T03:30:59.834Z
 
 ---
 
