@@ -1,18 +1,18 @@
 ---
-title: "2026年11月30日 - TZ日报"
-date: 2026-11-30T04:00:47.176Z
+title: "2026年12月1日 - TZ日报"
+date: 2026-12-01T05:35:07.265Z
 draft: false
 ---
 
-# 2026年11月30日 - TZ日报
+# 2026年12月1日 - TZ日报
 
-> 📊 今日汇总 34 条 · 🕐 2026/11/30 04:00:47
+> 📊 今日汇总 38 条 · 🕐 2026/12/1 05:35:07
 
 ---
 
 ## 📊 今日概览
 
-- **产品更新**: 6 条
+- **产品更新**: 10 条
 - **前沿研究**: 8 条
 - **行业展望**: 8 条
 - **GitHub热门**: 4 条
@@ -22,226 +22,262 @@ draft: false
 
 ## ✨ 产品更新
 
-### TechCrunch AI Products
-**[Anthropic否认Claude被“训练来破坏工作”](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)**
+### Google AI Blog
+![代理如何重塑软件工程](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp)
 
-**Anthropic** 一直在努力应对针对该公司聊天机器人 **Claude** 的指控，即该机器人正在破坏某些类型的工作。
+**[代理如何重塑软件工程](https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/)**
 
-📅 Sat, 28 Nov 2026 20:45:00 +0000
+**Google** Antigravity 负责人 Varun Mohan 分享了自主代理和 **Gemini** 4 如何重塑日常软件工程
 
----
-
-### TechCrunch AI Products
-**[OpenAI 的新反诉指控苹果“非法向供应商施压”](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)**
-
-在苹果今年夏天起诉**OpenAI**之后，**OpenAI**也以牙还牙，提起了反诉。
-
-📅 Sat, 28 Nov 2026 17:46:47 +0000
+📅 Mon, 30 Nov 2026 17:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[从智能隐形眼镜到智能绷带，科技正日益贴近人体](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)**
+**[OpenAI响应了Anthropic关于放缓人工智能发展的呼吁，但未提及具体细节](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)**
 
-两家初创公司正在探索可穿戴技术的下一个前沿领域，将电子器件直接植入人眼和皮肤。
+在**Anthropic**的Dario Amodei提出规范人工智能发展的法律建议几小时后，**OpenAI**的Sam Altman和Greg Brockman呼吁对超级智能加以限制，但没有提出政府的作用或执法措施。
 
-📅 Sun, 29 Nov 2026 21:54:57 +0000
+📅 Mon, 30 Nov 2026 21:17:40 +0000
+
+---
+
+### OpenAI Blog
+**[Netomi 为企业解锁代理网络](https://openai.com/business/customer-stories/netomi-2026)**
+
+Netomi 的 Agentic 数字体验工作室利用 **OpenAI** 的尖端智能技术，在每位客户探索品牌数字世界时为其塑造个性化体验。
+
+📅 Mon, 30 Nov 2026 08:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[人们必须掌控自己的未来](https://openai.com/index/people-must-remain-in-control-of-the-future)**
+
+**OpenAI** 提出了一个共同人工智能安全标准的起点，以帮助确保随着人工智能能力不断增强，人类仍能掌控局面
+
+📅 Mon, 30 Nov 2026 00:00:00 GMT
+
+---
+
+### Google AI Blog
+![我们正在推出一项针对“搜索服务历史记录”的新模型训练控制功能。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp)
+
+**[我们正在推出一项针对“搜索服务历史记录”的新模型训练控制功能。](https://blog.google/products-and-platforms/products/search/search-services-history-controls/)**
+
+使用新设置管理您的 **Google** 数据，您可以选择退出 AI 训练，同时保留您的搜索、地图和购物历史记录**更新**您的设置
+
+📅 Mon, 30 Nov 2026 15:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[无论您如何使用人工智能，都不要用它来秘密录制您的约会](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)**
+**[OpenAI的最新模型破解了一个历史谜团。这对未来是一个警示。](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)**
 
-一位对冲基金经理过于沉迷于优化自己的浪漫追求，以至于他偷偷录下了自己的约会。
+**OpenAI**的最新模型找到了1808年一本匿名素描簿背后鲜为人知的法国贵族。
 
-📅 Sun, 29 Nov 2026 21:29:31 +0000
-
----
-
-### TechCrunch AI Products
-**[Rocket是一家与Lovable和Replit竞争的印度公司，现已停业](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)**
-
-Rocket表示，在投资者取消计划中的融资轮后，公司仅剩几个月的运营资金。该公司得到了Accel和Salesforce Ventures的支持。
-
-📅 Sun, 29 Nov 2026 15:36:00 +0000
+📅 Mon, 30 Nov 2026 20:09:28 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Sakana AI的首席执行官表示，其自主研发的模型不仅仅关系到日本的国家安全](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)**
+**[由人工智能驱动的新化学发现为“外星科学”指明了方向](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)**
 
-Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争力。
+**Google**和Moleculeone利用人工智能发现了具有商业意义的化学反应
 
-📅 Sat, 28 Nov 2026 14:00:00 +0000
+📅 Mon, 30 Nov 2026 17:00:00 +0000
+
+---
+
+### TechCrunch AI Products
+**[谷歌对有争议的人工智能训练政策作出让步](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/)**
+
+这一撤销决定是在消费者权益倡导者提出批评以及一家律师事务所对谷歌人工智能训练做法进行调查之后作出的。
+
+📅 Mon, 30 Nov 2026 16:44:41 +0000
+
+---
+
+### TechCrunch AI Products
+**[英伟达通过新招聘和跟踪要求加强芯片管控](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/)**
+
+“我们期待与国会和政府合作，打击走私和转用行为。”该公司表示。
+
+📅 Mon, 30 Nov 2026 16:15:45 +0000
+
+---
+
+### TechCrunch AI Products
+**[Anthropic推迟推出下一代人工智能模型，Amodei呼吁立法以放缓前沿技术的发展](https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/)**
+
+**Anthropic**已将其下一款模型的预训练推迟了六周，但批评人士表示，该公司的游说活动和泄露的法案草案却讲述了另一个故事。
+
+📅 Mon, 30 Nov 2026 15:59:45 +0000
 
 ---
 
 ## 🔬 前沿研究
 
-### Science AI
-**[奇特的“拓扑”导线越细导电性越好](https://www.science.org/content/article/strange-topological-wires-conduct-electricity-better-thinner-they-get)**
+### ArXiv AI (cs.AI)
+**[跨大型语言模型的字母顺序类比推理](https://arxiv.org/abs/2611.35158)**
 
-新型导体有朝一日可能通过在缩小尺寸时更快地输送电子，从而实现更小型的计算机芯片
+35158v1 公告类型：新摘要：大型语言模型在类比推理方面的最新进展引发了一个问题，即这些能力是否跨模型系列存在，还是仅限于特定模型。在所评估的设置下，**GPT**-5
 
-📅 2026-11-30T03:57:33.138Z
-
----
-
-### Science AI
-**[释放感染抗病毒细菌的蚊子可大幅减少儿童登革热发病率](https://www.science.org/content/article/release-mosquitoes-infected-virus-fighting-bacteria-slashes-dengue-children)**
-
-巴西的大规模试验证实了沃尔巴克氏菌在阻止多种蚊媒病毒传播方面的作用
-
-📅 2026-11-30T03:57:33.138Z
+📅 Tue, 01 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[欧洲将目光投向巨型望远镜之外的下一个重大赌注](https://www.science.org/content/article/europe-looks-beyond-its-giant-telescope-its-next-big-bet)**
+### ArXiv AI (cs.AI)
+**[AI法官：以大型语言模型为法官的案例研究](https://arxiv.org/abs/2611.35187)**
 
-随着39米望远镜即将竣工，欧洲南方天文台正在评估下一代仪器的投标。
+35187v1 公告类型：新摘要：大型语言模型（LLM）能否取代人类法官？以联邦法官为例，我们评估了**OpenAI**的**GPT**-4o的司法能力。
 
-📅 2026-11-30T03:57:33.138Z
-
----
-
-### Science AI
-**[欧洲最早的农民会向死者供奉牛奶](https://www.science.org/content/article/europe-s-earliest-farmers-offered-milk-their-dead)**
-
-带凹坑的陶碗表明，5300年前人们更喜欢用乳制品而不是酒来祭祀。
-
-📅 2026-11-30T03:57:33.139Z
+📅 Tue, 01 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[人类撞击小行星时，留下了体育场大小的陨石坑](https://www.science.org/content/article/when-humans-walloped-asteroid-we-left-stadium-size-crater)**
+### ArXiv AI (cs.AI)
+**[硅谷形式主义：规则、标准和评判人工智能](https://arxiv.org/abs/2611.35183)**
 
-欧洲“赫拉”号航天器勘察了2022年美国宇航局一次关键行星防御试验留下的破坏
+35183v1 公告类型：新文章摘要：本文复制了一项最初针对61名美国联邦法官进行的司法实验，但这次由**GPT**-5担任决策者。
 
-📅 2026-11-30T03:57:33.139Z
-
----
-
-### Science AI
-**[“极度恐惧”：尽管有完备的书面记录，科学家仍被移民与海关执法局逮捕](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)**
-
-不切实际的签证办理时限和延误让刘荻陷入了困境，也可能让其他在国内旅行且具有合法身份的学者陷入困境。
-
-📅 2026-11-30T03:57:33.139Z
+📅 Tue, 01 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[昆虫大小的机器人何时能够飞出实验室？](https://www.science.org/content/article/when-will-insect-size-robots-be-able-fly-beyond-lab)**
+### ArXiv AI (cs.AI)
+**[迈向社会世界模型：涌现的故事和可玩电影世界](https://arxiv.org/abs/2611.35062)**
 
-如果再多一点韧性、灵活性和独立性，这些微型机器就能在从间谍活动到搜救等各个领域发挥作用。
+35062v1 公告类型：新 摘要：我们设想的社会世界模型能够持续存在并创造出人们可以观看的故事。
 
-📅 2026-11-30T03:57:33.139Z
+📅 Tue, 01 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[科学家争相追踪美国陆军计划爆破产生的铅羽流](https://www.science.org/content/article/scientists-scramble-track-lead-plume-planned-u-s-army-blast)**
+### ArXiv AI (cs.AI)
+**[沉睡15年后：振兴并扩展GPU规划器](https://arxiv.org/abs/2611.35069)**
 
-前所未有的叠氮化铅弹药爆炸可能将有害粉尘扩散至60多公里以外
+35069v1公告类型：新摘要：CuDPlan是一款早期GPU规划器，用于实现成本最优的经典规划。我们对其进行了复兴，并使用一系列新的有限域潜在启发式算法对其进行了扩展。
 
-📅 2026-11-30T03:57:33.139Z
+📅 Tue, 01 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[Trident：用于保护动态代理式人工智能系统的三元LLM架构](https://arxiv.org/abs/2611.35150)**
+
+35150v1 公告类型：新摘要：AI 代理无处不在，是许多系统的核心组成部分。一个支持依赖数据的重新规划的安全代理式 AI 框架。
+
+📅 Tue, 01 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[Qwen3-4B 上 TreeOPSD 的预注册复制](https://arxiv.org/abs/2611.35156)**
+
+35156v1 公告类型：新 摘要：我们预先注册并运行 TreeOPSD 的一项复制研究（arXiv:2610）。其结果显示，有界比率 GSPO 基线优于 TreeOPSD。
+
+📅 Tue, 01 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[ForecastBench-Sim：预测模拟世界](https://arxiv.org/abs/2611.35160)**
+
+35160v1 公告类型：新摘要：预测复杂系统将如何演变是基于不确定性的推理中最常见的检验之一，重点关注我们框架对新未见问题的可自动化扩展性。
+
+📅 Tue, 01 Dec 2026 00:00:00 -0500
 
 ---
 
 ## 🌍 行业展望
 
 ### The Verge
-![您已经可以购买的最佳网络星期一优惠](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_SUNDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![在网络星期一结束前抢购的最佳最后一刻优惠](https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268838_BF_CM_CYBER_MONDAY_Headers_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[您已经可以购买的最佳网络星期一优惠](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)**
+**[在网络星期一结束前抢购的最佳最后一刻优惠](https://www.theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas)**
 
-99美元，Best Buy谷歌Home音箱谷歌六年来的首款智能家居音箱，专为**Gemini** for Home打造99美元，亚马逊（数字版）谷歌Pixel 10A谷歌新款Pixel 10A采用更快有线充电技术
+哪里可以买到：亚马逊售价 $99 $69 沃尔玛售价 $99 $69 百思买售价 $99 $69 **Google** Home 扬声器谷歌六年来的首款智能家居扬声器专为 **Gemini** for Home 打造（6 英尺）**更新**，11 月 30 日：已删除过期优惠，并调整了全文的售价/供应情况
 
-📅 2026-11-29T22:21:43.000Z
-
----
-
-### The Information Technology
-**[随着对人工智能训练数据的需求不断增长，Mercor计划进军亚洲市场](https://www.theinformation.com/articles/mercor-plans-asia-expansion-demand-ai-training-data-grows)**
-
-包括为**OpenAI**和**Anthropic**等公司提供人工智能训练数据和服务的中国人工智能模型开发商
-
-📅 2026-11-29T18:00:52.000Z
+📅 2026-12-01T05:30:00.000Z
 
 ---
 
 ### The Information Technology
-**[揭秘如何从英伟达获得芯片分配](https://www.theinformation.com/articles/unpacking-mystery-getting-chip-allocation-nvidia)**
+**[随着Google的领先，Anthropic的延迟模型](https://www.theinformation.com/articles/anthropic-delays-model-google-edges-forward)**
 
-黄仁勋必须维持一定数量的AI云，这些云只运行Nvidia的芯片。长期以来，哪些因素决定了AI云可以购买多少芯片一直是个谜。
+Amodei还透露，**Anthropic**将其最新模型的训练推迟了至少六周，以便有时间提高该模型的安全性。他表示，一项涉及加密的**突破**性技术可能会“让互联网融化”。
 
-📅 2026-11-29T15:09:02.000Z
-
----
-
-### The Information Technology
-![科技界欢迎黄仁勋回归，美国却不买账](https://tii.imgix.net/article/pictures/newsletters-production/41eec251-6562-48de-a36d-76ca045245b7-LqYLAD.avif?auto=compress)
-
-**[科技界欢迎黄仁勋回归，美国却不买账](https://www.theinformation.com/articles/tech-loves-jensens-return-america)**
-
-播客主播杰森·卡拉卡尼斯（Jason Calacanis）在X上**发布**了一张由人工智能生成的黄仁勋身披神圣光环的图像。它们是一对人类冲动：第一种是高估秩序的倾向。
-
-📅 2026-11-28T16:00:48.000Z
+📅 2026-12-01T01:01:20.000Z
 
 ---
 
 ### The Information Technology
-**[OpenAI 在商业秘密之争中对苹果公司提起反诉](https://www.theinformation.com/briefings/openai-countersues-apple-trade-secrets-battle)**
+**[随着突破临近，OpenAI将加密研究隔离开来](https://www.theinformation.com/articles/openai-tells-researchers-steer-clear-cryptography-breaking-math)**
 
-**OpenAI**指控苹果公司窃取其商业秘密——四个月前，苹果公司也曾对这家人工智能公司提出同样的指控，而后者此前曾指控Chat**GPT**的开发商窃取商业秘密，以
+**OpenAI**首席研究官Mark Chen最近要求Chat**GPT**开发商的研究人员停止使用该公司的AI来解决可能破解加密技术的数学或算法问题。Chen于11月向员工表示：
 
-📅 2026-11-27T19:06:04.000Z
+📅 2026-11-30T23:02:12.000Z
+
+---
+
+### The Information Technology
+**[AWS推出AI文档、表格和幻灯片产品](https://www.theinformation.com/briefings/aws-launches-ai-docs-sheets-slides-products)**
+
+亚马逊正以**Google**和微软为目标，**推出**一套名为Quick Docs、Quick Sheets和Quick Slides的新型原生AI企业软件工具。这些工具基于亚马逊云服务（AWS）的AI助手Quick，让用户能够创建文档、电子表格和演示文稿。
+
+📅 2026-11-30T15:52:24.000Z
+
+---
+
+### The Information Technology
+**[苹果公司从收入池中向出版商支付款项，以改进其Siri人工智能新闻回答](https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers)**
+
+苹果公司已与多家新闻出版商达成协议，允许其在Siri AI的回答中使用这些出版商的报道，从而继续努力在其基于谷歌**Gemini**模型开发的语音助手上进行改进。
+
+📅 2026-11-30T15:52:06.000Z
 
 ---
 
 ### The Verge
-![以下是我们最喜爱的几款100美元以下的“网络星期一”特惠商品](https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268654_Nothing_Ear_3A_JHiggins_0010.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![72个最超值的“网络星期一”最后一刻优惠，价格仍为100美元或以下](https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/hoto.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[以下是我们最喜爱的几款100美元以下的“网络星期一”特惠商品](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)**
+**[72个最超值的“网络星期一”最后一刻优惠，价格仍为100美元或以下](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026)**
 
-亚马逊售价99美元（两只装）Pixel Buds 2a谷歌最新款无线耳机，音质清晰。它们甚至内置了对**Gemini**的支持，并且与入门级AirPods不同，还有紫色款可选。
+亚马逊售价99美元（两只装）Pixel Buds 2a谷歌最新的无线耳机，音质清晰。它们甚至内置了对**Gemini**的支持，并且与入门级AirPods不同，还有紫色款可选。
 
-📅 2026-11-29T19:48:46.000Z
-
----
-
-### The Verge
-![这些“网络星期一”优惠让购买笔记本电脑不再那么心疼](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268732_Dell_XPS_13_2026_review_ADiBenedetto_0016.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
-
-**[这些“网络星期一”优惠让购买笔记本电脑不再那么心疼](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026)**
-
-例如搭载英伟达全新RTX Spark平台的机型——这些机型正在迎来首轮大幅降价。全新PROLED机型将熟悉的M5 Pro和M5 Max芯片集成于更纤薄、更轻盈的机身中。
-
-📅 2026-11-29T17:53:06.000Z
+📅 2026-12-01T00:24:30.000Z
 
 ---
 
 ### The Information Technology
-**[黄仁勋的国会证词成为繁忙一周的主导话题](https://www.theinformation.com/articles/jensen-huangs-congressional-testimony-dominates-busy-week)**
+**[英伟达新增三个向黄仁勋汇报的合规与安全职位](https://www.theinformation.com/briefings/nvidia-adds-three-compliance-security-roles-report-huang)**
 
-本周将有许多事情发生。正如众议院各委员会主席本月早些时候在一份声明中所说，黄仁勋计划作证。
+周一，Nvidia表示，该公司将增设三个向首席执行官黄仁勋汇报的合规与安全高管职位，此前检察官、监管机构和国会正在调查该公司的芯片是如何落入本不应获得这些芯片的中国人工智能开发商手中的。
 
-📅 2026-11-29T23:01:20.000Z
+📅 2026-11-30T18:23:25.000Z
+
+---
+
+### The Information Technology
+**[未售出的服务器和租赁价格的下跌对Nvidia芯片的需求构成考验](https://www.theinformation.com/articles/nvidias-next-test-servers-pile-up-rental-rates-slide)**
+
+过去几年里，对Nvidia先进芯片及其所提供的算力存在着永不满足的需求这一假设，支撑起了全球范围内大规模的人工智能基础设施建设。
+
+📅 2026-11-30T17:47:04.000Z
 
 ---
 
 ## 📦 GitHub热门
 
-### GitHub New (New AI)
-![🆕 waifu2x-image-upscaler-windows：免费的 AI 图片放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://avatars.githubusercontent.com/u/360289804?v=4)
+### GitHub Active (Python)
+![wfdb-python：原生Python WFDB软件包](https://avatars.githubusercontent.com/u/8147560?v=4)
 
-**[🆕 waifu2x-image-upscaler-windows：免费的 AI 图片放大器和照片降噪器，适用于 Windows，由 Vulkan GPU 加速和 ncnn 神经网络提供支持。](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)**
+**[wfdb-python：原生Python WFDB软件包](https://github.com/MIT-LCP/wfdb-python)**
 
-⭐ 1210 star (新项目) · C++ · Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks
+⭐ 863 个星标 · 335 个分叉 · Python · 原生 Python WFDB 包
 
-📅 2026-11-27T15:17:56Z
+📅 2026-12-01T05:33:36Z
 
 ---
 
@@ -250,31 +286,31 @@ Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争�
 
 **[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
 
-⭐ 475 星 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
+⭐ 475颗星 · 39个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过Zapply招聘渠道**更新**
 
-📅 2026-11-30T03:55:02Z
-
----
-
-### GitHub New (New AI)
-![🆕 工作雷达：印度的实习和应届生技术岗位 + 远程工作，每天早上更新](https://avatars.githubusercontent.com/u/204708468?v=4)
-
-**[🆕 工作雷达：印度的实习和应届生技术岗位 + 远程工作，每天早上更新](https://github.com/4ditya-sharma/job-radar)**
-
-⭐ 11 star (新项目) · Python · Internships & fresher tech roles in India + remote, **update**d every morning
-
-📅 2026-11-27T15:10:20Z
+📅 2026-12-01T05:32:25Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 ship-skill：使用一条命令将您的代理技能提交到 GitHub：对照规范进行检查，为将忽略部分技能的代理添加标记，并为您提供自述文件、安装步骤和 ZIP 文件。](https://avatars.githubusercontent.com/u/80281262?v=4)
+![🆕 ship-skill：使用一条命令将您的代理技能提交到 GitHub：对照规范进行检查，为将忽略部分技能的代理添加标记，并为您完成自述文件、安装步骤和压缩包的创建。](https://avatars.githubusercontent.com/u/80281262?v=4)
 
-**[🆕 ship-skill：使用一条命令将您的代理技能提交到 GitHub：对照规范进行检查，为将忽略部分技能的代理添加标记，并为您提供自述文件、安装步骤和 ZIP 文件。](https://github.com/Albatany/ship-skill)**
+**[🆕 ship-skill：使用一条命令将您的代理技能提交到 GitHub：对照规范进行检查，为将忽略部分技能的代理添加标记，并为您完成自述文件、安装步骤和压缩包的创建。](https://github.com/Albatany/ship-skill)**
 
 ⭐ 6 star (新项目) · Python · Ship your agent skill to GitHub in one command: checked against the specflagged for the agents that will ignore parts of it
 
 📅 2026-11-29T06:35:35Z
+
+---
+
+### GitHub New (New AI)
+![🆕 ai-os：面向自主代理、MCP 工具、本地 LLM、内存和开发者工作流程的 AI 原生操作系统层。](https://avatars.githubusercontent.com/u/46905189?v=4)
+
+**[🆕 ai-os：面向自主代理、MCP 工具、本地 LLM、内存和开发者工作流程的 AI 原生操作系统层。](https://github.com/iamvasiliev143/ai-os)**
+
+⭐ 4 star (新项目) · JavaScript · AI-native operating system layer for autonomous agents, MCP tools, local LLMs, memory, and developer workflows
+
+📅 2026-11-30T14:32:43Z
 
 ---
 
@@ -285,43 +321,61 @@ Sakana AI 致力于通过本土人工智能模型来增强日本的产业竞争�
 
 网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-11-30T03:58:48.496Z
-
----
-
-### X: DeepSeek
-**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
-
-网址来源：http://twitter.com/**DeepSeek**_ai
-
-📅 2026-11-30T03:58:54.950Z
+📅 2026-12-01T05:33:28.146Z
 
 ---
 
 ### Hacker News
-**[据报道，英伟达将第四季度的游戏显卡供应量再削减20%-30%](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)**
+**[从一个 Claude Code 会话到一组客服代表](https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html)**
 
-文章网址：https://videocardz.com/**new**z/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4评论网址：https://**new**s
+io/blog/from-one-**Claude**-code-session-to-a-team-of-agentshtml 评论网址：https://**new**s
 
-📅 Mon, 30 Nov 2026 00:53:27 +0000
-
----
-
-### Hacker News
-**[克劳德和我发现了一颗疑似矮行星](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)**
-
-com/article/amateur-astronome评论网址：https://**new**s
-
-📅 Sun, 29 Nov 2026 23:39:37 +0000
+📅 Tue, 01 Dec 2026 02:30:07 +0000
 
 ---
 
 ### Hacker News
-**[蓝藻能够适应模拟的火星环境](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)**
+**[用于整数和模格的银河准多项式量子算法 [pdf]](https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf)**
 
-文章网址： https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-**Meta**bolism-for-space-missions/ 评论网址： https://**new**s
+文章网址： https://githubcom/**Anthropic**s/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms
 
-📅 Sun, 29 Nov 2026 23:36:54 +0000
+📅 Mon, 30 Nov 2026 23:00:42 +0000
+
+---
+
+### Hacker News
+**[对 Anthropic 关于格密码学研究结果的初步评估](https://cirg.org/statements/1/)**
+
+文章网址： https://cirgorg/statements/1/ 评论网址： https://**new**s
+
+📅 Mon, 30 Nov 2026 22:55:32 +0000
+
+---
+
+### Hacker News AI
+**[数学家声称OpenAI的论文是人工智能理论构建的第一个实例](https://twitter.com/jdlichtman/status/2127576567090188736)**
+
+文章网址：https://twittercom/jdlichtman/status/2127576567090188736 评论网址：https://**new**s
+
+📅 Tue, 01 Dec 2026 05:13:04 +0000
+
+---
+
+### Hacker News AI
+**[Anthropic首席执行官概述了对自我改进的人工智能设定“速度限制”的计划](https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/)**
+
+文章网址：https://www.com/business/**Anthropic**-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/ 评论网址：https://**new**s
+
+📅 Tue, 01 Dec 2026 04:33:07 +0000
+
+---
+
+### Hacker News AI
+**[英伟达为以色列带来20万块GPU，推动200亿美元的人工智能基础设施建设](https://www.calcalistech.com/ctechnews/article/dxjgchqry)**
+
+文章网址：https://www.com/ctech**new**s/article/dxjgchqry评论网址：https://**new**s
+
+📅 Tue, 01 Dec 2026 02:52:42 +0000
 
 ---
 
@@ -330,25 +384,7 @@ com/article/amateur-astronome评论网址：https://**new**s
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-11-30T03:58:48.496Z
-
----
-
-### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-警告：目标网址返回错误 520：
-
-📅 2026-11-30T03:58:48.496Z
-
----
-
-### X: OpenAI
-**[警告：此页面可能尚未完全加载，请考虑明确指定超时时间。](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-警告：此页面可能尚未完全加载，请考虑明确指定超时时间。
-
-📅 2026-11-30T03:58:48.496Z
+📅 2026-12-01T05:33:28.146Z
 
 ---
 
