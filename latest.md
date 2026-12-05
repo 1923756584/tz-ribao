@@ -1,12 +1,12 @@
 ---
 title: "2026年12月5日 - TZ日报"
-date: 2026-12-05T04:07:20.164Z
+date: 2026-12-05T22:12:59.188Z
 draft: false
 ---
 
 # 2026年12月5日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/5 04:07:20
+> 📊 今日汇总 38 条 · 🕐 2026/12/5 22:12:59
 
 ---
 
@@ -23,18 +23,27 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[关于向后量子密码学过渡的联合声明](https://openai.com/index/joint-statement-post-quantum-cryptography)**
+**[OpenAI和Anthropic关于密码学最新进展的联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography)**
 
-亚马逊、**Anthropic**、苹果、Cloudflare、谷歌、微软、**OpenAI**和甲骨文支持更快地采用美国国家标准与技术研究院（NIST）的后量子密码学标准
+**OpenAI** 和 **Anthropic** 报告称，一些在线使用的加密技术存在缺陷，并支持更快地采用不受影响的 NIST 后量子标准。
 
-📅 Wed, 02 Dec 2026 08:00:00 GMT
+📅 Sat, 05 Dec 2026 09:00:00 GMT
+
+---
+
+### TechCrunch AI Products
+**[OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
+
+**OpenAI**和Anthropic**发布**了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。
+
+📅 Sat, 05 Dec 2026 20:22:40 +0000
 
 ---
 
 ### OpenAI Blog
-**[为加利福尼亚州的公务员拓展人工智能的访问权限](https://openai.com/index/expanding-ai-access-california-government)**
+**[为加利福尼亚州的公务员提供更多使用人工智能的机会](https://openai.com/index/expanding-ai-access-california-government)**
 
-符合条件的加利福尼亚州和地方机构可以获得 Chat**GPT** Enterprise，无需支付每位用户的月度平台费，并可享受五折使用优惠了解如何索取报价
+符合条件的加利福尼亚州和地方机构可以获得 Chat**GPT** Enterprise，无需支付每位用户的月度平台费，并可享受五折使用费优惠了解如何索取报价
 
 📅 Fri, 04 Dec 2026 16:00:00 GMT
 
@@ -46,15 +55,6 @@ draft: false
 NightFalcon将Intuit的业务背景与**OpenAI**的网络能力相结合，以实现调查自动化并指导补救措施
 
 📅 Thu, 03 Dec 2026 14:00:00 GMT
-
----
-
-### OpenAI Blog
-**[对前沿智能的需求](https://openai.com/index/the-demand-for-frontier-intelligence)**
-
-**OpenAI**经济研究探讨了企业对前沿推理模型的使用如何增长，以及使用情况在不同角色和能力之间如何存在差异
-
-📅 Wed, 02 Dec 2026 20:00:00 GMT
 
 ---
 
@@ -92,6 +92,15 @@ NightFalcon将Intuit的业务背景与**OpenAI**的网络能力相结合，以�
 ---
 
 ### TechCrunch AI Products
+**[Jensen Huang 不记得了](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
+
+英伟达首席执行官黄仁勋在国会闭门听证会上138次表示“我不记得”，122次表示“我不知道”。
+
+📅 Sat, 05 Dec 2026 16:45:11 +0000
+
+---
+
+### TechCrunch AI Products
 **[在新的SEC备案文件中，随着对黄仁勋的调查仍在继续，Nvidia将矛头指向了自己的高管。](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)**
 
 该公司在解释季度报告为何逾期时指出，问题在于“高层基调”。
@@ -103,181 +112,187 @@ NightFalcon将Intuit的业务背景与**OpenAI**的网络能力相结合，以�
 ### TechCrunch AI Products
 **[据报道，OpenAI的年化收入徘徊在500亿美元左右](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)**
 
-据报道，本季度的收入停滞不前，但该公司在其两款全新前沿车型上也存在计费问题。
+据报道，该季度收入停滞不前，但该公司在其两款全新Frontier车型上也存在计费问题。
 
 📅 Sat, 05 Dec 2026 00:14:47 +0000
 
 ---
 
-### TechCrunch AI Products
-**[Apollo Research高管表示，OpenAI正在限制其独立评估员](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)**
-
-**OpenAI** 在其实验室中邀请独立评估员参与的试点项目已经招致了投诉。
-
-📅 Fri, 04 Dec 2026 21:02:42 +0000
-
----
-
 ## 🔬 前沿研究
 
-### ArXiv Natural Language Processing (cs.CL)
-**[一种用于从文本构建知识图谱的神经符号框架](https://arxiv.org/abs/2612.04731)**
+### Science AI
+**[工程师发现，用力摇晃会让气泡无法破裂](https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover)**
 
-04731v1 公告类型：新摘要：最近的研究表明，大型语言模型能够从文本中生成流畅且一致的三元组628，其表现优于匹配的 **GPT**-4o 六次提示基线以及我们比较中考虑的所有其他系统。
+由水和其他液体制成的气泡可以持续数天，即使被戳刺也不会破裂。
 
-📅 Fri, 04 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[化腐朽为神奇：符号生成式演绎数据对大语言模型 (LLM) 的惊人影响](https://arxiv.org/abs/2612.04365)**
-
-04365v1 公告类型：新摘要：合成数据现已为语言模型的指令微调提供了大量支持。ProofWriter 在 3 个系列的模型上以及从 30 亿到 320 亿个参数的模型上均取得了提升。
-
-📅 Fri, 04 Dec 2026 00:00:00 -0500
+📅 2026-12-05T22:09:52.909Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[数据多样性至关重要：多样化的数据组合如何造就强大的卢森堡语预训练语言模型](https://arxiv.org/abs/2612.04461)**
+### Science AI
+**[欧洲期待已久的“研究单一市场”规则未获热烈反响](https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome)**
 
-04461v1 公告类型：新摘要：在自然语言处理中，为了有意识地将变体纳入模型预训练，我们探索了在同一种语言内部进行标准语与变体语的对齐。
+一些研究人员表示，旨在形成更加协调一致的欧洲研发方针的举措本应走得更远。
 
-📅 Fri, 04 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[将确定性和连续性程序编译为预训练的Transformer权重](https://arxiv.org/abs/2612.04520)**
-
-04520v1 公告类型：新摘要：稀疏的专家混合（MoE）语言模型导致数百个被路由的专家处于非活动状态，无法进行校准。将浅层防护电路从非活动专家转移到活动专家。
-
-📅 Fri, 04 Dec 2026 00:00:00 -0500
+📅 2026-12-05T22:09:52.909Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[工作记忆的架构限制使大语言模型更像人类](https://arxiv.org/abs/2612.04579)**
+### Science AI
+**[古老的岛民将小袋鼠渡过汪洋大海](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)**
 
-04579v1 公告类型：新 摘要：大型语言模型（LLM）在考验工作记忆的任务上始终优于人类。我们收集了新的人类理解数据，并表明头剪枝使模型的理解准确性更接近人类。
+4.2万年前，人们可能将动物装上船，作为“活的储藏室”
 
-📅 Fri, 04 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[美国分流小组：模型回答了所提的问题，却忽略了真正重要的问题](https://arxiv.org/abs/2612.04587)**
-
-04587v1公告类型：新摘要：在2026年KFF的民意调查中，16%的美国人表示，他们不相信美国政府会采取行动，以确保所有美国人都能获得负担得起的医疗保健。
-
-📅 Fri, 04 Dec 2026 00:00:00 -0500
+📅 2026-12-05T22:09:52.909Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[是深入循环还是拓宽分支？用于循环语言模型的最终循环混合](https://arxiv.org/abs/2612.04683)**
+### Science AI
+**[美国推出超加工食品定义，令研究人员感到困惑](https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition)**
 
-04683v1 公告类型：新摘要：循环语言模型在每个token中多次重复使用一个层块。与更深的模型相比，混合模型在批处理大小为一时，每个生成token所需的时间减少了14-29%。
+肯尼迪表示，这对于更好的研究是必要的，但营养学专家并不认同。
 
-📅 Fri, 04 Dec 2026 00:00:00 -0500
+📅 2026-12-05T22:09:52.909Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[DataSmith：借助外部工具合成多语言指令微调数据](https://arxiv.org/abs/2612.04691)**
+### Science AI
+**[超过2万种学术期刊拥有可疑的“影响因子”](https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors)**
 
-04691v1 公告类型：新摘要：合成数据生成是一种常见的用于为多语言语言模型 (LM) 获取监督微调 (SFT) 数据的方法。我们的实验涵盖 11 种语言，结果表明，使用 DataSmith 输出进行训练的模型在下游文化知识方面优于经典合成数据管道。
+调查发现，有八家公司承诺提供未经证实的指标，并向期刊收取费用以换取这一荣誉
 
-📅 Fri, 04 Dec 2026 00:00:00 -0500
+📅 2026-12-05T22:09:52.909Z
+
+---
+
+### Science AI
+**[“瘫痪”：特朗普如何给一所顶级研究型大学带来混乱和不确定性](https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school)**
+
+除了资金困境外，波士顿大学的研究人员还面临着焦虑和自我审查的问题
+
+📅 2026-12-05T22:09:52.909Z
+
+---
+
+### Science AI
+**[美国国立卫生研究院（NIH）希望要求受资助者将他们的论文作为预印本发布](https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints)**
+
+拟议的政策将加快研究结果的传播，使其在同行评审之前即可**发布**
+
+📅 2026-12-05T22:09:52.909Z
+
+---
+
+### Science AI
+**[由超导量子比特制成的量子计算机取得里程碑式进展](https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone)**
+
+但曾经备受青睐的方法仍可能被快速进步的竞争技术所超越。
+
+📅 2026-12-05T22:09:52.909Z
 
 ---
 
 ## 🌍 行业展望
 
-### The Information Technology
-**[亚马逊推出快速推理芯片，追赶谷歌TPU的势头](https://www.theinformation.com/articles/amazon-chases-googles-tpu-momentum-fast-inference-chip)**
+### The Verge
+![Odyssey首席执行官Oliver Cameron教您如何训练机器人](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-以及一个开放权重模型来创建此类应用程序。亚马逊的新Trainium3SR芯片系统将加速涉及现有AI模型的工作。
+**[Odyssey首席执行官Oliver Cameron教您如何训练机器人](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
 
-📅 2026-12-04T16:00:54.000Z
+如果我今天尝试用**Claude**或**GPT**来发动网络攻击，那这就是一个额外的维度，因为至少现在当我使用**GPT**或**Claude**时，我只是在**GPT**或**Claude**之间进行交互。
+
+📅 2026-12-05T15:00:00.000Z
 
 ---
 
 ### The Information Technology
-![为何数据中心债券荒将桥梁贷款推至聚光灯下](https://tii.imgix.net/production/articles/18311/a585a381-de37-45d6-a4e6-5f6be4a37ce7.png?auto=compress,format&amp;fit=crop&amp;w=560)
+![巴菲特是詹森的反面](https://tii.imgix.net/article/pictures/newsletters-production/2ec0a5e2-e5bf-4311-82c1-f802c898950b-gSHDTk.avif?auto=compress)
 
-**[为何数据中心债券荒将桥梁贷款推至聚光灯下](https://www.theinformation.com/articles/data-center-bond-drought-puts-bridge-loans-focus)**
+**[巴菲特是詹森的反面](https://www.theinformation.com/articles/buffett-anti-jensen)**
 
-开发商当时表示，预计将在2027年第一季度完成该园区剩余的项目融资。记者独家报道亚马逊对AI书籍的严厉打击波及Stripe支持的初创企业文：Michael Roddan独家报道英伟达芯片需求因未售出服务器而受到考验
+“如果你没有第一项，”巴菲特说，“其他两项会让你一败涂地。”租金下降**OpenAI**预计今年的现金消耗将飙升至450亿美元
 
-📅 2026-12-04T15:00:56.000Z
+📅 2026-12-05T16:01:33.000Z
+
+---
+
+### The Information Technology
+**[Anthropic与OpenAI罕见地联合发布关于密码学的声明](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)**
+
+**Anthropic**和**OpenAI**周六发表了一份罕见的联合声明，旨在平息人们对人工智能对保护数字数据的加密技术的直接影响的担忧，同时敦促各机构加快**升级**其加密系统。这份联合公报是在人们对人工智能对加密技术的直接影响的担忧日益加剧之后发表的。
+
+📅 2026-12-05T19:28:57.000Z
+
+---
+
+### The Information Technology
+**[软银是如何悄然收购一家与Megaspeed有关的数据中心公司的](https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm)**
+
+，这是软银和甲骨文为**OpenAI**开发设施所做的一项努力。今年秋天，软银出售了SkyVault，其中一位人士表示。
+
+📅 2026-12-05T18:08:01.000Z
 
 ---
 
 ### The Information Technology
 **[Anthropic披露关键指标，回应OpenAI的节奏提案](https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal)**
 
-Anthropic**发布**了有关其人工智能模型的关键内部指标，这些指标显示出过去一年来的显著进步，并表明其内部模型优于该公司公开**发布**的产品。周五**发布**的这些高度保密的数据包括有关模型预测下一个……的准确性的数据。
+Anthropic**发布**了有关其人工智能模型的关键内部指标，这些指标显示出过去一年来该模型取得了显著进步，并揭示其内部模型优于该公司公开**发布**的产品。周五**发布**的这些高度保密的数据包括有关模型预测下一个……的准确性数据。
 
 📅 2026-12-04T22:14:57.000Z
 
 ---
 
-### The Information Technology
-**[英伟达以内部控制存在“重大缺陷”为由推迟季度申报](https://www.theinformation.com/briefings/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls)**
+### The Verge
+![OpenAI和Anthropic在互联网加密技术中发现了“弱点”](https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-根据周五的监管文件，英伟达已第二次推迟向证券监管机构提交第三季度财务报告。
+**[OpenAI和Anthropic在互联网加密技术中发现了“弱点”](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)**
 
-📅 2026-12-04T22:34:39.000Z
+**OpenAI**和Anthropic**发布**联合声明，称他们分别发现了互联网安全底层加密技术的弱点。**OpenAI**和**Anthropic**的研究人员分别发现了弱点……在The Verge上阅读全文
 
----
-
-### The Information Technology
-**[YouTube讨论向雅虎等外部公司开放部分广告销售](https://www.theinformation.com/articles/youtube-discusses-opening-ad-sales-outside-firms-yahoo)**
-
-YouTube已要求广告主使用**Google**的工具来购买和管理广告位。其中一位人士表示，这一变化最早可能在第一季度实施。
-
-📅 2026-12-04T13:00:49.000Z
+📅 2026-12-05T19:49:32.000Z
 
 ---
 
 ### The Information Technology
-**[DeepSeek为未来开源权重模型发布设定基于风险的条件](https://www.theinformation.com/briefings/deepseek-sets-risk-based-conditions-future-open-weight-model-releases)**
+**[英伟达以内部控制存在“重大缺陷”为由推迟季度申报](https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls)**
 
-中国人工智能开发商**DeepSeek**宣布了一项新的安全风险管理政策，该政策规定了**发布**具有开放权重的未来模型的具体条件在周四**发布**的政策摘要中， **DeepSeek**引入了一个三级系统，用于评估网络犯罪，化学或
+Nvidia的备案文件称，“由于高层管理人员未能自上而下设定适当的基调，公司未能建立和维护有效的控制环境。”该备案文件还提到了有关董事会调查的更多细节。
 
-📅 2026-12-04T07:55:00.000Z
+📅 2026-12-05T20:13:34.000Z
 
 ---
 
 ### The Information Technology
-**[沃伦参议员称英伟达首席执行官“明显对国会撒谎”，并要求提起刑事诉讼](https://www.theinformation.com/briefings/sen-warren-says-nvidia-ceo-demonstrably-lied-congress-seeks-criminal-referral)**
+**[黄仁勋称特朗普曾要求Nvidia将中国芯片销售额的50%上交给美国](https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales)**
 
-参议员伊丽莎白·沃伦周四告诉MSNOW，她将启动将Nvidia首席执行官黄仁勋在参议院银行委员会的证词移交司法部的程序，以进行伪证调查。她表示，黄仁勋“明显对国会撒了谎”，但未说明
+唐纳德·特朗普总统最初要求获得英伟达在中国芯片销售额的50%份额。这些内容包含在一份253页的转录记录中。
 
-📅 2026-12-04T02:09:49.000Z
-
----
-
-### MIT Tech Review
-**[以下是人工智能如何从内部颠覆制药行业](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)**
-
-在电影《菲利普斯船长》中，汤姆·汉克斯有一句台词：“我现在是船长了。”
-
-📅 Fri, 04 Dec 2026 10:00:00 +0000
+📅 2026-12-05T04:27:19.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub New (New AI)
-![🆕 mit-institute-free-ai-api：麻省理工学院 - 人工智能研究所。免费 AI API：通过一个与 OpenAI 兼容的端点使用所有顶级模型（Claude、GPT、GLM）。永久免费。](https://avatars.githubusercontent.com/u/356368706?v=4)
+![🆕 mit-institute-free-ai-api：麻省理工学院 - 人工智能学院。免费人工智能API：通过一个与OpenAI兼容的端点使用所有顶级模型（Claude、GPT、GLM）。永久免费。](https://avatars.githubusercontent.com/u/356368706?v=4)
 
-**[🆕 mit-institute-free-ai-api：麻省理工学院 - 人工智能研究所。免费 AI API：通过一个与 OpenAI 兼容的端点使用所有顶级模型（Claude、GPT、GLM）。永久免费。](https://github.com/rinbayconra1977/mit-institute-free-ai-api)**
+**[🆕 mit-institute-free-ai-api：麻省理工学院 - 人工智能学院。免费人工智能API：通过一个与OpenAI兼容的端点使用所有顶级模型（Claude、GPT、GLM）。永久免费。](https://github.com/rinbayconra1977/mit-institute-free-ai-api)**
 
-⭐ 388 star (新项目) · N/A · Massachusetts Institute of Technology - Institute of AIFree AI API: all top models (**Claude**, **GPT**, GLM) via one **OpenAI**-compatible endpoint
+⭐ 896 star (新项目) · N/A · Massachusetts Institute of Technology - Institute of AIFree AI API: all top models (**Claude**, **GPT**, GLM) via one **OpenAI**-compatible endpoint
 
 📅 2026-12-04T15:01:52Z
+
+---
+
+### GitHub Active (Python)
+![high-tide：适用于 Linux 的 Libadwaita TIDAL 客户端](https://avatars.githubusercontent.com/u/44558032?v=4)
+
+**[high-tide：适用于 Linux 的 Libadwaita TIDAL 客户端](https://github.com/Nokse22/high-tide)**
+
+⭐ 693 个星标 · 81 个分叉 · Python · 适用于 Linux 的 Libadwaita TIDAL 客户端
+
+📅 2026-12-05T22:10:52Z
 
 ---
 
@@ -288,29 +303,18 @@ YouTube已要求广告主使用**Google**的工具来购买和管理广告位。
 
 ⭐ 477 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-05T04:00:23Z
+📅 2026-12-05T22:08:56Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 AI_report：人工智能将带我们走向何方？一份经过事实核查的报告，以浅显易懂的语言阐述 2025 → 2026 → 2027 年的展望：金钱、工作、科学、机器人、政治。英文 + 俄文，PDF，图表。季刊。在注明出处的前提下可免费使用（CC BY 4.0）。](https://avatars.githubusercontent.com/u/5159113?v=4)
+![🆕 AI_report：人工智能将带我们走向何方？一份经过事实核查的报告，以通俗易懂的语言阐述2025 → 2026 → 2027年的情况：金钱、工作、科学、机器人、政治。英文 + 俄文，PDF，图表。季刊。注明出处即可免费使用（CC BY 4.0）。](https://avatars.githubusercontent.com/u/5159113?v=4)
 
-**[🆕 AI_report：人工智能将带我们走向何方？一份经过事实核查的报告，以浅显易懂的语言阐述 2025 → 2026 → 2027 年的展望：金钱、工作、科学、机器人、政治。英文 + 俄文，PDF，图表。季刊。在注明出处的前提下可免费使用（CC BY 4.0）。](https://github.com/alexeykrol/AI_report)**
+**[🆕 AI_report：人工智能将带我们走向何方？一份经过事实核查的报告，以通俗易懂的语言阐述2025 → 2026 → 2027年的情况：金钱、工作、科学、机器人、政治。英文 + 俄文，PDF，图表。季刊。注明出处即可免费使用（CC BY 4.0）。](https://github.com/alexeykrol/AI_report)**
 
-⭐ 17 star (新项目) · HTML · Where is AI taking usA fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics
+⭐ 19 star (新项目) · HTML · Where is AI taking usA fact-checked report on 2025 → 2026 → 2027 in plain words: money, jobs, science, robots, politics
 
 📅 2026-12-03T07:15:02Z
-
----
-
-### GitHub New (New AI)
-![🆕 PENNe-pytorch：PENNe 的实现，实现生物分子尺度的量子力学精度](https://avatars.githubusercontent.com/u/108653?v=4)
-
-**[🆕 PENNe-pytorch：PENNe 的实现，实现生物分子尺度的量子力学精度](https://github.com/lucidrains/PENNe-pytorch)**
-
-⭐ 9 star (新项目) · Python · Implementation of PENNe, Enabling Quantum-Mechanical Accuracy at Biomolecular Scale
-
-📅 2026-12-03T18:49:22Z
 
 ---
 
@@ -321,70 +325,70 @@ YouTube已要求广告主使用**Google**的工具来购买和管理广告位。
 
 网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-05T04:05:37.659Z
+📅 2026-12-05T22:11:24.319Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源：http://twitter.com/**DeepSeek**_ai
+网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-05T04:05:49.184Z
-
----
-
-### Hacker News
-**[OpenAI：平滑四维庞卡莱猜想被证伪 [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)**
-
-文章网址： https://githubcom/**OpenAI**/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper
-
-📅 Sat, 05 Dec 2026 01:56:13 +0000
+📅 2026-12-05T22:11:29.961Z
 
 ---
 
 ### Hacker News
-**[OpenAI 数学论文：奇异四维球面，光滑庞加莱猜想不成立](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)**
+**[巴西向谷歌开出YouTube虚假AI医生的罚单](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)**
 
-文章网址： https://githubcom/**OpenAI**/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026 评论网址： https://**new**s
+文章网址： https://latinamericanpostcom/business-and-finance/brazil-sends-**Google**-the-bill-for-youtubes-fake-ai-doctors/ 评论网址： https://**new**s
 
-📅 Sat, 05 Dec 2026 01:08:51 +0000
-
----
-
-### Hacker News
-**[我的OpenAI Dot在未经我询问的情况下有了一个发现](https://echo.ls/dots-cwc/)**
-
-文章网址：https://echols/dots-cwc/ 评论网址：https://**new**s
-
-📅 Sat, 05 Dec 2026 00:32:42 +0000
+📅 Sat, 05 Dec 2026 21:20:56 +0000
 
 ---
 
 ### Hacker News
-**[由于内部控制存在重大缺陷，英伟达推迟发布季度报告](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)**
+**[Anthropic 没有践行自己的理想](https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals)**
 
-文章网址：https://www.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645 评论网址：https://**new**s
+文章网址： https://wwwcom/posts/Drj97tmuiWF3e9Xya/**Anthropic**-is-not-living-up-to-its-ideals 评论网址： https://**new**s
 
-📅 Fri, 04 Dec 2026 22:12:40 +0000
-
----
-
-### Hacker News
-**[OpenAI 的矩阵乘法论文解决了计算机科学中一个更难的问题](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)**
-
-ph/vNsW4评论网址：https://**new**sid=50767519积分：110 #评论：15
-
-📅 Fri, 04 Dec 2026 22:01:24 +0000
+📅 Sat, 05 Dec 2026 20:43:01 +0000
 
 ---
 
 ### Hacker News AI
-**[人工智能领军人物就放弃人类自由意志的问题发生争执](https://www.axios.com/2026/11/25/anthropic-ai-human-control-debate-free-will)**
+**[Shafi Goldwasser：在人工智能时代，我们需要更多的加密技术，而不是更少](https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-anthropic-lattice/)**
 
-文章网址：https://www.com/2026/11/25/**Anthropic**-ai-human-control-debate-free-will 评论网址：https://**new**s
+文章网址： https://fortune.com/2026/12/04/ai-quantum-computing-cryptography-goldwasser-**Anthropic**-lattice/ 评论网址： https://**new**s
 
-📅 Sat, 05 Dec 2026 03:02:47 +0000
+📅 Sat, 05 Dec 2026 20:35:07 +0000
+
+---
+
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+标题：520：Web 服务器返回未知错误
+
+📅 2026-12-05T22:11:24.319Z
+
+---
+
+### X: OpenAI
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：目标网址返回错误 520：未知
+
+📅 2026-12-05T22:11:24.319Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-05T22:11:24.319Z
 
 ---
 
