@@ -1,12 +1,12 @@
 ---
 title: "2026年12月6日 - TZ日报"
-date: 2026-12-06T03:44:13.304Z
+date: 2026-12-06T22:18:56.089Z
 draft: false
 ---
 
 # 2026年12月6日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/6 03:44:13
+> 📊 今日汇总 38 条 · 🕐 2026/12/6 22:18:56
 
 ---
 
@@ -23,372 +23,364 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://openai.com/index/joint-statement-recent-advances-cryptography)**
+**[OpenAI和Anthropic关于密码学最新进展的联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography)**
 
-**OpenAI** and **Anthropic** report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standardswhich are unaffected
+**OpenAI** 和 **Anthropic** 报告了某些在线使用的加密技术的弱点，并支持更快地采用不受影响的 NIST 后量子标准
 
 📅 Sat, 05 Dec 2026 09:00:00 GMT
 
 ---
 
 ### TechCrunch AI Products
-**[OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
+**[OpenAI和Anthropic表示，新发现的加密漏洞“并非迫在眉睫的威胁”](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)**
 
-**OpenAI** and **Anthropic** **release**d a joint statement discussing recent research that apparently set off alarms at federal security agencies
+**OpenAI**和Anthropic**发布**了一份联合声明，讨论了最近的一项研究，该研究显然引起了联邦安全机构的警觉。
 
 📅 Sat, 05 Dec 2026 20:22:40 +0000
 
 ---
 
 ### OpenAI Blog
-**[Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)**
+**[为加利福尼亚州的公务员提供更多的人工智能使用机会](https://openai.com/index/expanding-ai-access-california-government)**
 
-Eligible California state and local agencies can get Chat**GPT** Enterprise with no monthly platform fee per user and 50% off usageLearn how to request a quote
+符合条件的加利福尼亚州和地方机构可以获得 Chat**GPT** Enterprise，无需支付每位用户的月度平台费，并可享受五折使用费优惠了解如何索取报价
 
 📅 Fri, 04 Dec 2026 16:00:00 GMT
 
 ---
 
-### OpenAI Blog
-**[Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)**
+### TechCrunch AI Products
+**[总检察长Todd Blanche认为Nvidia没有犯下任何罪行](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)**
 
-NightFalcon combines Intuit’s business context with **OpenAI**’s cyber capabilities to automate investigations and guide remediation
+美国司法部长在多个周日新闻节目中出面为英伟达辩护。
 
-📅 Thu, 03 Dec 2026 14:00:00 GMT
-
----
-
-### Google AI Blog
-![Introducing mid-conversation instructions in the Gemini API](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp)
-
-**[Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)**
-
-**update** system instructions and tools mid-conversation while preserving your prompt cache.
-
-📅 Thu, 03 Dec 2026 18:00:00 +0000
-
----
-
-### Google AI Blog
-![The latest AI news we announced in November 2026](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp)
-
-**[The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/)**
-
-Here are **Google**’s latest AI **update**s from November 2026
-
-📅 Thu, 03 Dec 2026 17:00:00 +0000
-
----
-
-### Google AI Blog
-![3 Gemini holiday trends — and prompts to try](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp)
-
-**[3 Gemini holiday trends — and prompts to try](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/)**
-
-See what **Gemini** trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try
-
-📅 Thu, 03 Dec 2026 14:00:00 +0000
+📅 Sun, 06 Dec 2026 20:29:22 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Jensen Huang does not recall](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
+**[Jensen Huang 不记得了](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)**
 
-Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony
+英伟达首席执行官黄仁勋在国会闭门听证会上138次表示“我不记得”，122次表示“我不知道”。
 
 📅 Sat, 05 Dec 2026 16:45:11 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[In new SEC filing, Nvidia faults its own bosses as Huang probe continues](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)**
+**[在新的SEC备案文件中，随着黄仁勋调查的继续，Nvidia将矛头指向了自己的高管。](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)**
 
-Explaining why its quarterly report is late, the company pointed to a problem with the "tone at the top
+该公司在解释季度报告为何逾期时指出，问题在于“高层基调”。
 
 📅 Sat, 05 Dec 2026 01:29:08 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[OpenAI’s annualized revenue reportedly hovers at $50B](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)**
+**[据报道，OpenAI的年化收入徘徊在500亿美元左右](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)**
 
-Revenue was reportedly stagnant for the quarterbut the company also had a billing issue with its two **new** frontier models
+据报道，本季度的收入停滞不前，但该公司在其两款全新前沿车型上也存在计费问题。
 
 📅 Sat, 05 Dec 2026 00:14:47 +0000
+
+---
+
+### OpenAI Blog
+**[Sierra 使用 Codex 在 2 天内完成了 3 个月的工作量](https://openai.com/business/customer-stories/sierra-internal-ai-codex)**
+
+Sierra使用Codex来构建和扩展内部AI平台，帮助员工查找答案、为会议做准备、交付代码等
+
+📅 Fri, 04 Dec 2026 00:00:00 GMT
+
+---
+
+### Hugging Face
+**[Ash：专为边缘计算打造的领先物理 AI 模型](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model)**
+
+Ash：专为边缘计算打造的领先物理 AI 模型
+
+📅 Fri, 04 Dec 2026 15:30:06 GMT
+
+---
+
+### Hugging Face
+**[欢迎使用 Qwen 4：端上尖端智能](https://huggingface.co/blog/qwen4)**
+
+欢迎使用 Qwen 4：端上尖端智能
+
+📅 Fri, 04 Dec 2026 00:00:00 GMT
 
 ---
 
 ## 🔬 前沿研究
 
 ### Science AI
-**[A good shake makes bubbles unpoppable, engineers discover](https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover)**
+**[工程师发现，用力摇晃会让气泡无法破裂](https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover)**
 
-Bubbles made of water and other liquids can last for days—even when poked and prodded
+由水和其他液体制成的气泡可以持续数天——即使被戳和捅也不破裂。
 
-📅 2026-12-06T03:41:26.323Z
-
----
-
-### Science AI
-**[Europe’s long-awaited rules for a ‘single market for research’ get lukewarm welcome](https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome)**
-
-Move to create more coherent approach to European R&D should have gone further, some researchers say
-
-📅 2026-12-06T03:41:26.323Z
+📅 2026-12-06T22:15:37.730Z
 
 ---
 
 ### Science AI
-**[Ancient islanders ferried wallabies across the open sea](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)**
+**[欧洲期待已久的“研究单一市场”规则未获热烈欢迎](https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome)**
 
-Animals may have been packed onboard as a “living pantry” 42,000 years ago
+一些研究人员表示，旨在形成更加协调一致的欧洲研发方法的举措本应走得更远。
 
-📅 2026-12-06T03:41:26.323Z
-
----
-
-### Science AI
-**[Researchers baffled by U.S. rollout of ultraprocessed food definition](https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition)**
-
-Kennedy says it is needed for better studies, but nutrition scientists disagree
-
-📅 2026-12-06T03:41:26.323Z
+📅 2026-12-06T22:15:37.730Z
 
 ---
 
 ### Science AI
-**[More than 20,000 academic journals boast dubious ‘impact factors’](https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors)**
+**[古老的岛民将小袋鼠渡过开阔的海域](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)**
 
-Investigation finds eight firms promising unproven metrics—and charging journals for the honor
+4.2万年前，人们可能将动物装上船，作为“活的储藏室”
 
-📅 2026-12-06T03:41:26.323Z
-
----
-
-### Science AI
-**[‘Paralyzing’: How Trump brought chaos and uncertainty to a top research school](https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school)**
-
-Along with funding woes, researchers at Boston University face anxiety and self-censorship
-
-📅 2026-12-06T03:41:26.323Z
+📅 2026-12-06T22:15:37.730Z
 
 ---
 
 ### Science AI
-**[NIH wants to require grantees to post their papers as preprints](https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints)**
+**[美国推出超加工食品定义，令研究人员感到困惑](https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition)**
 
-Proposed policy would speed dissemination of findings before they are peer reviewed
+肯尼迪表示，这是为了更好地开展研究，但营养学专家对此持不同意见。
 
-📅 2026-12-06T03:41:26.323Z
+📅 2026-12-06T22:15:37.730Z
 
 ---
 
 ### Science AI
-**[Quantum computers made of superconducting qubits reach milestone](https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone)**
+**[超过2万种学术期刊拥有可疑的“影响因子”](https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors)**
 
-But once-favored approach may still be overtaken by a fast-improving rival technology
+调查发现，有八家公司承诺提供未经证实的指标，并向期刊收取费用以换取荣誉
 
-📅 2026-12-06T03:41:26.323Z
+📅 2026-12-06T22:15:37.730Z
+
+---
+
+### Science AI
+**[“瘫痪”：特朗普如何给一所顶尖研究型大学带来混乱和不确定性](https://www.science.org/content/article/paralyzing-how-trump-brought-chaos-and-uncertainty-top-research-school)**
+
+除了资金困境外，波士顿大学的研究人员还面临着焦虑和自我审查的问题
+
+📅 2026-12-06T22:15:37.730Z
+
+---
+
+### Science AI
+**[美国国立卫生研究院（NIH）希望要求受资助者将他们的论文作为预印本发布](https://www.science.org/content/article/nih-wants-require-grantees-post-their-papers-preprints)**
+
+拟议的政策将加快研究结果的传播，使其在同行评审之前即可**发布**
+
+📅 2026-12-06T22:15:37.730Z
+
+---
+
+### Science AI
+**[由超导量子比特制成的量子计算机取得里程碑式进展](https://www.science.org/content/article/quantum-computers-made-superconducting-qubits-reach-milestone)**
+
+但曾经备受青睐的方法仍可能被迅速进步的竞争技术所超越。
+
+📅 2026-12-06T22:15:37.730Z
 
 ---
 
 ## 🌍 行业展望
 
-### The Verge
-![How to train your robot, with Odyssey CEO Oliver Cameron](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+**[谷歌的新人工智能模型正助力其重返与Anthropic和OpenAI竞争的行列](https://www.theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai)**
 
-**[How to train your robot, with Odyssey CEO Oliver Cameron](https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation)**
+企业正开始拥抱谷歌的新一代**Gemini**模型。独立分析机构将这些模型的能力评定为接近**Anthropic**和**OpenAI**的同类模型。
 
-If I was to try with **Claude** or **GPT** today to create a cyber attackThat is an extra dimension because at least now when I use **GPT** or **Claude**, I’m just interfacing between **GPT** or **Claude**
-
-📅 2026-12-05T15:00:00.000Z
+📅 2026-12-06T19:00:42.000Z
 
 ---
 
 ### The Information Technology
-![Buffett Was the Anti-Jensen](https://tii.imgix.net/article/pictures/newsletters-production/2ec0a5e2-e5bf-4311-82c1-f802c898950b-gSHDTk.avif?auto=compress)
+![巴菲特是詹森的反面](https://tii.imgix.net/article/pictures/newsletters-production/2ec0a5e2-e5bf-4311-82c1-f802c898950b-gSHDTk.avif?auto=compress)
 
-**[Buffett Was the Anti-Jensen](https://www.theinformation.com/articles/buffett-anti-jensen)**
+**[巴菲特是詹森的反面](https://www.theinformation.com/articles/buffett-anti-jensen)**
 
-“If you don’t have the first,” Buffett said, “the other two will kill youFalling Rental Rates **OpenAI** Expects Cash Burn to Surge to $45 Billion This Year
+“如果你没有第一条，”巴菲特说，“其他两条会让你死掉。租金下降 **OpenAI**预计今年的现金消耗将飙升至450亿美元
 
 📅 2026-12-05T16:01:33.000Z
 
 ---
 
 ### The Information Technology
-**[Anthropic, OpenAI Issue Rare Joint Statement on Cryptography](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)**
+**[Anthropic会铸币还是销毁代币？华尔街众说纷纭。](https://www.theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree)**
 
-**Anthropic** and **OpenAI** issued a rare joint statement Saturday seeking to calm fears about AI’s immediate impact on the cryptography that protects digital data while urging institutions to accelerate upgrades to their encryption systemsThe coordinated communiqué followed mounting concern over the
+**OpenAI**最近对现金消耗的预测——今年450亿美元，明年400亿美元——意味着在可预见的未来，Chat**GPT**的开发商与竞争对手**Anthropic**之间的差距将继续扩大。但根据对分析师对新上市的**Anthropic**的预测进行的评估，预期的差距程度差异很大。
+
+📅 2026-12-06T16:00:47.000Z
+
+---
+
+### The Information Technology
+**[Anthropic与OpenAI罕见地就密码学发表联合声明](https://www.theinformation.com/briefings/anthropic-openai-issue-rare-joint-statement-cryptography)**
+
+**Anthropic**和**OpenAI**周六发表了一份罕见的联合声明，旨在平息人们对人工智能对保护数字数据的加密技术的直接影响的担忧，同时敦促各机构加快对其加密系统的**升级**。这份联合公报是在人们对人工智能对加密技术的直接影响的担忧日益加剧之后发表的。
 
 📅 2026-12-05T19:28:57.000Z
 
 ---
 
 ### The Information Technology
-**[How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm](https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm)**
+**[软银是如何悄然收购一家与Megaspeed有关的数据中心公司的](https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm)**
 
-, an effort by SoftBank and Oracle to develop facilities for **OpenAI**authorities this fall, SoftBank sold SkyVault, one of the people said
+，这是软银和甲骨文为**OpenAI**开发设施所做的一项努力。今年秋天，软银出售了SkyVault，其中一位人士表示。
 
 📅 2026-12-05T18:08:01.000Z
 
 ---
 
 ### The Information Technology
-**[Anthropic Reveals Key Metrics in Answer to OpenAI Pacing Proposal](https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal)**
+**[Anthropic披露关键指标，回应OpenAI的进度提案](https://www.theinformation.com/briefings/anthropic-reveals-key-metrics-answer-openai-pacing-proposal)**
 
-**Anthropic** published key internal metrics about its AI models that show steep improvement over the past year and reveal that its internal models outperform what the company has publicly **release**dThe highly guarded figures **release**d Friday include data on how well the models can predict the next
+Anthropic**发布**了有关其人工智能模型的关键内部指标，这些指标显示出过去一年来的显著进步，并揭示其内部模型优于该公司公开**发布**的产品。周五**发布**的这些高度保密的数据包括有关模型预测下一个……的准确性的数据。
 
 📅 2026-12-04T22:14:57.000Z
 
 ---
 
 ### The Verge
-![OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![OpenAI和Anthropic发现了互联网加密技术的“弱点”](https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[OpenAI and Anthropic found ‘weaknesses’ in internet cryptography](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)**
+**[OpenAI和Anthropic发现了互联网加密技术的“弱点”](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography)**
 
-**OpenAI** and **Anthropic** **release**d a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet securityresearchers at **OpenAI** and **Anthropic** separately found weaknes … Read the full story at The Verge
+**OpenAI**和Anthropic**发布**联合声明，称他们分别发现了互联网安全底层加密技术的弱点。**OpenAI**和**Anthropic**的研究人员分别发现了弱点……在The Verge上阅读全文
 
 📅 2026-12-05T19:49:32.000Z
 
 ---
 
 ### The Information Technology
-**[Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls](https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls)**
+**[英伟达以内部控制存在“重大缺陷”为由延迟提交季度报告](https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls)**
 
-Nvidia’s filing said it “did not design and maintain an effective control environment as senior management failed to set an appropriate tone at the top” The filing mentions additional details about the board investigation
+Nvidia 的备案文件称，“由于高层管理人员未能自上而下地设定适当的基调，公司未能设计和维护有效的控制环境。”该备案文件还提到了有关董事会调查的更多细节。
 
 📅 2026-12-05T20:13:34.000Z
 
 ---
 
-### The Information Technology
-**[Huang Says Trump Asked for 50% of Nvidia China Chip Sales ](https://www.theinformation.com/briefings/huang-says-trump-asked-50-nvidia-china-chip-sales)**
-
-President Donald Trump initially asked for a 50% share of Nvidia’s chip sales in ChinaThose were among the details in a 253-page transcript of the
-
-📅 2026-12-05T04:27:19.000Z
-
----
-
 ## 📦 GitHub热门
 
-### GitHub Active (Python)
-![rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools](https://avatars.githubusercontent.com/u/76467478?v=4)
+### GitHub Active (AI/ML)
+![burn：burn 是新一代张量库和深度学习框架，在灵活性、效率和可移植性方面毫不妥协。](https://avatars.githubusercontent.com/u/111992358?v=4)
 
-**[rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools](https://github.com/morluto/rea)**
+**[burn：burn 是新一代张量库和深度学习框架，在灵活性、效率和可移植性方面毫不妥协。](https://github.com/tracel-ai/burn)**
 
-⭐ 490,609 star · 118502 fork · TypeScript · Reverse engineer anything, Reimagine everythingRE anything from app behavior down to native binaries
+407 个星标 · 1152 个分叉 · Rust · Burn 是新一代张量库和深度学习框架，在灵活性、效率和可移植性方面毫不妥协。
 
-📅 2026-12-06T03:40:42Z
+📅 2026-12-06T22:11:14Z
 
 ---
 
 ### GitHub Active (AI/ML)
-![tensorflow: An Open Source Machine Learning Framework for Everyone](https://avatars.githubusercontent.com/u/15658638?v=4)
+![Lance：面向多模态AI的开放湖仓格式。使用 2 行代码从 Parquet 进行转换，实现快 100 倍的随机访问、向量索引和数据版本控制。兼容Pandas、DuckDB、Polars、Pyarrow和PyTorch，未来还将推出更多集成。](https://avatars.githubusercontent.com/u/243204601?v=4)
 
-**[tensorflow: An Open Source Machine Learning Framework for Everyone](https://github.com/tensorflow/tensorflow)**
+**[Lance：面向多模态AI的开放湖仓格式。使用 2 行代码从 Parquet 进行转换，实现快 100 倍的随机访问、向量索引和数据版本控制。兼容Pandas、DuckDB、Polars、Pyarrow和PyTorch，未来还将推出更多集成。](https://github.com/lance-format/lance)**
 
-⭐ 201,403 star · 77315 fork · C++ · An Open Source Machine Learning Framework for Everyone
+⭐ 7,427颗星 · 980个分叉 · Rust · 用于多模态AI的开放湖仓格式兼容Pandas、DuckDB、Polars、Pyarrow和PyTorch，更多集成即将**推出**
 
-📅 2026-12-06T03:38:18Z
-
----
-
-### GitHub Active (Python)
-![unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.](https://avatars.githubusercontent.com/u/150920049?v=4)
-
-**[unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.](https://github.com/unslothai/unsloth)**
-
-⭐ 81,271 star · 7680 fork · Python · Local UI to run and train LLMs and diffusion modelsSupports GGUF, MLX, Qwen4, **DeepSeek**-V4
-
-📅 2026-12-06T03:41:19Z
+📅 2026-12-06T22:12:24Z
 
 ---
 
-### GitHub Active (AI/ML)
-![nautilus_trader: Production-grade Rust-native trading engine with deterministic event-driven architecture](https://avatars.githubusercontent.com/u/33360632?v=4)
+### GitHub New (New AI)
+![🆕 Flux-Local-Ai-Windows：Flux Local Ai 是一款独立的 Windows x64 发行版，具有可配置的热键、可选的屏幕面板和本地配置文件。](https://avatars.githubusercontent.com/u/342811023?v=4)
 
-**[nautilus_trader: Production-grade Rust-native trading engine with deterministic event-driven architecture](https://github.com/nautechsystems/nautilus_trader)**
+**[🆕 Flux-Local-Ai-Windows：Flux Local Ai 是一款独立的 Windows x64 发行版，具有可配置的热键、可选的屏幕面板和本地配置文件。](https://github.com/TopDeliverer/Flux-Local-Ai-Windows)**
 
-⭐ 32,074 star · 4425 fork · Rust · Production-grade Rust-native trading engine with deterministic event-driven architecture
+⭐ 96 star (新项目) · N/A · Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeysan optional on-screen panel
 
-📅 2026-12-06T03:38:29Z
+📅 2026-12-06T00:07:09Z
+
+---
+
+### GitHub New (New AI)
+![🆕 Flux-Local-Ai-Portable：Flux Local Ai 提供一个便携式 Windows x64 分发版，带有可选的覆盖层、可配置的键和本地设置管理功能。](https://avatars.githubusercontent.com/u/342811516?v=4)
+
+**[🆕 Flux-Local-Ai-Portable：Flux Local Ai 提供一个便携式 Windows x64 分发版，带有可选的覆盖层、可配置的键和本地设置管理功能。](https://github.com/Toothulcompact/Flux-Local-Ai-Portable)**
+
+⭐ 96 star (新项目) · N/A · Flux Local Ai provides a portable Windows x64 distribution with an optional overlayand local settings management
+
+📅 2026-12-06T00:07:08Z
 
 ---
 
 ## 💬 社交动态
 
 ### Hacker News
-**[Claude Coke: Would Al agents buy cocaine from the dark web?](https://ghollbeck.github.io/claude-coke-blog/)**
+**[Gemini API 中的中途对话系统指令](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/)**
 
-Article URL: https://ghollbeckio/**Claude**-coke-blog/ Comments URL: https://**new**s
+文章网址： https://blog.**Google**/innovation-and-ai/technology/developers-tools/**Gemini**-api-mid-conversation-**update**s/ 评论网址： https://**new**s.**Google**.com/publications/CAAqMHgA
 
-📅 Sun, 06 Dec 2026 00:06:27 +0000
+📅 Sun, 06 Dec 2026 17:08:35 +0000
+
+---
+
+### X: OpenAI
+**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+网址来源： http://twitter.com/**OpenAI**
+
+📅 2026-12-06T22:17:16.093Z
+
+---
+
+### X: DeepSeek
+**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+
+网址来源： http://twitter.com/**DeepSeek**_ai
+
+📅 2026-12-06T22:17:22.711Z
 
 ---
 
 ### Hacker News
-**[I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)**
+**[卢特尼克对英伟达调查的干预之深，以至于他的下属不得不向联邦调查局求助](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi)**
 
-Article URL: https://oleksgorpynichcom/blog/**Claude**-drone Comments URL: https://**new**s
+文章网址：https://**new**republic.com/post/218584/lutnick-interfered-nvidia-probes-deputies-fbi 评论网址：https://**new**s
 
-📅 Sat, 05 Dec 2026 23:13:03 +0000
-
----
-
-### Hacker News
-**[Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)**
-
-Article URL: https://hazyresearchedu/blog/2026-11-25-platos-key Comments URL: https://**new**s
-
-📅 Sun, 06 Dec 2026 02:30:00 +0000
+📅 Sun, 06 Dec 2026 20:21:36 +0000
 
 ---
 
-### Hacker News
-**[NSF – Accelerated Bachelor's to PhD (AccelPhD)](https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd)**
+### Hacker News AI
+**[提示缓存使我的 AI 代理便宜了 3 倍，然后测试开始出现问题](https://limascloud.com/2026/12/06/mergecrew-claudedvan-round-two-part-1/)**
 
-Article URL: https://wwwgov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://**new**s
+文章网址： https://limascloud.com/2026/12/06/mergecrew-**Claude**dvan-round-two-part-1/ 评论网址： https://**new**s
 
-📅 Sun, 06 Dec 2026 02:29:31 +0000
-
----
-
-### Hacker News
-**[Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)**
-
-Article URL: https://wwwint/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://**new**s
-
-📅 Sun, 06 Dec 2026 02:14:12 +0000
+📅 Sun, 06 Dec 2026 20:44:44 +0000
 
 ---
 
-### Hacker News
-**[Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)**
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://vivapub/openmusictheory/ Comments URL: https://**new**s
+标题：520：Web 服务器返回未知错误
 
-📅 Sun, 06 Dec 2026 02:03:12 +0000
-
----
-
-### Hacker News
-**[Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)**
-
-Article URL: https://githubcom/ActionRetro/nugget-linux Comments URL: https://**new**s
-
-📅 Sun, 06 Dec 2026 00:37:45 +0000
+📅 2026-12-06T22:17:16.093Z
 
 ---
 
-### Hacker News
-**[The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)**
+### X: OpenAI
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://hatcherybuild/blog/the-bitter-lesson-for-agent-memory Comments URL: https://**new**s
+警告：目标网址返回错误 520：
 
-📅 Sun, 06 Dec 2026 00:06:28 +0000
+📅 2026-12-06T22:17:16.093Z
+
+---
+
+### X: OpenAI
+**[警告：此页面可能尚未完全加载，请考虑明确指定超时时间。](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：此页面可能尚未完全加载，请考虑明确指定超时时间。
+
+📅 2026-12-06T22:17:16.093Z
 
 ---
 
