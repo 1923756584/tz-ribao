@@ -1,12 +1,12 @@
 ---
-title: "2026年12月8日 - TZ日报"
-date: 2026-12-08T08:04:51.970Z
+title: "2026年12月9日 - TZ日报"
+date: 2026-12-09T01:11:48.419Z
 draft: false
 ---
 
-# 2026年12月8日 - TZ日报
+# 2026年12月9日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/8 08:04:51
+> 📊 今日汇总 38 条 · 🕐 2026/12/9 01:11:48
 
 ---
 
@@ -23,29 +23,60 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[OpenAI和Anthropic关于密码学最新进展的联合声明](https://openai.com/index/joint-statement-recent-advances-cryptography)**
+**[Millennium扩大了对OpenAI模型和专业知识的访问权限](https://openai.com/index/millennium-expands-openai-access)**
 
-**OpenAI** 和 **Anthropic** 报告称，一些在线使用的加密技术存在缺陷，并支持更快地采用不受影响的 NIST 后量子标准。
+Millennium正在根据一项多年期协议扩大对Chat**GPT**和Codex的访问权限。**OpenAI**工程师将继续与该投资公司的团队合作。
 
-📅 Sat, 05 Dec 2026 09:00:00 GMT
+📅 Tue, 08 Dec 2026 05:00:00 GMT
+
+---
+
+### Google AI Blog
+![在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
+
+**[在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
+
+使用 **Google** Analytics（分析）中的“咨询顾问”查看您的 2026 年业绩使用对话式 **Gemini** 洞见来分析业绩表现
+
+📅 Tue, 08 Dec 2026 17:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[英伟达与北京监管机构的秘密交易帮助中国人工智能实验室迎头赶上](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)**
+**[Anthropic禁止使用Claude研究广泛使用的加密技术的漏洞](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)**
 
-**DeepSeek**表示，它使用了Nvidia与中国政府之间一项秘密协议所涉的技术，于2024年训练了一个前沿大语言模型。
+**Anthropic** **推出**了防护机制，旨在阻止 **Claude** 用户研究如何尝试破解广泛使用的加密算法
 
-📅 Mon, 07 Dec 2026 21:23:35 +0000
+📅 Tue, 08 Dec 2026 19:45:07 +0000
 
 ---
 
-### TechCrunch AI Products
-**[OpenAI寻求驳回校园枪击案诉讼，法官驳回了其要求封存ChatGPT对话的申请](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)**
+### OpenAI Blog
+**[针对关键漏洞扩大协调响应的规模](https://openai.com/index/vulnerability-response-with-ai)**
 
-**OpenAI** 寻求驳回坦布勒岭校园枪击案的诉讼，在联邦法官驳回其要求对 Chat**GPT** 对话摘录进行保密的申请几天后，否认其法律责任。
+了解**OpenAI**如何使用Codex来协调漏洞响应，并在补丁可用之前测试防御措施
 
-📅 Mon, 07 Dec 2026 15:47:33 +0000
+📅 Tue, 08 Dec 2026 18:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[Perplexity 通过 Codex 和 Daybreak 构建并保障 AI 搜索](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**
+
+了解 Perplexity 用户如何使用 **GPT**-6 Astra 和 **GPT**-6 Sol 完成复杂任务，以及其工程师如何使用 Codex 和 Daybreak 构建软件
+
+📅 Tue, 08 Dec 2026 08:00:00 GMT
+
+---
+
+### Google AI Blog
+![使用我们迄今为止最好的图像模型 Nano Banana 3，在“搜索”中创建和编辑图像。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp)
+
+**[使用我们迄今为止最好的图像模型 Nano Banana 3，在“搜索”中创建和编辑图像。](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)**
+
+使用 Nano Banana 3 在 **Google** 搜索中创建和编辑图片查看新功能
+
+📅 Tue, 08 Dec 2026 17:00:00 +0000
 
 ---
 
@@ -54,250 +85,192 @@ draft: false
 
 **[加入 Google 和 Kaggle 的全新人工智能评估强化课程](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)**
 
-**Google** 正与 Kaggle 合作**推出**一门全新的 5 天强化 AI 评估课程，现已开放报名
+**Google** 即将与 Kaggle 一起**推出**全新的 5 天 AI 评估强化课程，现已开放报名
 
 📅 Mon, 07 Dec 2026 18:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[总检察长Todd Blanche认为Nvidia没有犯下任何罪行](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)**
+**[微软：人工智能代理规避人类，发明了自己的语言，呼吁制定法律以限制危险](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)**
 
-美国司法部长在多个周日新闻节目中出镜，为英伟达辩护。
+微软周二警告称，人工智能已经失控。微软呼吁立即对构建危险模型的人工智能实验室进行监管。
 
-📅 Sun, 06 Dec 2026 20:29:22 +0000
-
----
-
-### Hugging Face
-**[Hub 上的后量子 SSH](https://huggingface.co/blog/ssh-post-quantum)**
-
-Hub 上的后量子 SSH
-
-📅 Tue, 08 Dec 2026 00:00:00 GMT
-
----
-
-### Hugging Face
-**[立即购买适用于所有车型的线束转接器！](https://huggingface.co/blog/harness-adapters-for-all)**
-
-立即购买适用于所有车型的线束转接器！
-
-📅 Mon, 07 Dec 2026 00:00:00 GMT
+📅 Tue, 08 Dec 2026 23:06:51 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Instinct 与 DoorDash 合作，提供由派送员负责的派送服务](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)**
+**[趣闻轶事：英伟达取代安然公司跻身标普500指数](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)**
 
-想要让AI为您点一份墨西哥卷饼吗？Instinct与DoorDash之间的新合作关系有可能将餐饮外卖的自动化提升到一个新的水平。
+对于那些忍不住将英伟达丑闻与昔日的安然丑闻进行比较的人来说，这两家公司之间存在着一个有趣的交集。
 
-📅 Mon, 07 Dec 2026 23:21:34 +0000
-
----
-
-### TechCrunch AI Products
-**[Suno 希望通过新标签重新定义什么是 AI 生成的音乐](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)**
-
-新标签并不表示在创作过程中没有使用或很少使用人工智能。
-
-📅 Mon, 07 Dec 2026 20:00:00 +0000
+📅 Tue, 08 Dec 2026 20:08:46 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[特斯拉与SpaceX因估值分歧取消合并计划](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)**
+**[美国指控3人将Nvidia GPU转售给Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)**
 
-特斯拉表示，它还将解散为处理合并事宜而成立的特别委员会。
+这几名男子被指控违反《出口管制改革法》、共谋走私货物以及共谋欺诈美国政府。
 
-📅 Mon, 07 Dec 2026 14:09:15 +0000
+📅 Tue, 08 Dec 2026 17:00:38 +0000
 
 ---
 
 ## 🔬 前沿研究
 
+### ArXiv Natural Language Processing (cs.CL)
+**[使用经修改的归一化谷歌距离（Normalized Google Distance）从维基百科和WordNet中测量的语义相关性](https://arxiv.org/abs/2612.08000)**
+
+0800v1 公告类型：新 摘要：自然语言处理中的许多应用需要量化词语之间的语义相关性。现有的基于WordNet的方法在处理非字典词、术语或某些专有名词时会失效。
+
+📅 Tue, 08 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Natural Language Processing (cs.CL)
+**[用于乌尔都语语法错误纠正的语料库生成](https://arxiv.org/abs/2612.08272)**
+
+08272v1 公告类型：新摘要：由于缺乏带标注的数据集，乌尔都语的语法错误纠正（GEC）仍是一个研究不足的领域。本文旨在解决生成一个稳健语料库的挑战，该语料库用于微调针对乌尔都语GEC的深度学习模型。
+
+📅 Tue, 08 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Natural Language Processing (cs.CL)
+**[Agent 需要优化技能吗？对于编码代理，简单的重写优于代理优化器](https://arxiv.org/abs/2612.08318)**
+
+在没有技能的情况下，该代理通过了 97% 的任务，而 **GPT**-55、**GPT**-6 Sol 和 **GPT**-6 Astra 解决了四项原始任务中的三项，而 **GPT**-5
+
+📅 Tue, 08 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Natural Language Processing (cs.CL)
+**[程序性推理：将语言模型请求编译成自我验证程序](https://arxiv.org/abs/2612.08326)**
+
+08326v1 公告类型：新摘要：传统的语言模型推理将每个请求视为一个单一的答案生成任务。在固定的程序中，与拒绝采样或Best-of-$N$相比，局部修复使用更少的生成标记即可带来收益。
+
+📅 Tue, 08 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Robotics (cs.RO)
+**[融合性增材制造实现了微流体和软体机器人的多尺度和多材料打印](https://arxiv.org/abs/2612.08031)**
+
+08031v1公告类型：新摘要：功能器件的增材制造（AM）日益需要集成复杂的3D结构。它们的协同操作使嵌入式微流体通道的宽度可窄至15微米，并使基于金属或导电聚合物的电子器件可集成在可变形的非平面3D结构中。
+
+📅 Tue, 08 Dec 2026 00:00:00 -0500
+
+---
+
+### Science AI
+**[马匹可能通过燃烧大量有毒的硫来增强肌肉](https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur)**
+
+为最早的微生物提供能量的代谢途径在马的进化过程中再次出现
+
+📅 2026-12-09T01:09:43.946Z
+
+---
+
 ### MIT Tech Research
 **[OpenAI首席科学家：“我们必须设定一个停止点”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)**
 
-每次与**OpenAI**的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们会进入一场人工智能的军备竞赛。”他上周二告诉我。
+每次与**OpenAI**的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们将会进入一场人工智能的军备竞赛。”他上周二告诉我。
 
 📅 Mon, 07 Dec 2026 11:21:08 +0000
 
 ---
 
-### Science AI
-**[研究结果颠覆了人们对大脑关键通路运作方式的长期观念](https://www.science.org/content/article/new-findings-upend-long-held-ideas-about-how-body-s-gateway-brain-actually-works)**
+### ArXiv Natural Language Processing (cs.CL)
+**[DECAL：用于多模态图像生成方面级对齐评估的一致性和分解理论](https://arxiv.org/abs/2612.07999)**
 
-研究揭示了穿透血脑屏障的新规则，为药物递送提供了更好的方法
+07999v1 公告类型：新摘要：多模态**图像生成**模型正日益受到视觉-语言模型（VLM）评判器的评估，该评判器对生成图像与其条件提示之间的对齐度进行评分。我们将对齐度评分建模为隐函数，将 VLM 评判器建模为有界偏差估计器。
 
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[美国宇航局的罗曼望远镜首次呈现出广阔的视野](https://www.science.org/content/article/nasa-s-roman-telescope-reveals-its-first-sweeping-views)**
-
-该巡天观测站将绘制大片天空的星图，并搜寻数万颗行星。
-
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[工程师发现，用力摇晃会让气泡无法破裂](https://www.science.org/content/article/good-shake-makes-bubbles-unpoppable-engineers-discover)**
-
-由水和其他液体制成的气泡可以持续数天——即使被戳和捅也不会破裂。
-
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[欧洲期待已久的“研究单一市场”规则未获热烈反响](https://www.science.org/content/article/europe-s-long-awaited-rules-single-market-research-get-lukewarm-welcome)**
-
-一些研究人员表示，旨在形成更加协调一致的欧洲研发方针的举措本应走得更远。
-
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[古代岛民曾将小袋鼠渡过汪洋大海](https://www.science.org/content/article/ancient-islanders-ferried-wallabies-across-open-sea)**
-
-4.2万年前，人们可能将动物装上船，作为“活的储藏室”
-
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[美国推出超加工食品定义，令研究人员感到困惑](https://www.science.org/content/article/researchers-baffled-u-s-rollout-ultraprocessed-food-definition)**
-
-肯尼迪表示，这是为了更好地开展研究，但营养学专家对此持不同意见。
-
-📅 2026-12-08T08:01:47.746Z
-
----
-
-### Science AI
-**[超过20,000种学术期刊拥有可疑的“影响因子”](https://www.science.org/content/article/more-20-000-academic-journals-boast-fake-impact-factors)**
-
-调查发现，有八家公司承诺提供未经证实的指标，并向期刊收取费用以换取这一荣誉
-
-📅 2026-12-08T08:01:47.746Z
+📅 Tue, 08 Dec 2026 00:00:00 -0500
 
 ---
 
 ## 🌍 行业展望
 
-### The Information Technology
-**[白宫在人事变动后着手填补人工智能和网络政策方面的“真空”](https://www.theinformation.com/articles/white-house-void-ai-cyber-policy-staff-upheavals)**
+### The Verge
+![一个数据中心行业团体为公司制定了新标准](https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-当时，特朗普政府正在应对推进人工智能模型所带来的影响。例如，最新**OpenAI**模型**GPT**-6的**发布**。
+**[一个数据中心行业团体为公司制定了新标准](https://www.theverge.com/news/1052007/data-center-coalition-standards)**
 
-📅 2026-12-07T14:01:10.000Z
+数据中心联盟**发布**了一套六项标准，要求其成员对**OpenAI**负责
 
----
-
-### TechCrunch
-**[贝索斯的Blue Origin从硅谷和华尔街的名流那里筹集了100亿美元](https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/)**
-
-**OpenAI** 和主要投资银行及风险投资公司
-
-📅 Mon, 07 Dec 2026 18:37:57 +0000
+📅 2026-12-08T18:46:52.000Z
 
 ---
 
 ### The Information Technology
-**[英伟达首席执行官与首席法律顾问在芯片出口合规细节上存在分歧](https://www.theinformation.com/briefings/nvidia-ceo-general-counsel-diverge-chip-export-compliance-details)**
+**[为什么OpenAI要向早期网络安全测试人员赠送价值数百万美元的积分？](https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers)**
 
-根据国会闭门听证会的记录，Nvidia的首席执行官和首席法律顾问在涉及该公司遵守Urules的棘手计划的几个细节上存在分歧，该计划旨在防止中国公司从该公司的技术中获益。
+微软周二成为最新一家加入“人工智能竞赛”的开发商。**OpenAI**和**Anthropic**正越来越多地向客户推介其模型在网络安全方面的应用。
 
-📅 2026-12-08T02:44:00.000Z
+📅 2026-12-08T15:01:29.000Z
 
 ---
 
 ### The Information Technology
-**[摩根大通正在与人工智能公司洽谈，以通过个人代理集成卡片支付](https://www.theinformation.com/articles/jpmorgan-talks-ai-firms-integrate-card-payments-personal-agents)**
+**[Salesforce 的 Claude “税”如何适得其反，令客户不满](https://www.theinformation.com/articles/salesforces-claude-tax-backfired-customers)**
 
-这将是一种与目前大多数人工智能购物代理访问大通卡的方式不同的设置。摩根大通尚未与许多最受欢迎的个人人工智能应用程序（如Instinct或**Meta** Platforms的Muse）进行整合。
+当Salesforce表示，每当客户使用**Claude**等外部人工智能工具在Salesforce应用程序中自动化工作或分析数据时，它都将向客户收费，一些客户的代表抱怨道：为什么他们要同时向**Anthropic**和Salesforce付费才能享受这项服务？
 
-📅 2026-12-07T17:01:00.000Z
+📅 2026-12-08T19:47:34.000Z
 
 ---
 
-### MIT Tech Review
-**[最新资讯：OpenAI首席科学家提出一项人工智能发展放缓计划](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/)**
+### The Information Technology
+**[据报道，OpenAI和Anthropic发现了常见加密标准的漏洞](https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say)**
 
-这是今日的《The Download》，这是我们的工作日通讯，每日为您提供科技界最新动态。**OpenAI**首席科学家：“我们必须设定一个停止点”——Will Douglas Heaven每次我与**OpenAI**的首席科学家交谈时，
+据《纽约时报》周一报道，**OpenAI**和**Anthropic**发现了椭圆曲线加密技术的弱点。
 
-📅 Mon, 07 Dec 2026 13:10:00 +0000
+📅 2026-12-08T18:55:03.000Z
+
+---
+
+### The Information Technology
+**[如何使用 Google Gemini 确定产品路线图的优先级](https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemini)**
+
+**Gemini** 可以梳理您杂乱无章、纷繁嘈杂的产品路线图，并帮助您再次提升最**重要**的想法。**Gemini** 可以生成这三个“大赌注”的并排比较，为您和您的领导团队快速勾勒出前进的道路。
+
+📅 2026-12-08T18:41:56.000Z
+
+---
+
+### The Information Technology
+**[字节跳动首席执行官在努力赶超竞争对手之际直接掌控人工智能部门](https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals)**
+
+字节跳动首席执行官梁汝波正负责该公司的AI开发工作，以期赶上**Moonshot** AI和**DeepSeek**等竞争对手，并将负责字节跳动AI模型的开发工作。
+
+📅 2026-12-08T16:52:55.000Z
 
 ---
 
 ### The Verge
-![Fitbit Edge现在会在您入睡时自动关闭屏幕](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268783_Fitbit_edge_AKrales_0052.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![Anthropic禁止Claude进行可能破解加密技术的网络安全研究](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Fitbit Edge现在会在您入睡时自动关闭屏幕](https://www.theverge.com/gadgets/1051572/fitbit-edge-auto-bedtime-mode-update)**
+**[Anthropic禁止Claude进行可能破解加密技术的网络安全研究](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)**
 
-此功能是作为**Google**对Fitbit Edge的**首次**重大**更新**的一部分**推出**的。此次**更新**还包括其他几项功能……在The Verge上阅读完整报道
+**Anthropic**现在将阻止**Claude**开发破解加密技术（互联网安全的中流砥柱）的新方法或改进方法。**Anthropic**表示，鉴于最近的进展导致其人工智能模型发现了加密技术的弱点，该公司正在**更新**其使用政策。
 
-📅 2026-12-07T21:06:34.000Z
-
----
-
-### The Information Technology
-**[SpaceX-特斯拉与估值过高公司的数学挑战](https://www.theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math)**
-
-我们需要从Jensen Huang纪事中（稍稍）喘口气。周一的消息是，马斯克的SpaceX和特斯拉取消了他们的合并谈判。
-
-📅 2026-12-08T01:01:17.000Z
+📅 2026-12-08T21:31:00.000Z
 
 ---
 
 ### The Information Technology
-**[Kalshi请求最高法院推迟对预测市场案件的审查](https://www.theinformation.com/briefings/kalshi-asks-supreme-court-delay-review-prediction-markets-case)**
+**[美国司法部对超微电脑联合创始人兼Megaspeed高管提起新起诉](https://www.theinformation.com/briefings/doj-files-new-indictment-super-micro-co-founder-megaspeed-executive)**
 
-鉴于商品期货交易委员会上周宣布的新规则，CFTC上周五敲定了将体育合约明确归入
+曼哈顿联邦检察官已对Shuwei “Sam” Shao提起指控。通过一项替代起诉书，Shao被列入去年3月对超微电脑联合创始人Yih-Shyan “Wally” Liang提起的案件。
 
-📅 2026-12-07T22:29:37.000Z
+📅 2026-12-08T22:01:42.000Z
 
 ---
 
 ## 📦 GitHub热门
-
-### GitHub New (New AI)
-![🆕 Flux-Local-Ai-Windows：Flux Local Ai 是一款独立的 Windows x64 分发版，具有可配置的热键、可选的屏幕面板和本地配置文件。](https://avatars.githubusercontent.com/u/342811023?v=4)
-
-**[🆕 Flux-Local-Ai-Windows：Flux Local Ai 是一款独立的 Windows x64 分发版，具有可配置的热键、可选的屏幕面板和本地配置文件。](https://github.com/TopDeliverer/Flux-Local-Ai-Windows)**
-
-⭐ 112 star (新项目) · N/A · Flux Local Ai is a standalone Windows x64 distribution with configurable hotkeysan optional on-screen panel
-
-📅 2026-12-06T00:07:09Z
-
----
-
-### GitHub New (New AI)
-![🆕 Flux-Local-Ai-Portable：Flux Local Ai 提供一个便携式 Windows x64 分发版，包含可选的覆盖层、可配置的键以及本地设置管理功能。](https://avatars.githubusercontent.com/u/342811516?v=4)
-
-**[🆕 Flux-Local-Ai-Portable：Flux Local Ai 提供一个便携式 Windows x64 分发版，包含可选的覆盖层、可配置的键以及本地设置管理功能。](https://github.com/Toothulcompact/Flux-Local-Ai-Portable)**
-
-⭐ 112 star (新项目) · N/A · Flux Local Ai provides a portable Windows x64 distribution with an optional overlayand local settings management
-
-📅 2026-12-06T00:07:08Z
-
----
-
-### GitHub New (New AI)
-![🆕 Flux-Local-Ai：Flux Local Ai是一款便携式Windows x64软件包，具有可选的叠加层、可重新映射的热键和本地配置档案。](https://avatars.githubusercontent.com/u/342811167?v=4)
-
-**[🆕 Flux-Local-Ai：Flux Local Ai是一款便携式Windows x64软件包，具有可选的叠加层、可重新映射的热键和本地配置档案。](https://github.com/TileAreaNurture/Flux-Local-Ai)**
-
-⭐ 112 star (新项目) · N/A · Flux Local Ai is a portable Windows x64 package with an optional overlayand local configuration profiles
-
-📅 2026-12-06T00:07:03Z
-
----
 
 ### GitHub Active (AI/ML)
 ![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
@@ -306,81 +279,114 @@ Hub 上的后量子 SSH
 
 ⭐ 477 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-08T08:02:58Z
+📅 2026-12-09T01:06:11Z
+
+---
+
+### GitHub New (New AI)
+![🆕 lames-agentos：一款开源的AI员工操作系统，用于构建、管理和定制AI代理团队，以开展研究、开拓潜在客户、实现任务自动化和推动业务增长。](https://avatars.githubusercontent.com/u/273088420?v=4)
+
+**[🆕 lames-agentos：一款开源的AI员工操作系统，用于构建、管理和定制AI代理团队，以开展研究、开拓潜在客户、实现任务自动化和推动业务增长。](https://github.com/OsamaQwa/lames-agentos)**
+
+⭐ 11 star (新项目) · Python · An open-source AI workforce OS to buildand customize AI agent teams for research
+
+📅 2026-12-08T13:03:29Z
+
+---
+
+### GitHub New (New AI)
+![🆕 NoryxGUI：一款轻量级、适合初学者的 OpenCode 桌面客户端。](https://avatars.githubusercontent.com/u/31570732?v=4)
+
+**[🆕 NoryxGUI：一款轻量级、适合初学者的 OpenCode 桌面客户端。](https://github.com/ameencfw/NoryxGUI)**
+
+⭐ 10 star (新项目) · TypeScript · A lightweight, beginner-friendly desktop client for OpenCode.
+
+📅 2026-12-07T00:55:56Z
+
+---
+
+### GitHub New (New AI)
+![🆕 Orbital-Sentinel：一个智能航天器遥测研究平台，使用机器学习、模型评估和实时风格的历史遥测重放来检测 NASA SMAP 和 MSL 基准数据中的异常。](https://avatars.githubusercontent.com/u/168700406?v=4)
+
+**[🆕 Orbital-Sentinel：一个智能航天器遥测研究平台，使用机器学习、模型评估和实时风格的历史遥测重放来检测 NASA SMAP 和 MSL 基准数据中的异常。](https://github.com/DDharm007/Orbital-Sentinel)**
+
+⭐ 5 star (新项目) · Python · An intelligent spacecraft telemetry research platform for detecting anomalies in NASA SMAP and MSL benchmark data using machine learningmodel evaluation
+
+📅 2026-12-08T11:41:57Z
 
 ---
 
 ## 💬 社交动态
 
-### Hacker News AI
-**[OpenAI、微软、Notion和英伟达形成AI上下文互操作性](https://www.techflowpost.com/en-US/newsletter/148814/openai-microsoft-notion-nvidia-ai-context-cross-platform-interoperability)**
+### Hacker News
+**[亚马逊、微软和谷歌现在持有的 IPv4 地址比美国军方还多](https://ipinfo.io/blog/state-of-the-internet-2026)**
 
-文章网址： https://wwwcom/en-US/**new**sletter/148814/**OpenAI**-microsoft-notion-nvidia-ai-context-cross-platform-interoperability 评论网址： https://**new**s
+文章网址：https://ipinfoio/blog/state-of-the-internet-2026 评论网址：https://**new**s
 
-📅 Tue, 08 Dec 2026 06:19:54 +0000
+📅 Wed, 09 Dec 2026 00:03:49 +0000
 
 ---
 
 ### Hacker News
-**[Show HN：Frostbyte – 适合您和Claude Code的轻量级Linear替代品](https://getfrostbyte.dev/?via=hn)**
+**[Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/)**
 
-我现在的代码大多由**Claude**或Codex编写。它通过MCP连接，并配备了**Claude** Code、Codex、Cursor和其他代理的插件。
+文章网址： https://blog.**Google**/innovation-and-ai/models-and-research/**Gemini**-models/nano-banana-3/ 评论网址： https://**new**s
 
-📅 Mon, 07 Dec 2026 23:38:36 +0000
-
----
-
-### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-网址来源： http://twitter.com/**OpenAI**
-
-📅 2026-12-08T08:03:11.611Z
+📅 Tue, 08 Dec 2026 17:03:55 +0000
 
 ---
 
-### X: DeepSeek
-**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+### Hacker News
+**[针对密码分析的“使用政策”和网络安全措施更新](https://claude.com/changelog/cyber-safeguards-cryptanalysis)**
 
-网址来源： http://twitter.com/**DeepSeek**_ai
+文章网址： https://**Claude**.com/changelog/cyber-safeguards-cryptanalysis 评论网址： https://**new**s.ycombinator.com/item?id=39623235
 
-📅 2026-12-08T08:03:18.316Z
-
----
-
-### Hacker News AI
-**[用于评估人工智能健康代理的纵向模拟](https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/)**
-
-**Google**blog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/ 评论网址：https://**new**s
-
-📅 Tue, 08 Dec 2026 07:16:48 +0000
+📅 Tue, 08 Dec 2026 17:19:39 +0000
 
 ---
 
-### Hacker News AI
-**[Show HN：针对 AI 编程代理的运行时成本控制——Claude Code 和 Codex](https://github.com/dhanushkumarsivaji/kerf-cli)**
+### Hacker News
+**[GameStop售出全部5亿美元的比特币头寸，以亏损出局](https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx)**
 
-文章网址：https://githubcom/dhanushkumarsivaji/kerf-cli 评论网址：https://**new**s
+com/**new**s-**release**s/**new**s-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/defaultaspx 评论网址：https://**new**s
 
-📅 Tue, 08 Dec 2026 07:11:59 +0000
-
----
-
-### X: OpenAI
-**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-标题：520：Web 服务器返回未知错误
-
-📅 2026-12-08T08:03:11.611Z
+📅 Wed, 09 Dec 2026 00:32:14 +0000
 
 ---
 
-### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
+### Hacker News
+**[爱荷华州铅爆炸事件之后](https://www.science.org/content/blog-post/after-lead-detonation-iowa)**
 
-警告：目标网址返回错误 520：
+文章网址： https://www.org/content/blog-post/after-lead-detonation-iowa 评论网址： https://**new**s
 
-📅 2026-12-08T08:03:11.611Z
+📅 Tue, 08 Dec 2026 20:58:32 +0000
+
+---
+
+### Hacker News
+**[Cloudflare CLI (cf) 1.0 现已正式发布](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)**
+
+文章网址：https://developers.com/changelog/post/2026-12-08-general-availability/ 评论网址：https://**new**s
+
+📅 Tue, 08 Dec 2026 20:39:37 +0000
+
+---
+
+### Hacker News
+**[发自肺腑的呐喊：限制将大语言模型用于密码学研究是不对的](https://web.eecs.umich.edu/~paulgrub/essay.html)**
+
+文章网址：https://webhtml评论网址：https://**new**s
+
+📅 Tue, 08 Dec 2026 19:57:30 +0000
+
+---
+
+### Hacker News
+**[Vega](https://www.nianticspatial.com/blog/vega)**
+
+文章网址：https://wwwcom/blog/vega评论网址：https://**new**s
+
+📅 Tue, 08 Dec 2026 19:19:10 +0000
 
 ---
 
