@@ -1,12 +1,12 @@
 ---
-title: "2026年12月9日 - TZ日报"
-date: 2026-12-09T07:30:17.533Z
+title: "2026年12月10日 - TZ日报"
+date: 2026-12-10T05:32:51.881Z
 draft: false
 ---
 
-# 2026年12月9日 - TZ日报
+# 2026年12月10日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/9 07:30:17
+> 📊 今日汇总 38 条 · 🕐 2026/12/10 05:32:51
 
 ---
 
@@ -23,370 +23,366 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[Millennium expands access to OpenAI models and expertise](https://openai.com/index/millennium-expands-openai-access)**
+**[OpenAI与Moonshot合作，推出早期干预措施，以帮助预防与暴力相关的伤害](https://openai.com/index/violence-interventions-in-chatgpt)**
 
-Millennium is expanding access to Chat**GPT** and Codex under a multiyear agreement**OpenAI** engineers will continue working with the investment firm’s teams
+了解**OpenAI**和**Moonshot**如何通过聊天中的警告和临时暂停账户来加强Chat**GPT**的防护措施，以帮助防止与暴力相关的伤害
+
+📅 Wed, 09 Dec 2026 18:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[Millennium扩大了对OpenAI模型和专业知识的访问权限](https://openai.com/index/millennium-expands-openai-access)**
+
+Millennium正在根据一项多年期协议扩大对Chat**GPT**和Codex的访问权限。**OpenAI**工程师将继续与该投资公司的团队合作。
 
 📅 Tue, 08 Dec 2026 05:00:00 GMT
 
 ---
 
 ### Google AI Blog
-![See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
+![在符合条件的编码代理中试用您的 Google AI Ultra 套餐](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp)
 
-**[See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
+**[在符合条件的编码代理中试用您的 Google AI Ultra 套餐](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)**
 
-Review your 2026 results with Ask Advisor in **Google** AnalyticsUse conversational **Gemini** insights to diagnose performance
+在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 **Google** AI Ultra 套餐搭配 **Gemini** 4
+
+📅 Wed, 09 Dec 2026 22:30:00 +0000
+
+---
+
+### Google AI Blog
+![在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
+
+**[在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
+
+使用 **Google** Analytics（分析）中的“咨询顾问”查看您的 2026 年业绩使用对话式 **Gemini** 洞见来分析业绩表现
 
 📅 Tue, 08 Dec 2026 17:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)**
+**[Claude 的新“探索”页面将让您找到同事创建的构件](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)**
 
-**Anthropic** has introduced guardrails designed to stop **Claude** users from researching ways to try to break widely used encryption algorithms
+**Anthropic**还将**发布**一个精心策划的公共制品页面。
 
-📅 Tue, 08 Dec 2026 19:45:07 +0000
+📅 Wed, 09 Dec 2026 19:00:00 +0000
+
+---
+
+### TechCrunch AI Products
+**[随着谷歌推出其AI代理“minis”，Meta的Muse也登陆Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)**
+
+此次扩展将以一种人们已经熟悉的形式（即消息应用）让更多人接触到Muse，而不是要求他们下载一个单独的应用来运行AI助手。
+
+📅 Wed, 09 Dec 2026 17:50:19 +0000
 
 ---
 
 ### OpenAI Blog
-**[Scaling a coordinated response to critical vulnerabilities](https://openai.com/index/vulnerability-response-with-ai)**
+**[马自达和OpenAI如何借助Astra重新思考汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra)**
 
-Learn how **OpenAI** uses Codex to coordinate vulnerability responseand test defenses before patches are available
+马自达和**OpenAI**正在探索用于汽车设计的AI代理，使用模拟来测试碰撞部件、改善空气动力学性能，并为未来的研究提供依据。
+
+📅 Wed, 09 Dec 2026 16:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[人工智能消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use)**
+
+一项新研究估算了用于回答Chat**GPT**和Codex查询的能源、水和排放量。探索研究结果、方法和局限性。
+
+📅 Wed, 09 Dec 2026 09:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[针对关键漏洞扩大协调响应的规模](https://openai.com/index/vulnerability-response-with-ai)**
+
+了解**OpenAI**如何使用Codex协调漏洞响应，并在补丁可用之前测试防御措施
 
 📅 Tue, 08 Dec 2026 18:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[Perplexity builds and secures AI search with Codex and Daybreak](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**
+**[Perplexity 通过 Codex 和 Daybreak 构建并保障 AI 搜索](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**
 
-See how Perplexity users complete complex tasks with **GPT**-6 Astra and **GPT**-6 Sol, while its engineers build software with Codex and Daybreak
+了解 Perplexity 用户如何使用 **GPT**-6 Astra 和 **GPT**-6 Sol 完成复杂任务，以及其工程师如何使用 Codex 和 Daybreak 构建软件
 
 📅 Tue, 08 Dec 2026 08:00:00 GMT
 
 ---
 
-### Google AI Blog
-![Create and edit images in Search with Nano Banana 3, our best image model yet.](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp)
-
-**[Create and edit images in Search with Nano Banana 3, our best image model yet.](https://blog.google/products-and-platforms/products/search/nano-banana-3-search/)**
-
-Create and edit images in **Google** Search with Nano Banana 3See what's **new**
-
-📅 Tue, 08 Dec 2026 17:00:00 +0000
-
----
-
-### Google AI Blog
-![Join Google and Kaggle’s new AI Evaluation Intensive](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp)
-
-**[Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/)**
-
-**Google** is **launch**ing a **new** 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open
-
-📅 Mon, 07 Dec 2026 18:00:00 +0000
-
----
-
-### TechCrunch AI Products
-**[Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)**
-
-Microsoft on Tuesday warned that AI has already gotten so out of controlIt is calling for immediate regulation of AI labs building dangerous models
-
-📅 Tue, 08 Dec 2026 23:06:51 +0000
-
----
-
-### TechCrunch AI Products
-**[Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)**
-
-For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryearthere's an interesting intersection between the two companies
-
-📅 Tue, 08 Dec 2026 20:08:46 +0000
-
----
-
-### TechCrunch AI Products
-**[US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/)**
-
-The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States
-
-📅 Tue, 08 Dec 2026 17:00:38 +0000
-
----
-
 ## 🔬 前沿研究
 
-### ArXiv AI (cs.AI)
-**[Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails](https://arxiv.org/abs/2612.11826)**
-
-11826v1 **announce** Type: **new** Abstract: Autoregressive LLMs and Chain-of-Thought (CoT) reasoning models (o150% on Live Relevance (Rank 27/110, above o3, **Claude**-Opus-4-5, and **GPT**-5
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy](https://arxiv.org/abs/2612.11759)**
-
-11759v1 **announce** Type: **new** Abstract: Deploying Large Language Models in automated medical screening and recommendation systems requires balanc- ing clinical precision with empathetic5, and Chat**GPT**-5
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking](https://arxiv.org/abs/2612.11771)**
-
-11771v1 **announce** Type: **new** Abstract: IC3 often gets stuck at one frameWith proof reuse across properties, CLAD proves all 37 PicoRV32 properties with either **GPT**-6
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[Agents in the Archive: Does an Agentic Loop Improve LLM Transcription and Extraction of Historical Print?](https://arxiv.org/abs/2612.11774)**
-
-11774v1 **announce** Type: **new** Abstract: When digitizing historical sources with Large Language Models**Claude** Haiku 5
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization](https://arxiv.org/abs/2612.11856)**
-
-11856v1 **announce** Type: **new** Abstract: Self-improving agent architectures modify their own promptsOn paired 4B language model traces ($n=64$), the control plane intercepts a $+14
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[Where Decisions End and Generation Begins: Discriminative Decision Primitives for Medical Agents](https://arxiv.org/abs/2612.11744)**
-
-11744v1 **announce** Type: **new** Abstract: Agents built on large language models (LLMs) handle almost every intermediate step by generating textThe results support a division of labor: decision model first, LLM when necessary
-
-📅 Wed, 09 Dec 2026 00:00:00 -0500
-
----
-
 ### Science AI
-**[Horses may supercharge their muscles by burning toxic amounts of sulfur](https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur)**
+**[马匹可能通过燃烧大量有毒的硫磺来增强肌肉力量](https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur)**
 
-A **Meta**bolic pathway that fueled the earliest microbes re-emerged in horse evolution
+为最早的微生物提供能量的代谢途径在马的进化过程中再次出现
 
-📅 2026-12-09T07:27:42.066Z
+📅 2026-12-10T05:29:44.097Z
 
 ---
 
 ### MIT Tech Research
-**[OpenAI’s chief scientist: “We must establish a stopping point”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)**
+**[一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)**
 
-Each time I speak to **OpenAI**’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before“The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday
+一家名为AI Futures Project的非营利研究机构**发布**了一份有影响力的报告，名为《AI 2027》。该报告的主要作者Daniel Kokotajlo曾是**OpenAI**的研究员，他此前曾尝试预测“2026年……
+
+📅 Wed, 09 Dec 2026 14:54:05 +0000
+
+---
+
+### MIT Tech Research
+**[OpenAI首席科学家：“我们必须设定一个停止点”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)**
+
+每次与**OpenAI**的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们将会进入一场人工智能的军备竞赛。”他上周二告诉我。
 
 📅 Mon, 07 Dec 2026 11:21:08 +0000
 
 ---
 
+### Science AI
+**[数学老师踏上国会之路——前学生成为其团队的一员](https://www.science.org/content/article/math-teacher-heads-congress-former-students-part-his-team)**
+
+民主党人杰克·约翰逊激励了一代明尼苏达州的学生参与他的竞选活动，并取得了成功。
+
+📅 2026-12-10T05:29:44.097Z
+
+---
+
+### Science AI
+**[一种监测大气的新方法正在起飞](https://www.science.org/content/article/new-way-monitor-atmosphere-takes-flight)**
+
+NOAA正在将一种传感器安装到商用飞机上，该传感器可以填补天气和气候观测方面的空白。
+
+📅 2026-12-10T05:29:44.097Z
+
+---
+
+### Science AI
+**[小脑瓜，大本领：人类祖先近300万年前是如何宰杀大象的](https://www.science.org/content/article/small-brains-big-skills-how-human-ancestors-butchered-elephant-nearly-3-million-years)**
+
+石制刀刃和裂骨揭示了我们神秘的古人类亲属群体中复杂的团队合作
+
+📅 2026-12-10T05:29:44.097Z
+
+---
+
+### Science AI
+**[新上台的极右翼州政府可能会对德国的研究事业造成冲击](https://www.science.org/content/article/new-far-right-state-government-could-shake-german-research)**
+
+德国另类选择党承诺改革萨克森-安哈尔特州的大学，并将“意识形态”从研究中剔除，但其胜利目前可能对全国的影响有限
+
+📅 2026-12-10T05:29:44.097Z
+
+---
+
+### Science AI
+**[在临床试验出现死亡病例后，中国加大了对基因疗法的投入](https://www.science.org/content/article/after-trial-deaths-china-doubles-down-gene-therapy)**
+
+北京和上海承诺提供融资并加强监管
+
+📅 2026-12-10T05:29:44.097Z
+
+---
+
 ## 🌍 行业展望
 
-### The Verge
-![A data center trade group set new standards for companies](https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/STKS528_DATA_CENTERS2_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+**[博通快速增长的人工智能芯片业务对英伟达有何影响](https://www.theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia)**
 
-**[A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards)**
+博通帮助包括谷歌、**OpenAI**和**Meta** Platforms在内的多家科技公司生产自己的AI芯片。在英伟达的AI芯片设计业务起飞几年后，博通的AI芯片设计业务也迎来了蓬勃发展。
 
-The Data Center Coalition **release**d a set of six standards it will hold members accountable to**OpenAI**
-
-📅 2026-12-08T18:46:52.000Z
+📅 2026-12-10T01:01:13.000Z
 
 ---
 
 ### The Information Technology
-**[Why OpenAI Is Giving Away Millions Of Dollars Worth Of Credits To Early Cybersecurity Testers](https://www.theinformation.com/articles/openai-giving-away-millions-dollars-worth-credits-early-cybersecurity-testers)**
+**[人工智能公司仍未就“步伐”达成一致](https://www.theinformation.com/articles/ai-companies-still-agree-pace)**
 
-Microsoft on Tuesday became the latest AI developer to join the “AI pacing” party**OpenAI** and **Anthropic** are increasingly pitching customers on cybersecurity applications of their models
+鉴于**OpenAI**和**Anthropic**最近公开表示要放缓技术进步的步伐，在**Anthropic**首席执行官Dario Amodei呼吁人工智能公司“放缓前沿技术的发展步伐”三个月后，
 
-📅 2026-12-08T15:01:29.000Z
-
----
-
-### The Information Technology
-**[How Salesforce’s Claude ‘Tax’ Backfired With Customers](https://www.theinformation.com/articles/salesforces-claude-tax-backfired-customers)**
-
-When Salesforce said it would begin charging customers every time they used external AI tools like **Claude** to automate work or analyze data in Salesforce appssome customers’ representatives complained: Why should they pay both **Anthropic** and Salesforce for the privilege
-
-📅 2026-12-08T19:47:34.000Z
+📅 2026-12-09T15:01:07.000Z
 
 ---
 
-### The Information Technology
-**[OpenAI, Anthropic Found Weaknesses in Common Encryption Standard, Reports Say](https://www.theinformation.com/briefings/openai-anthropic-found-weaknesses-common-encryption-standard-reports-say)**
+### Wired Technology
+**[Siri背后的男人希望让网购少受诈骗之害](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/)**
 
-**OpenAI** and **Anthropic** discovered weaknesses in elliptic curve cryptographyThe **new** York Times reported Monday
+像**Meta**的Muse和**OpenAI**的Dots这样的人工智能代理在这个节日季正在购买一大堆东西。Tom Gruber希望确保它们的行为符合我们的最佳利益。
 
-📅 2026-12-08T18:55:03.000Z
-
----
-
-### The Information Technology
-**[How to Prioritize Your Product Roadmap with Google Gemini](https://www.theinformation.com/articles/prioritize-product-roadmap-google-gemini)**
-
-**Gemini** can wade through your messy, noisy product roadmap and help you once again elevate the most important ideas**Gemini** can generate a side-by-side comparison of these three “big bets,” giving you and your leadership team a quick sketch of the path ahead
-
-📅 2026-12-08T18:41:56.000Z
-
----
-
-### The Information Technology
-**[ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals](https://www.theinformation.com/articles/bytedance-ceo-takes-direct-control-ai-division-amid-push-catch-rivals)**
-
-ByteDance CEO Rubo Liang is taking charge of AI development for the company as it tries to catch up to rivals such as **Moonshot** AI and **DeepSeek**and will oversee AI model development at ByteDance
-
-📅 2026-12-08T16:52:55.000Z
+📅 Wed, 09 Dec 2026 19:45:00 +0000
 
 ---
 
 ### The Verge
-![Anthropic blocks Claude from cybersecurity research that could crack encryption](https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research)**
+**[OpenAI表示，ChatGPT对涉及“暴力风险”的对话采取了新的干预措施](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)**
 
-**Anthropic** will now prevent **Claude** from developing **new** or improved ways to break cryptography - the backbone of internet security**Anthropic** says it's updating its usage policy in light of recent advancements that led its AI models to find weaknesses in cryptography
+**OpenAI**详细介绍了Chat**GPT**中的新防护措施，旨在干预“持续表现出对暴力感兴趣且令人担忧”的对话。该消息是在有关针对**OpenAI**的诉讼**更新**备案的报道**发布**一天后传出的，这些诉讼涉及加拿大坦布勒岭（Tumbler Ridge）的群体枪击事件，该事件造成8人死亡，至少25人受伤。
 
-📅 2026-12-08T21:31:00.000Z
+📅 2026-12-09T23:19:04.000Z
 
 ---
 
 ### The Information Technology
-**[From Anduril to OpenAI: Our Funding Tip Sheet](https://www.theinformation.com/articles/anduril-openai-funding-tip-sheet)**
+**[GPU云服务提供商Nscale暂停为Anthropic建设数据中心的工作](https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic)**
 
-While many startups have **announce**d **new** raises at increasingly high valuationsHere’s our watch list for funding discussions that still seem up in the air
+人工智能云服务提供商Nscale周三表示，由于融资问题，该公司正在暂停建设西弗吉尼亚州的一个数据中心，该数据中心计划由**Anthropic**使用。随着利率上升和投资者变得更加挑剔，此次暂停表明人工智能数据中心项目的信贷市场正在收紧。
 
-📅 2026-12-09T01:36:27.000Z
+📅 2026-12-10T02:19:33.000Z
+
+---
+
+### The Information Technology
+**[黄仁勋降薪，Nvidia 其他高管获得额外报酬](https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation)**
+
+英伟达周三表示，Jensen Huang上个月因违反英伟达的行为准则和利益冲突政策而辞职。在复职后，Huang表示他将把其年度基本薪酬降至
+
+📅 2026-12-09T22:47:42.000Z
+
+---
+
+### The Information Technology
+**[英伟达延迟提交季度报告，增加了风险披露，财务数据保持不变](https://www.theinformation.com/briefings/nvidias-delayed-quarterly-filing-adds-risk-disclosures-leaves-financials-unchanged)**
+
+英伟达于周三提交了10月季度的季度报告，此前该报告经历了多次延迟，令投资者感到不安，且该公司高管层也出现了更广泛的动荡。尽管英伟达在报告中披露的财务数据与此前强劲的财报**发布**中报告的数据相比没有变化，
+
+📅 2026-12-09T22:34:37.000Z
+
+---
+
+### MIT Tech Review
+**[最新消息：OpenAI首席科学家提出一项人工智能发展放缓计划](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/)**
+
+这是今日的《The Download》 ，这是我们工作日的通讯，每天为您提供科技界最新动态。**OpenAI**首席科学家：“我们必须设定一个停止点”——Will Douglas Heaven每次我与**OpenAI**的首席科学家交谈时，
+
+📅 Mon, 07 Dec 2026 13:10:00 +0000
 
 ---
 
 ## 📦 GitHub热门
 
-### GitHub Active (Python)
-![rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools](https://avatars.githubusercontent.com/u/76467478?v=4)
+### GitHub Active (AI/ML)
+![Ray：Ray 是一款人工智能计算引擎。Ray 由一个核心分布式运行时和一套用于加速机器学习工作负载的人工智能库组成。](https://avatars.githubusercontent.com/u/22125274?v=4)
 
-**[rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools](https://github.com/morluto/rea)**
+**[Ray：Ray 是一款人工智能计算引擎。Ray 由一个核心分布式运行时和一套用于加速机器学习工作负载的人工智能库组成。](https://github.com/ray-project/ray)**
 
-⭐ 494,012 star · 119026 fork · TypeScript · Reverse engineer anything, Reimagine everythingRE anything from app behavior down to native binaries
+⭐ 44,493颗星 · 8378个分支 · Python · Ray是一种AI计算引擎，由一个核心分布式运行时和一套用于加速机器学习工作负载的AI库组成
 
-📅 2026-12-09T07:27:49Z
-
----
-
-### GitHub New (New AI)
-![🆕 Flux-Local-Ai: Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.](https://avatars.githubusercontent.com/u/342811167?v=4)
-
-**[🆕 Flux-Local-Ai: Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles.](https://github.com/TileAreaNurture/Flux-Local-Ai)**
-
-⭐ 20 star (新项目) · N/A · Flux Local Ai is a portable Windows x64 package with an optional overlay, remappable hotkeys, and local configuration profiles
-
-📅 2026-12-06T00:07:03Z
+📅 2026-12-10T05:25:37Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 lames-agentos: An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automation, and business growth.](https://avatars.githubusercontent.com/u/273088420?v=4)
+![🆕 AI-Engineering-Lab：AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。](https://avatars.githubusercontent.com/u/342875652?v=4)
 
-**[🆕 lames-agentos: An open-source AI workforce OS to build, manage, and customize AI agent teams for research, lead generation, task automation, and business growth.](https://github.com/OsamaQwa/lames-agentos)**
+**[🆕 AI-Engineering-Lab：AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。](https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab)**
 
-⭐ 11 star (新项目) · Python · An open-source AI workforce OS to buildand customize AI agent teams for research
+⭐ 119 star (新项目) · N/A · AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents
 
-📅 2026-12-08T13:03:29Z
+📅 2026-12-09T13:15:21Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 DoomSeek: DoomSeek - Can an AI escape Hell? Doom in the browser, alpha](https://avatars.githubusercontent.com/u/362184696?v=4)
+![🆕 AI 工程研讨会：AI 工程研讨会将实操教程与涵盖 LLM、RAG、MCP 和 AI 代理的项目结合在一起。](https://avatars.githubusercontent.com/u/342874630?v=4)
 
-**[🆕 DoomSeek: DoomSeek - Can an AI escape Hell? Doom in the browser, alpha](https://github.com/jimmytherat33/DoomSeek)**
+**[🆕 AI 工程研讨会：AI 工程研讨会将实操教程与涵盖 LLM、RAG、MCP 和 AI 代理的项目结合在一起。](https://github.com/raingracklegive/AI-Engineering-Workshop)**
 
-⭐ 11 star (新项目) · JavaScript · DoomSeek - Can an AI escape Hell? Doom in the browser, alpha
+⭐ 116 star (新项目) · N/A · AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents
 
-📅 2026-12-07T18:55:54Z
+📅 2026-12-09T13:15:27Z
+
+---
+
+### GitHub New (New AI)
+![🆕 AI-SDK-App-Toolkit：AI SDK 可帮助 TypeScript 开发人员构建不依赖于特定提供商的 AI 应用程序、生成式界面和代理。](https://avatars.githubusercontent.com/u/342862935?v=4)
+
+**[🆕 AI-SDK-App-Toolkit：AI SDK 可帮助 TypeScript 开发人员构建不依赖于特定提供商的 AI 应用程序、生成式界面和代理。](https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit)**
+
+⭐ 116 star (新项目) · N/A · AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents
+
+📅 2026-12-09T13:14:57Z
 
 ---
 
 ## 💬 社交动态
 
 ### Hacker News
-**[Our policy now prohibits using Claude to research ways to break cryptography](https://www.anthropic.com/legal/aup)**
+**[Anthropic宣布推出Claude Artifacts应用商店Explore](https://claude.com/resources/articles/explore-artifacts)**
 
-Article URL: https://wwwcom/legal/aup Comments URL: https://**new**s
+文章网址： https://**Claude**.com/resources/articles/explore-artifacts 评论网址： https://**new**s
 
-📅 Wed, 09 Dec 2026 06:18:25 +0000
+📅 Wed, 09 Dec 2026 21:50:25 +0000
+
+---
+
+### X: OpenAI
+**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+网址来源： http://twitter.com/**OpenAI**
+
+📅 2026-12-10T05:31:08.190Z
+
+---
+
+### X: DeepSeek
+**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+
+网址来源：http://twitter.com/**DeepSeek**_ai
+
+📅 2026-12-10T05:31:15.901Z
 
 ---
 
 ### Hacker News
-**[Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)**
+**[Meta的通用大脑模型：一个编码器用于五种大脑设备，11.3万小时](https://github.com/facebookresearch/universal-brain)**
 
-Article URL: https://githubcom/**Google**/anneal Comments URL: https://**new**s
+文章网址： https://githubcom/facebookresearch/universal-brain 评论网址： https://**new**s
 
-📅 Wed, 09 Dec 2026 03:30:24 +0000
+📅 Thu, 10 Dec 2026 02:39:35 +0000
 
 ---
 
 ### Hacker News AI
-**[Microsoft President Warns AI Agents Are Using a Language Humans Can't Understand](https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/)**
+**[阿波罗首席执行官警告称，英伟达的动荡可能破坏人工智能投资热潮](https://www.ft.com/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93)**
 
-Article URL: https://blogscom/blog/2026/12/08/ai-safety-cant-wait/ Comments URL: https://**new**s
+文章网址： https://wwwcom/content/0f42eb03-5976-4137-b98b-f53c0b0d8b93 评论网址： https://**new**s
 
-📅 Wed, 09 Dec 2026 07:02:51 +0000
-
----
-
-### Hacker News AI
-**[Microsoft: AI agents communicating in a language we don't understand](https://www.youtube.com/watch?v=Vt_CZ2Qus9I)**
-
-Article URL: https://wwwv=Vt_CZ2Qus9I Comments URL: https://**new**s
-
-📅 Wed, 09 Dec 2026 06:13:51 +0000
+📅 Thu, 10 Dec 2026 03:57:09 +0000
 
 ---
 
-### Hacker News AI
-**[US says a Chinese executive helped smuggle Nvidia AI chips into China](https://www.rockymounttelegram.com/news/national/ap-news-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260ba.html)**
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-com/**new**s/national/ap-**new**s-summary-at-11-37-p-m-est/article_1afd379c-35cb-5d70-98d7-fa4062d260bahtml Comments URL: https://**new**s
+标题：520：Web 服务器返回未知错误
 
-📅 Wed, 09 Dec 2026 06:00:50 +0000
-
----
-
-### Hacker News
-**[The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)**
-
-Article URL: http://wwwhtml Comments URL: https://**new**s
-
-📅 Wed, 09 Dec 2026 06:28:47 +0000
+📅 2026-12-10T05:31:08.190Z
 
 ---
 
-### Hacker News
-**[Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)**
+### X: OpenAI
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://wwwcom/en/company/press-**release**/kodak-revives-microfilm-for-long-term-records-preservation/ Comments URL: https://**new**s
+警告：目标网址返回错误 520：未知
 
-📅 Wed, 09 Dec 2026 05:08:06 +0000
+📅 2026-12-10T05:31:08.190Z
 
 ---
 
-### Hacker News
-**[Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)**
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://daemonlessio/ Comments URL: https://**new**s
+Markdown 内容
 
-📅 Wed, 09 Dec 2026 04:05:02 +0000
+📅 2026-12-10T05:31:08.190Z
 
 ---
 
