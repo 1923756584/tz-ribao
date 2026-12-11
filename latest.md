@@ -1,12 +1,12 @@
 ---
-title: "2026年12月10日 - TZ日报"
-date: 2026-12-10T11:07:20.382Z
+title: "2026年12月11日 - TZ日报"
+date: 2026-12-11T07:31:32.376Z
 draft: false
 ---
 
-# 2026年12月10日 - TZ日报
+# 2026年12月11日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/10 11:07:20
+> 📊 今日汇总 38 条 · 🕐 2026/12/11 07:31:32
 
 ---
 
@@ -23,20 +23,20 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[OpenAI与Moonshot合作，推出早期干预措施，帮助预防与暴力相关的伤害](https://openai.com/index/violence-interventions-in-chatgpt)**
+**[利用人工智能重建分子结构](https://openai.com/index/reconstructing-molecular-structures-with-ai)**
 
-了解**OpenAI**和**Moonshot**如何通过聊天中的警告和临时暂停账户来加强Chat**GPT**的防护措施，以帮助防止与暴力相关的伤害
+**OpenAI**和Ligo Biosciences打造了CryoAnalysisBench，用于在100项冷冻电镜任务上测试AI **GPT**-6
 
-📅 Wed, 09 Dec 2026 18:00:00 GMT
+📅 Thu, 10 Dec 2026 08:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[Millennium扩大了对OpenAI模型和专业知识的访问权限](https://openai.com/index/millennium-expands-openai-access)**
+**[OpenAI与Moonshot合作，推出早期干预措施，以帮助预防与暴力相关的伤害](https://openai.com/index/violence-interventions-in-chatgpt)**
 
-Millennium正在根据一项多年期协议扩大对Chat**GPT**和Codex的访问权限。**OpenAI**工程师将继续与该投资公司的团队合作。
+了解**OpenAI**和**Moonshot**如何通过聊天中的警告和临时暂停账户来加强Chat**GPT**的防护措施，以帮助防止与暴力相关的伤害
 
-📅 Tue, 08 Dec 2026 05:00:00 GMT
+📅 Wed, 09 Dec 2026 18:00:00 GMT
 
 ---
 
@@ -45,45 +45,63 @@ Millennium正在根据一项多年期协议扩大对Chat**GPT**和Codex的访问
 
 **[在符合条件的编码代理中试用您的 Google AI Ultra 套餐](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)**
 
-在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 **Google** AI Ultra 方案与 **Gemini** 4
+在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 **Google** AI Ultra 套餐搭配 **Gemini** 4
 
 📅 Wed, 09 Dec 2026 22:30:00 +0000
 
 ---
 
 ### Google AI Blog
-![在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
+![在规划 2027 年之前，请使用 Google Analytics（分析）中的“Ask Advisor”（咨询顾问）功能，了解 2026 年的成功经验。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
 
-**[在规划 2027 年之前，请使用 Google Analytics（分析）中的“咨询顾问”功能，了解 2026 年的成功经验。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
+**[在规划 2027 年之前，请使用 Google Analytics（分析）中的“Ask Advisor”（咨询顾问）功能，了解 2026 年的成功经验。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
 
-使用 **Google** Analytics（分析）中的“咨询顾问”查看您的 2026 年业绩使用对话式 **Gemini** 洞见来诊断业绩表现
+使用 **Google** Analytics（分析）中的“咨询顾问”查看您的 2026 年业绩使用对话式 **Gemini** 洞见来分析业绩表现
 
 📅 Tue, 08 Dec 2026 17:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Claude 的新“探索”页面将让您找到同事创建的构件](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/)**
+**[受Nvidia紧缩政策影响，Nscale的Anthropic数据中心暂停建设](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)**
 
-**Anthropic**还将**发布**一个精心策划的公共制品页面。
+Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Anthropic**建造的数据中心的施工。
 
-📅 Wed, 09 Dec 2026 19:00:00 +0000
+📅 Thu, 10 Dec 2026 14:58:02 +0000
 
 ---
 
-### TechCrunch AI Products
-**[随着谷歌推出其人工智能代理“minis”，Meta的Muse也登陆Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/)**
+### OpenAI Blog
+**[在旧金山投资](https://openai.com/index/investing-in-san-francisco-housing)**
 
-通过此次扩展，Muse将以一种人们已经熟悉的形式（即消息应用）呈现在更多人面前，而无需他们专门下载一个单独的应用来运行AI助手。
+**OpenAI**正承诺提供高达1亿美元的贷款给住房加速器基金（Housing Accelerator Fund）。其目标是帮助旧金山停滞不前的住房项目破土动工。
 
-📅 Wed, 09 Dec 2026 17:50:19 +0000
+📅 Thu, 10 Dec 2026 15:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[人权维护者](https://openai.com/index/honoring-human-rights-defenders)**
+
+在人权日，**OpenAI** 为使用 AI 的人权维护者分享资源。了解如何保护您的账户、管理数据和报告问题。
+
+📅 Thu, 10 Dec 2026 14:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[针对澳大利亚用户的额外隐私信息](https://openai.com/policies/au-privacy-information)**
+
+了解 **OpenAI** 的计算机程序可能会使用哪些个人信息来管理账户并为澳大利亚用户提供个性化服务
+
+📅 Thu, 10 Dec 2026 12:00:00 GMT
 
 ---
 
 ### OpenAI Blog
 **[马自达和OpenAI如何借助Astra重新思考汽车设计](https://openai.com/index/mazda-openai-automotive-design-astra)**
 
-马自达和**OpenAI**正在探索用于汽车设计的AI代理，使用模拟来测试碰撞部件、改善空气动力学性能，并为未来的研究提供信息。
+马自达和**OpenAI**正在探索用于汽车设计的AI代理，使用模拟来测试碰撞部件、改善空气动力学性能，并为未来的研究提供参考。
 
 📅 Wed, 09 Dec 2026 16:00:00 GMT
 
@@ -92,203 +110,167 @@ Millennium正在根据一项多年期协议扩大对Chat**GPT**和Codex的访问
 ### OpenAI Blog
 **[人工智能消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use)**
 
-一项新研究估算了用于回答 Chat**GPT** 和 Codex 查询的能源、水和排放量。了解研究结果、方法和局限性。
+一项新研究估算了用于回答Chat**GPT**和Codex查询的能源、水和排放量。了解研究结果、方法和局限性。
 
 📅 Wed, 09 Dec 2026 09:00:00 GMT
 
 ---
 
-### OpenAI Blog
-**[针对关键漏洞扩大协调响应的规模](https://openai.com/index/vulnerability-response-with-ai)**
-
-了解**OpenAI**如何使用Codex来协调漏洞响应，并在补丁可用之前测试防御措施
-
-📅 Tue, 08 Dec 2026 18:00:00 GMT
-
----
-
-### OpenAI Blog
-**[Perplexity 通过 Codex 和 Daybreak 构建并保障 AI 搜索](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex)**
-
-了解 Perplexity 用户如何使用 **GPT**-6 Astra 和 **GPT**-6 Sol 完成复杂任务，以及其工程师如何使用 Codex 和 Daybreak 构建软件
-
-📅 Tue, 08 Dec 2026 08:00:00 GMT
-
----
-
 ## 🔬 前沿研究
 
-### ArXiv Multiagent (cs.MA)
-**[合作长凳：工具易得，人才难求](https://arxiv.org/abs/2612.15271)**
+### ArXiv AI (cs.AI)
+**[ChEBI2Logic：用于化学分类的自然语言到逻辑的翻译](https://arxiv.org/abs/2612.15625)**
 
-15271v1公告类型：交叉摘要：代理可以正确调用每个工具，但仍然无法完成任务。两种领先的模型得分几乎相同，但失败原因不同，**Claude** Fable 5
+但手动将这些分类法扩展到新分子仍然是一个可扩展性挑战。在这些模型中，**Claude** Opus 5
 
-📅 Thu, 10 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Machine Learning (cs.LG)
-**[达尔文式训练：用于带噪声标签学习的历史依赖性软重加权](https://arxiv.org/abs/2612.13761)**
-
-13761v1 公告类型：新 摘要：深度神经网络可以记忆有错误的训练标签，从而影响泛化能力。现有方法通过样本选择、鲁棒目标、多网络训练或使用干净的验证数据进行元学习来解决标签噪声问题。
-
-📅 Thu, 10 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Machine Learning (cs.LG)
-**[AI 代理能否修复患者的世界模型？](https://arxiv.org/abs/2612.13763)**
-
-13763v1 公告类型：新摘要：编辑患者世界模型权重的 AI 代理**Claude** 和 Codex 编辑了经过训练的模型
-
-📅 Thu, 10 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Multiagent (cs.MA)
-**[企业会采用 LLM 定价代理吗？算法选择均衡、惩罚测试和有限期博弈](https://arxiv.org/abs/2612.15329)**
-
-15329v1公告类型：交叉摘要：大型语言模型（LLM）代理正在进入算法定价领域。首先，企业是否会选择它们？
-
-📅 Thu, 10 Dec 2026 00:00:00 -0500
-
----
-
-### Science AI
-**[马匹可能会通过燃烧大量有毒的硫磺来增强肌肉](https://www.science.org/content/article/horses-may-supercharge-their-speed-burning-toxic-sulfur)**
-
-为最早的微生物提供能量的代谢途径在马的进化过程中再次出现
-
-📅 2026-12-10T11:04:01.016Z
+📅 Fri, 11 Dec 2026 00:00:00 -0500
 
 ---
 
 ### MIT Tech Research
-**[一份里程碑式的报告预测，人工智能将在2030年之前迎来末日。我们核实了这一预测是否正中靶心](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)**
+**[一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)**
 
-一个名为AI Futures Project的非营利研究小组**发布**了一份有影响力的报告，名为《AI 2027》。该报告的主要作者Daniel Kokotajlo曾是**OpenAI**的研究员，他此前曾尝试预测“2026年……
+一家名为AI Futures Project的非营利研究机构**发布**了一份颇具影响力的报告，名为《AI 2027》。该报告的主要作者Daniel Kokotajlo曾是**OpenAI**的研究员，他此前曾尝试预测“2026年……
 
 📅 Wed, 09 Dec 2026 14:54:05 +0000
 
 ---
 
-### MIT Tech Research
-**[OpenAI首席科学家：“我们必须设定一个停止点”](https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/)**
+### ArXiv AI (cs.AI)
+**[评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训](https://arxiv.org/abs/2612.15599)**
 
-每次与**OpenAI**的首席科学家雅库布·帕乔基（Jakub Pachocki）交谈时，他听起来都比上次更加担心未来。“我最担心的情况是我们会进入一场人工智能军备竞赛。”他上周二告诉我。
+15599v1 公告类型：新公告摘要：生成式人工智能支持多种多样的任务。这种灵活性也为研究人员在评估设计方面提供了很大的自由度。
 
-📅 Mon, 07 Dec 2026 11:21:08 +0000
+📅 Fri, 11 Dec 2026 00:00:00 -0500
 
 ---
 
-### ArXiv Machine Learning (cs.LG)
-**[基于监督式机器学习的亲密伴侣暴力行为预测：以基于人口的调查数据为基础](https://arxiv.org/abs/2612.13757)**
+### ArXiv AI (cs.AI)
+**[Qwen-SVG：通过纯代码表示实现统一的视觉-语言-音频生成](https://arxiv.org/abs/2612.15631)**
 
-13757v1公告类型：新摘要：亲密伴侣暴力（IPV）是最普遍的性别暴力形式之一。这些研究结果表明，机器学习与可解释人工智能相结合，有可能为针对性干预和循证决策提供可操作的见解，以预防亲密伴侣暴力并改善妇女的福祉。
+15631v1公告类型：新摘要：语言通过字符传达意义主页链接为https://github
 
-📅 Thu, 10 Dec 2026 00:00:00 -0500
+📅 Fri, 11 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[用于多目标布尔优化问题的偏好引导算法](https://arxiv.org/abs/2612.15677)**
+
+15677v1 公告类型：新 摘要：多目标布尔优化（MOBO）问题最近出现了大量采用基于 SAT 的技术来枚举所有帕累托最优解的方法。我们的新算法已被证明能够找到近似于此类用户偏好的解集。
+
+📅 Fri, 11 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[通过可编程的潜在上下文在架构层面进行线束/模型协同设计](https://arxiv.org/abs/2612.15697)**
+
+15697v1 公告类型：新摘要：Agent 线束通过文本或视听令牌通道与模型通信当前线束/模型协同设计
+
+📅 Fri, 11 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[人工智能走向主流：规模化时代与生成式人工智能的崛起](https://arxiv.org/abs/2612.15820)**
+
+15820v1 公告类型：新**发布**摘要：2026年11月，题为《人工智能走向主流：规模化时代与生成式人工智能的崛起》
+
+📅 Fri, 11 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[VeriTune：用于基于 LLM 的 RTL 代码生成的合成驱动偏好对齐](https://arxiv.org/abs/2612.15841)**
+
+15841v1公告类型：新摘要：大型语言模型（LLM）已显示出根据自然语言规范生成寄存器传输级（RTL）代码的强大潜力。然而，许多由 LLM 生成的设计无法综合，因此无法在芯片设计流程中使用。
+
+📅 Fri, 11 Dec 2026 00:00:00 -0500
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[博通快速增长的人工智能芯片业务对英伟达意味着什么](https://www.theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia)**
+![客户可以轻松切换模型。无论如何，他们都会选择 Anthropic](https://tii.imgix.net/production/articles/18364/12270abd-f78d-4f95-ad72-abf5f59e79b8.jpg?auto=compress,format&amp;fit=crop&amp;w=560)
 
-博通帮助包括谷歌、**OpenAI**和**Meta** Platforms在内的多家科技公司生产自己的AI芯片。博通的AI芯片设计业务在英伟达之后几年也蓬勃发展起来。
+**[客户可以轻松切换模型。无论如何，他们都会选择 Anthropic](https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway)**
 
-📅 2026-12-10T01:01:13.000Z
+9 月份，OpenRouter 客户在 **OpenAI** 模型上的支出曾一度超过在 **Anthropic** 上的支出。OpenRouter 客户最近曾一度在 **Google** 模型上的支出超过在 **OpenAI** 或 **Anthropic** 模型上的支出。
 
----
-
-### The Information Technology
-**[人工智能公司仍未就“步伐”达成一致](https://www.theinformation.com/articles/ai-companies-still-agree-pace)**
-
-鉴于**OpenAI**和**Anthropic**最近在公开场合表现出对放缓技术进步的热情，在**Anthropic**首席执行官Dario Amodei呼吁人工智能公司“放慢前沿步伐”三个月后，
-
-📅 2026-12-09T15:01:07.000Z
+📅 2026-12-10T19:45:37.000Z
 
 ---
 
 ### The Verge
-![OpenAI表示，ChatGPT对涉及对他人的“暴力风险”的对话采取了新的干预措施](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/violence-interventions-conversation-and-account-pause.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[OpenAI表示，ChatGPT对涉及对他人的“暴力风险”的对话采取了新的干预措施](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations)**
+**[HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)**
 
-**OpenAI**详细介绍了Chat**GPT**中的新防护措施，以干预“持续表现出对暴力感兴趣且令人担忧”的对话。该消息是在有关针对**OpenAI**的诉讼**更新**备案的报道**发布**一天后传出的，这些诉讼与加拿大发生的造成8人死亡、至少25人受伤的坦布勒岭大规模枪击事件有关。
+据9to5Mac报道，得益于HomeView软件273版，Apple现在允许HomeView用户与Chat**GPT**、**Gemini**和**Claude**等第三方AI聊天机器人进行对话。该版本于今日**发布**，是这款近期**推出**的智能显示屏的**首次**重大软件**更新**。
 
-📅 2026-12-09T23:19:04.000Z
-
----
-
-### The Information Technology
-**[GPU云服务提供商Nscale暂停为Anthropic建设数据中心的工作](https://www.theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic)**
-
-人工智能云服务提供商Nscale周三表示，由于融资问题，该公司正在暂停建设西弗吉尼亚州的一个数据中心，该数据中心计划由**Anthropic**使用。随着利率上升和投资者变得更加挑剔，此次暂停表明人工智能数据中心项目的信贷市场正在收紧。
-
-📅 2026-12-10T02:19:33.000Z
+📅 2026-12-10T21:59:56.000Z
 
 ---
 
 ### The Information Technology
-**[Jensen Huang 降薪，Nvidia 其他高管获得额外薪酬](https://www.theinformation.com/briefings/jensen-huang-takes-pay-cut-nvidia-execs-get-additional-compensation)**
+**[Thinking Machines Lab与Palantir达成人工智能合作 ](https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir)**
 
-英伟达周三表示，Jensen Huang上个月因违反英伟达的行为准则和利益冲突政策而辞职。在复职后，Huang表示他将把其年度基本薪酬降至
+这家由前**OpenAI**首席技术官Mira Murati共同创立的人工智能初创公司，其合作关系可能对那些不想将公司数据用于**OpenAI**和**Anthropic**模型的企业具有吸引力。
 
-📅 2026-12-09T22:47:42.000Z
-
----
-
-### The Information Technology
-**[英伟达延迟提交的季度报告增加了风险披露，但财务数据未变](https://www.theinformation.com/briefings/nvidias-delayed-quarterly-filing-adds-risk-disclosures-leaves-financials-unchanged)**
-
-英伟达于周三提交了10月季度的季度报告，此前该公司的多次延迟令投资者感到不安，且公司高层也出现了更广泛的动荡。虽然英伟达在报告中披露的财务数据与此前强劲的财报**发布**中报告的数据相比没有变化，
-
-📅 2026-12-09T22:34:37.000Z
-
----
-
-### MIT Tech Review
-**[最新消息：OpenAI首席科学家提出一项人工智能发展放缓计划](https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/)**
-
-这是今日的《The Download》，这是我们的工作日通讯，每日为您提供科技界最新动态。**OpenAI**首席科学家：“我们必须设定一个停止点”——Will Douglas Heaven每次我与**OpenAI**的首席科学家交谈时，
-
-📅 Mon, 07 Dec 2026 13:10:00 +0000
+📅 2026-12-10T23:44:33.000Z
 
 ---
 
 ### Ars Technica
-**[微软终于解决了多年来针对Windows搜索的投诉](https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/)**
+**[Gemini Notebook升级版承诺将幻觉减少93%](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)**
 
-Windows 11 的任务栏搜索终于放弃了 WebView2 外壳和预览窗格。
+**Google** 的模型**升级**承诺在 **Gemini** Notebook 中提供更快、更好的答案。
 
-📅 Wed, 09 Dec 2026 22:18:23 +0000
+📅 Thu, 10 Dec 2026 17:25:57 +0000
+
+---
+
+### The Verge
+![Google 的全新 Gemini 转录模型已直接内置于应用中](https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[Google 的全新 Gemini 转录模型已直接内置于应用中](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model)**
+
+据该公司称，**Google** 即将**推出**两种用于音频转录的新型人工智能模型，它们将在 **Gemini** 应用中提供使用。以下是 **Google** 对新型转录模型的描述：**Gemini** Transcribe Live 1：专为实时流式级联语音代理和实时电话通话（8kHz 电话）而打造。
+
+📅 2026-12-10T19:29:32.000Z
+
+---
+
+### The Information Technology
+**[议员在听证会后呼吁黄仁勋辞职](https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony)**
+
+众议院情报委员会成员在周四Jensen Huang出席的机密听证会结束后发表了意见，对Nvidia首席执行官的表现大多持严厉批评态度。最严厉的批评来自得克萨斯州共和党众议员Pat Fallon，他在听证会后对记者表示，他
+
+📅 2026-12-11T03:02:19.000Z
+
+---
+
+### The Information Technology
+**[英伟达的重大转变意味着什么](https://www.theinformation.com/articles/nvidias-big-shift-means)**
+
+是AI芯片设计商商业模式的惊人变化。Nvidia没有在更详细的新闻稿中，而是在黄仁勋向国会委员会所作的开场白中披露这一变化，这对其自身并无帮助。
+
+📅 2026-12-11T01:00:35.000Z
+
+---
+
+### The Information Technology
+**[Vercel、Plaid采取IPO步骤；Anthropic的“文化契合”并购流程](https://www.theinformation.com/articles/vercel-plaid-take-ipo-steps-anthropics-culture-fit-m-a-process)**
+
+这家软件提供商的估值为30亿美元，其软件可帮助开发人员制作和托管网站及人工智能应用，尽管硬件公司对人工智能热潮的核心存在过度支出的担忧日益加剧。
+
+📅 2026-12-11T00:40:44.000Z
 
 ---
 
 ## 📦 GitHub热门
-
-### GitHub Active (AI/ML)
-![transformers：🤗 Transformers：用于文本、视觉、音频和多模态模型的最先进机器学习模型的模型定义框架，可用于推理和训练。](https://avatars.githubusercontent.com/u/25720743?v=4)
-
-**[transformers：🤗 Transformers：用于文本、视觉、音频和多模态模型的最先进机器学习模型的模型定义框架，可用于推理和训练。](https://github.com/huggingface/transformers)**
-
-以及用于推理和训练的多模态模型
-
-📅 2026-12-10T11:00:33Z
-
----
-
-### GitHub Active (AI/ML)
-![Airflow：Apache Airflow - 一个用于以编程方式创建、调度和监控工作流的平台](https://avatars.githubusercontent.com/u/47359?v=4)
-
-**[Airflow：Apache Airflow - 一个用于以编程方式创建、调度和监控工作流的平台](https://github.com/apache/airflow)**
-
-⭐ 47,885 个星标 · 18545 个分叉 · Python · Apache Airflow - 一个用于以编程方式创建、调度和监控工作流的平台
-
-📅 2026-12-10T11:01:33Z
-
----
 
 ### GitHub New (New AI)
 ![🆕 AI-Engineering-Lab：AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。](https://avatars.githubusercontent.com/u/342875652?v=4)
@@ -312,14 +294,45 @@ Windows 11 的任务栏搜索终于放弃了 WebView2 外壳和预览窗格。
 
 ---
 
+### GitHub New (New AI)
+![🆕 AI-SDK-App-Toolkit：AI SDK 可帮助 TypeScript 开发人员构建不依赖于特定提供商的 AI 应用、生成式界面和代理。](https://avatars.githubusercontent.com/u/342862935?v=4)
+
+**[🆕 AI-SDK-App-Toolkit：AI SDK 可帮助 TypeScript 开发人员构建不依赖于特定提供商的 AI 应用、生成式界面和代理。](https://github.com/PatrolNinjaVelocity/AI-SDK-App-Toolkit)**
+
+⭐ 116 star (新项目) · N/A · AI SDK helps TypeScript developers build provider-agnostic AI applications, generative interfaces, and agents
+
+📅 2026-12-09T13:14:57Z
+
+---
+
+### GitHub New (New AI)
+![🆕 AI-SDK-TypeScript-Toolkit：AI SDK 是一款不依赖于特定提供商的 TypeScript 工具包，用于构建由 AI 驱动的应用程序和代理。](https://avatars.githubusercontent.com/u/342877634?v=4)
+
+**[🆕 AI-SDK-TypeScript-Toolkit：AI SDK 是一款不依赖于特定提供商的 TypeScript 工具包，用于构建由 AI 驱动的应用程序和代理。](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit)**
+
+⭐ 116 star (新项目) · N/A · AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents
+
+📅 2026-12-09T13:14:37Z
+
+---
+
 ## 💬 社交动态
 
 ### Hacker News
-**[通过让Claude越过每一堵墙，以7美元的价格修复六个Google WiFi圆盘](https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/)**
+**[Claude试图用一种虚构的语言来隐藏自己的思考。一位语言学家对其进行了解码](https://twitter.com/echinaceous/status/2130878499208724658)**
 
-文章网址：https://ollyconncom/2026/05/27/unbricking-six-**Google**-wifi-pucks/ 评论网址：https://**new**s
+org/story/**Anthropic**-model-4-gaberil-secre评论网址：https://**new**s
 
-📅 Thu, 10 Dec 2026 08:34:00 +0000
+📅 Fri, 11 Dec 2026 01:58:35 +0000
+
+---
+
+### Hacker News AI
+**[Anthropic 人工智能研发风险更新：2026 年 12 月 [pdf]](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)**
+
+**Claude**pdf 评论网址：https://**new**s
+
+📅 Fri, 11 Dec 2026 06:30:24 +0000
 
 ---
 
@@ -328,25 +341,43 @@ Windows 11 的任务栏搜索终于放弃了 WebView2 外壳和预览窗格。
 
 网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-10T11:05:33.175Z
+📅 2026-12-11T07:29:57.753Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源：http://twitter.com/**DeepSeek**_ai
+网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-10T11:05:41.470Z
+📅 2026-12-11T07:30:05.242Z
+
+---
+
+### Hacker News
+**[预训练数据可能在错配中发挥重要作用](https://alignment.anthropic.com/2026/pretraining-misalignment/)**
+
+文章网址：https://alignmentcom/2026/pretraining-misalignment/ 评论网址：https://**new**s
+
+📅 Fri, 11 Dec 2026 01:42:06 +0000
 
 ---
 
 ### Hacker News AI
-**[随着全球对人工智能安全的担忧日益加剧，DeepSeek对开源模型设定了限制](https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/)**
+**[Anthropic表示，自上次评估以来，人工智能的“灾难性”风险有所增加](https://www.aljazeera.com/economy/2026/12/11/anthropic-says-catastrophic-ai-risks-have-grown-since-last-assessment)**
 
-文章网址：https://www.com/legal/litigation/chinas-**DeepSeek**-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/ 评论网址：https://**new**s
+文章网址：https://www.com/economy/2026/12/11/**Anthropic**-says-catastrophic-ai-risks-have-grown-since-last-assessment 评论网址：https://**new**s
 
-📅 Thu, 10 Dec 2026 09:26:22 +0000
+📅 Fri, 11 Dec 2026 06:16:42 +0000
+
+---
+
+### Hacker News AI
+**[青少年大规模杀人犯的ChatGPT消息显示出人工智能对人类的深层敌意](https://www.thehandbasket.co/p/new-post-f2214aaafbb92831)**
+
+文章网址：https://www.co/p/**new**-post-f2214aaafbb92831评论网址：https://**new**s
+
+📅 Fri, 11 Dec 2026 04:54:50 +0000
 
 ---
 
@@ -355,34 +386,7 @@ Windows 11 的任务栏搜索终于放弃了 WebView2 外壳和预览窗格。
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-10T11:05:33.175Z
-
----
-
-### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-警告：目标网址返回错误 520：
-
-📅 2026-12-10T11:05:33.175Z
-
----
-
-### X: OpenAI
-**[警告：此页面可能尚未完全加载，请考虑明确指定超时时间。](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-警告：此页面可能尚未完全加载，请考虑明确指定超时时间。
-
-📅 2026-12-10T11:05:33.175Z
-
----
-
-### X: OpenAI
-**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-Markdown 内容
-
-📅 2026-12-10T11:05:33.175Z
+📅 2026-12-11T07:29:57.753Z
 
 ---
 
