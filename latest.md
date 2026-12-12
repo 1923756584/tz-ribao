@@ -1,12 +1,12 @@
 ---
-title: "2026年12月11日 - TZ日报"
-date: 2026-12-11T11:59:09.052Z
+title: "2026年12月12日 - TZ日报"
+date: 2026-12-12T07:27:18.628Z
 draft: false
 ---
 
-# 2026年12月11日 - TZ日报
+# 2026年12月12日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/11 11:59:09
+> 📊 今日汇总 38 条 · 🕐 2026/12/12 07:27:18
 
 ---
 
@@ -25,7 +25,7 @@ draft: false
 ### OpenAI Blog
 **[利用人工智能重建分子结构](https://openai.com/index/reconstructing-molecular-structures-with-ai)**
 
-**OpenAI**和Ligo Biosciences联手打造CryoAnalysisBench，用于在100项冷冻电镜任务上测试AI **GPT**-6
+**OpenAI**和Ligo Biosciences联手打造了CryoAnalysisBench，用于在100项冷冻电镜任务上测试AI **GPT**-6
 
 📅 Thu, 10 Dec 2026 08:00:00 GMT
 
@@ -45,36 +45,34 @@ draft: false
 
 **[在符合条件的编码代理中试用您的 Google AI Ultra 套餐](https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/)**
 
-在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 **Google** AI Ultra 计划搭配 **Gemini** 4
+在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用您的 **Google** AI Ultra 方案与 **Gemini** 4
 
 📅 Wed, 09 Dec 2026 22:30:00 +0000
 
 ---
 
-### Google AI Blog
-![在规划 2027 年之前，请使用 Google Analytics（分析）中的“Ask Advisor”（咨询顾问）功能，了解 2026 年的成功经验。](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp)
+### OpenAI Blog
+**[隆重推出 GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)**
 
-**[在规划 2027 年之前，请使用 Google Analytics（分析）中的“Ask Advisor”（咨询顾问）功能，了解 2026 年的成功经验。](https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/)**
+我们隆重**推出**GPT‑6.3 Astra，这是我们专为最艰巨的工作打造的全新旗舰模型。
 
-使用 **Google** Analytics（分析）中的“咨询顾问”查看您的 2026 年业绩使用对话式 **Gemini** 洞见来分析业绩表现
-
-📅 Tue, 08 Dec 2026 17:00:00 +0000
+📅 Fri, 11 Dec 2026 19:00:00 GMT
 
 ---
 
-### TechCrunch AI Products
-**[受Nvidia紧缩政策影响，Nscale的Anthropic数据中心暂停建设](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)**
+### OpenAI Blog
+**[Mozilla 如何使用 GPT-6 Cyber 发现 146 个 Firefox 漏洞](https://openai.com/business/customer-stories/mozilla-firefox-security)**
 
-Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Anthropic**建造的数据中心的施工。
+Mozilla 报告称，在为期约三周的测试中，使用 **GPT**-6 发现了 146 个 Firefox 漏洞。CyberIts 浏览器工程师评估了这些发现，并在漏洞修复措施送达用户之前进行了审核。
 
-📅 Thu, 10 Dec 2026 14:58:02 +0000
+📅 Fri, 11 Dec 2026 00:00:00 GMT
 
 ---
 
 ### OpenAI Blog
 **[在旧金山投资](https://openai.com/index/investing-in-san-francisco-housing)**
 
-**OpenAI**将投入高达1亿美元的贷款用于住房加速基金。其目标是帮助旧金山停滞的住房项目破土动工。
+**OpenAI**正承诺提供高达1亿美元的贷款给住房加速器基金（Housing Accelerator Fund）。其目标是帮助旧金山停滞不前的住房项目破土动工。
 
 📅 Thu, 10 Dec 2026 15:00:00 GMT
 
@@ -83,7 +81,7 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 ### OpenAI Blog
 **[人权维护者](https://openai.com/index/honoring-human-rights-defenders)**
 
-在人权日，**OpenAI**与使用人工智能的人权捍卫者分享资源。了解如何保护您的账户、管理数据和报告疑虑。
+在人权日之际，**OpenAI**为使用人工智能的人权维护者分享资源。了解如何保护您的账户、管理数据和报告疑虑。
 
 📅 Thu, 10 Dec 2026 14:00:00 GMT
 
@@ -110,7 +108,7 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 ### OpenAI Blog
 **[人工智能消耗多少水和电？](https://openai.com/index/how-much-water-and-electricity-does-ai-use)**
 
-一项新研究估算了用于回答Chat**GPT**和Codex查询的能源、水和排放量。了解研究结果、方法和局限性。
+一项新研究估算了回答Chat**GPT**和Codex查询所消耗的能源、水和排放量。了解研究结果、方法和局限性。
 
 📅 Wed, 09 Dec 2026 09:00:00 GMT
 
@@ -118,35 +116,8 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 
 ## 🔬 前沿研究
 
-### ArXiv Natural Language Processing (cs.CL)
-**[答案正确，语域错误：对使用摩洛哥达里雅语代码转换的尖端大语言模型进行评估](https://arxiv.org/abs/2612.15506)**
-
-15506v1 公告类型：新**发布**摘要：已**发布**的摩洛哥阿拉伯语（达里贾语）基准测试对大型语言模型（LLM）进行了评估，评估了来自不同系列的两种前沿模型（**Gemini** 3
-
-📅 Fri, 11 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[ChEBI2Logic：用于化学分类的自然语言到逻辑的翻译](https://arxiv.org/abs/2612.15625)**
-
-但手动将这些分类法扩展到新分子仍然是一个可扩展性挑战。在这些模型中，**Claude** Opus 5
-
-📅 Fri, 11 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[为私人临床大语言模型 (LLM) 基准构建一致、抗污染的合成替代品](https://arxiv.org/abs/2612.15517)**
-
-15517v1 公告类型：新摘要：许多用于评估大型语言模型在临床任务上的表现的最有用的基准都是私有的**Claude** Opus 4
-
-📅 Fri, 11 Dec 2026 00:00:00 -0500
-
----
-
 ### MIT Tech Research
-**[一份里程碑式的报告预测，人工智能将在2030年迎来末日。我们核实了这一预测是否正中靶心](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)**
+**[一份里程碑式的报告预测，人工智能将在2030年之前迎来末日。我们核实了这一预测是否正中靶心。](https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/)**
 
 一个名为AI Futures Project的非营利研究小组**发布**了一份有影响力的报告，名为《AI 2027》。该报告的主要作者Daniel Kokotajlo曾是**OpenAI**的研究员，他此前曾尝试预测“2026年……
 
@@ -154,88 +125,124 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 
 ---
 
-### ArXiv AI (cs.AI)
-**[评估结果是否是设计选择的产物？从生成式人工智能简历筛选的审计研究中汲取的经验教训](https://arxiv.org/abs/2612.15599)**
+### Science AI
+**[尽管有特朗普，美国大学的联邦研究支出去年仍有所增加。惊讶吗？](https://www.science.org/content/article/federal-research-spending-u-s-universities-rose-last-year-despite-trump-surprised)**
 
-15599v1 公告类型：新摘要：生成式人工智能支持多种多样的任务。这种灵活性也为研究人员在评估设计方面提供了许多自由度。
+但今年的支出可能会下降，因为各机构发放的新资助款项有所减少。
 
-📅 Fri, 11 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[Qwen-SVG：通过纯代码表示实现统一的视觉-语言-音频生成](https://arxiv.org/abs/2612.15631)**
-
-15631v1公告类型：新摘要：语言通过字符传达意义主页链接为https://github
-
-📅 Fri, 11 Dec 2026 00:00:00 -0500
+📅 2026-12-12T07:24:26.914Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[用于多目标布尔优化问题的偏好引导算法](https://arxiv.org/abs/2612.15677)**
+### Science AI
+**[飞行的早期进化历程曲折多变](https://www.science.org/content/article/early-evolution-flight-took-twisty-path)**
 
-15677v1 公告类型：新 摘要：多目标布尔优化（MOBO）问题最近出现了大量采用基于SAT的技术来枚举所有帕累托最优解的方法。我们的新算法已被证明能够找到近似于此类用户偏好的解集。
+密度更大的空气和特殊的解剖结构可能帮助了一些早期飞行员飞上天空
 
-📅 Fri, 11 Dec 2026 00:00:00 -0500
+📅 2026-12-12T07:24:26.914Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[通过可编程潜在上下文在架构层面进行线束/模型协同设计](https://arxiv.org/abs/2612.15697)**
+### Science AI
+**[南大洋接近溶解贝壳的不祥临界值](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)**
 
-15697v1 公告类型：新摘要：Agent 线束通过文本或视听代币通道与模型通信当前线束/模型协同设计
+机器人浮标显示，南极水域距离酸化临界点仅有几年时间
 
-📅 Fri, 11 Dec 2026 00:00:00 -0500
+📅 2026-12-12T07:24:26.914Z
+
+---
+
+### Science AI
+**[隐藏在钟乳石中的DNA可能为测定古代遗传物质的年代提供新方法](https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material)**
+
+在天然分层岩石中发现的罕见现象可能为研究人员提供一种基于降解的计时器，用于估算古老DNA的年代。
+
+📅 2026-12-12T07:24:26.914Z
+
+---
+
+### Science AI
+**[观看世界上游得最快的细菌是如何游动的](https://www.science.org/content/article/watch-world-s-fastest-swimming-bacterium-action)**
+
+海洋微生物打破了此前的速度纪录，以两倍的速度移动，就像一群鱼一样
+
+📅 2026-12-12T07:24:26.914Z
+
+---
+
+### Science AI
+**[地球最大规模物种大灭绝的诱因可能深埋于地幔之中](https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle)**
+
+神秘的岩石块揭示了大灭绝背后的剧烈火山喷发是如何发生的
+
+📅 2026-12-12T07:24:26.914Z
+
+---
+
+### Science AI
+**[更多在法属波利尼西亚的核试验受害者将获得赔偿](https://www.science.org/content/article/many-more-victims-nuclear-tests-french-polynesia-set-receive-compensation)**
+
+法国对一项调查结果做出回应，该调查发现政府低估了辐射暴露情况
+
+📅 2026-12-12T07:24:26.914Z
 
 ---
 
 ## 🌍 行业展望
 
-### The Information Technology
-![客户可以轻松切换模型。无论如何，他们都会选择 Anthropic](https://tii.imgix.net/production/articles/18364/12270abd-f78d-4f95-ad72-abf5f59e79b8.jpg?auto=compress,format&amp;fit=crop&amp;w=560)
+### The Verge
+![Google 的 SynthID 检测器正在检查 C2PA 元数据](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/google-c2pa-in-synthid-detector.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[客户可以轻松切换模型。无论如何，他们都会选择 Anthropic](https://www.theinformation.com/articles/customers-can-switch-models-easily-choosing-anthropic-anyway)**
+**[Google 的 SynthID 检测器正在检查 C2PA 元数据](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video)**
 
-9 月份，OpenRouter 客户在 **OpenAI** 模型上的支出曾一度超过在 **Anthropic** 模型上的支出。OpenRouter 客户最近曾一度在 **Google** 模型上的支出超过在 **OpenAI** 或 **Anthropic** 模型上的支出。
+标记更多由人工智能生成或编辑的媒体内容SynthID是**Google**开发的一种水印方法，可以指示上传的内容是否由人工智能生成或编辑
 
-📅 2026-12-10T19:45:37.000Z
+📅 2026-12-11T23:13:05.000Z
 
 ---
 
-### The Verge
-![HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_1686.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+**[开源人工智能正在迅速崛起。安全工作远远落后](https://www.theinformation.com/articles/open-source-ai-quickly-gaining-ground-safety-efforts-far-behind)**
 
-**[HomeView 的首次重大更新让您能够与 ChatGPT 和 Claude 等 AI 助手聊天](https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants)**
+支持者表示，**开源**模型推动了良性竞争，并制衡了人工智能巨头**Anthropic**和**OpenAI**的实力。
 
-据9to5Mac报道，得益于今天**发布**的HomeView软件版本273（这是这款近期**发布**的智能显示屏的**首次**重大软件**更新**），Apple现在允许HomeView用户与Chat**GPT**、**Gemini**和**Claude**等第三方AI聊天机器人进行对话。
+📅 2026-12-11T14:00:58.000Z
 
-📅 2026-12-10T21:59:56.000Z
+---
+
+### The Information Technology
+**[OpenAI力求通过全新Astra模型实现反弹](https://www.theinformation.com/briefings/openai-aims-rebound-new-astra-model)**
+
+在最新旗舰版**发布**后不到一个月，尽管反响平平，**OpenAI**仍于周五**推出**了**GPT**-63 Astra。首席执行官萨姆·阿尔特曼（Sam Altman）表示，新版本解决了对上一版本的主要不满。
+
+📅 2026-12-11T19:04:20.000Z
 
 ---
 
 ### The Information Technology
 **[Thinking Machines Lab与Palantir达成人工智能合作 ](https://www.theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir)**
 
-这家由前**OpenAI**首席技术官Mira Murati共同创立的人工智能初创公司，其合作关系可能对那些不想将公司数据用于**OpenAI**和**Anthropic**模型的⼤型企业具有吸引力。
+这家由前**OpenAI**首席技术官Mira Murati共同创立的人工智能初创公司，其合作关系可能对那些不想将公司数据用于**OpenAI**和**Anthropic**模型的企业具有吸引力。
 
 📅 2026-12-10T23:44:33.000Z
 
 ---
 
-### Ars Technica
-**[Gemini Notebook升级承诺将幻觉减少93%](https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/)**
+### The Verge
+![OpenAI 表示，GPT-6.3 Astra 现在能够原生理解视频和音频](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**Google** 的模型**升级**承诺在 **Gemini** Notebook 中提供更快、更好的答案。
+**[OpenAI 表示，GPT-6.3 Astra 现在能够原生理解视频和音频](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra)**
 
-📅 Thu, 10 Dec 2026 17:25:57 +0000
+**OpenAI**正在**推出**GPT-6。在**OpenAI**分享的一段视频中，该公司展示了**GPT**-6是如何运作的。
+
+📅 2026-12-11T19:00:00.000Z
 
 ---
 
 ### The Information Technology
 **[议员在听证会后呼吁黄仁勋辞职](https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony)**
 
-众议院情报委员会成员在周四Jensen Huang出席的一次机密听证会后发表了意见，对Nvidia首席执行官的表现大多持严厉批评态度。最严厉的批评来自得克萨斯州共和党众议员Pat Fallon，他在听证会后对记者表示，他
+众议院情报委员会成员在周四Jensen Huang出席的机密听证会结束后，对Nvidia首席执行官的表现大多给予了严厉的评价。最严厉的评价来自得克萨斯州共和党众议员Pat Fallon，他在听证会后对记者表示，他
 
 📅 2026-12-11T03:02:19.000Z
 
@@ -244,7 +251,7 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 ### The Information Technology
 **[英伟达的重大转变意味着什么](https://www.theinformation.com/articles/nvidias-big-shift-means)**
 
-是AI芯片设计商商业模式的惊人转变。Nvidia没有在更详细的新闻稿中，而是在黄仁勋向国会委员会的开场白中披露这一变化，这对其自身并无益处。
+是AI芯片设计商商业模式的惊人转变。Nvidia没有在更详细的新闻稿中，而是在黄仁勋向国会委员会所作的开场白中披露这一变化，这对其自身并无益处。
 
 📅 2026-12-11T01:00:35.000Z
 
@@ -259,16 +266,18 @@ Nvidia的紧缩时代似乎正在影响Nscale，该公司表示将暂停为**Ant
 
 ---
 
-### The Information Technology
-**[英伟达转向芯片租赁业务或将缓解新云的信用危机](https://www.theinformation.com/articles/nvidia-shift-renting-chips-ease-neoclouds-credit-crisis)**
+## 📦 GitHub热门
 
-Nvidia计划通过向“区域性”云服务提供商租赁人工智能服务器芯片来改变其商业模式，Nvidia于周四宣布了这一消息。
+### GitHub New (New AI)
+![🆕 local-llm-chat-ui：用于与本地GGUF模型聊天的便携式Windows可执行文件——只需运行它，选择一个.gguf文件，即可通过localhost获得浏览器聊天UI。无需安装，无需云端，无需API密钥。](https://avatars.githubusercontent.com/u/349232287?v=4)
 
-📅 2026-12-11T00:24:49.000Z
+**[🆕 local-llm-chat-ui：用于与本地GGUF模型聊天的便携式Windows可执行文件——只需运行它，选择一个.gguf文件，即可通过localhost获得浏览器聊天UI。无需安装，无需云端，无需API密钥。](https://github.com/MANMAY01-bug/local-llm-chat-ui)**
+
+⭐ 223 star (新项目) · N/A · Portable Windows exe for chatting with local GGUF models - just run it, pick aNo install, no cloud, no API keys
+
+📅 2026-12-11T19:20:08Z
 
 ---
-
-## 📦 GitHub热门
 
 ### GitHub New (New AI)
 ![🆕 AI-Engineering-Lab：AI 工程实验室收集了用于学习 LLM、RAG 和真实世界 AI 代理的教程和示例项目。](https://avatars.githubusercontent.com/u/342875652?v=4)
@@ -303,34 +312,14 @@ Nvidia计划通过向“区域性”云服务提供商租赁人工智能服务�
 
 ---
 
-### GitHub New (New AI)
-![🆕 AI-SDK-TypeScript-Toolkit：AI SDK 是一款与提供商无关的 TypeScript 工具包，用于构建由 AI 驱动的应用程序和代理。](https://avatars.githubusercontent.com/u/342877634?v=4)
-
-**[🆕 AI-SDK-TypeScript-Toolkit：AI SDK 是一款与提供商无关的 TypeScript 工具包，用于构建由 AI 驱动的应用程序和代理。](https://github.com/NavyAccountant/AI-SDK-TypeScript-Toolkit)**
-
-⭐ 116 star (新项目) · N/A · AI SDK is a provider-agnostic TypeScript toolkit for building AI-powered applications and agents
-
-📅 2026-12-09T13:14:37Z
-
----
-
 ## 💬 社交动态
-
-### Hacker News
-**[Claude试图用一种虚构的语言来隐藏自己的思考。一位语言学家对其进行了解码](https://twitter.com/echinaceous/status/2130878499208724658)**
-
-org/story/**Anthropic**-model-4-gaberil-secre评论网址：https://**new**s
-
-📅 Fri, 11 Dec 2026 01:58:35 +0000
-
----
 
 ### X: OpenAI
 **[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
 网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-11T11:57:24.723Z
+📅 2026-12-12T07:25:52.078Z
 
 ---
 
@@ -339,34 +328,25 @@ org/story/**Anthropic**-model-4-gaberil-secre评论网址：https://**new**s
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-11T11:57:30.668Z
+📅 2026-12-12T07:25:58.198Z
 
 ---
 
 ### Hacker News
-**[Anthropic声称，他们的内部模型可以自我改进](https://www.anthropic.com/news/risk-report-updates)**
+**[TensorFlow 进入维护模式](https://developers.googleblog.com/whats-new-in-tensorflow-222/)**
 
-文章网址：https://wwwcom/**new**s/risk-report-**update**s 评论网址：https://**new**s
+**Google**blog.com/whats-**new**-in-tensorflow-222/ 评论网址：https://**new**s
 
-📅 Fri, 11 Dec 2026 09:13:04 +0000
-
----
-
-### Hacker News
-**[预训练数据可能在错配中发挥重要作用](https://alignment.anthropic.com/2026/pretraining-misalignment/)**
-
-文章网址： https://alignmentcom/2026/pretraining-misalignment/ 评论网址： https://**new**s
-
-📅 Fri, 11 Dec 2026 01:42:06 +0000
+📅 Fri, 11 Dec 2026 23:26:07 +0000
 
 ---
 
 ### Hacker News AI
-**[英伟达将目光转向区域云的AI硬件租赁](https://www.trendforce.com/news/2026/12/11/news-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/)**
+**[了解人工智能能力的加速发展](https://www.anthropic.com/research/acceleration-in-ai-capabilities)**
 
-文章网址： https://wwwcom/**new**s/2026/12/11/**new**s-nvidia-eyes-shift-to-ai-hardware-rentals-for-regional-clouds-whats-at-stake-for-neoclouds-and-team-green/ 评论网址： https://**new**s
+文章网址：https://wwwcom/research/acceleration-in-ai-capabilities 评论网址：https://**new**s
 
-📅 Fri, 11 Dec 2026 11:07:20 +0000
+📅 Sat, 12 Dec 2026 06:22:08 +0000
 
 ---
 
@@ -375,16 +355,34 @@ org/story/**Anthropic**-model-4-gaberil-secre评论网址：https://**new**s
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-11T11:57:24.723Z
+📅 2026-12-12T07:25:52.078Z
 
 ---
 
 ### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-警告：目标网址返回错误 520：
+警告：目标网址返回错误 520：未知
 
-📅 2026-12-11T11:57:24.723Z
+📅 2026-12-12T07:25:52.078Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-12T07:25:52.078Z
+
+---
+
+### X: OpenAI
+**[应该怎么做？](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+应该怎么做？
+
+📅 2026-12-12T07:25:52.078Z
 
 ---
 
