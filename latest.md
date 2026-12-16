@@ -1,12 +1,12 @@
 ---
-title: "2026年12月15日 - TZ日报"
-date: 2026-12-15T16:27:41.217Z
+title: "2026年12月16日 - TZ日报"
+date: 2026-12-16T07:21:30.922Z
 draft: false
 ---
 
-# 2026年12月15日 - TZ日报
+# 2026年12月16日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/15 16:27:41
+> 📊 今日汇总 38 条 · 🕐 2026/12/16 07:21:30
 
 ---
 
@@ -23,9 +23,38 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
+**[动态怪异机器编程](https://openai.com/index/dynamic-weird-machine-programming)**
+
+**OpenAI** 使用 **GPT**-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。一些漏洞可能比此前想象的更容易被利用。
+
+📅 Tue, 15 Dec 2026 18:00:00 GMT
+
+---
+
+### Google AI Blog
+![Gemini 4 如何帮助科学家加速研究](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp)
+
+**[Gemini 4 如何帮助科学家加速研究](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)**
+
+了解**Gemini** 4和**Google** Antigravity如何加速量子物理学、蛋白质生物学和科学模拟领域的发现
+
+📅 Tue, 15 Dec 2026 17:30:00 +0000
+
+---
+
+### OpenAI Blog
+**[Meesho 如何让 AI 处理低风险的拉取请求](https://openai.com/business/customer-stories/meesho-code-review-codex)**
+
+Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可检查已知的漏洞并标记高风险变更，供人工审查。
+
+📅 Tue, 15 Dec 2026 08:00:00 GMT
+
+---
+
+### OpenAI Blog
 **[OpenAI和北美防空联合司令部（NORAD）为“北美防空联合司令部追踪圣诞老人”带来更多节日惊喜](https://openai.com/index/norad-tracks-santa-2026)**
 
-探索 **OpenAI** 和 NORAD 提供的三项节日活动参加节日工坊，装扮小精灵，设计自己的玩具，或为经典节日故事增添个人色彩
+探索 **OpenAI** 和 NORAD 的三项节日活动参加节日工坊，装扮小精灵，设计自己的玩具，或为经典节日故事增添个人色彩
 
 📅 Mon, 14 Dec 2026 20:00:00 GMT
 
@@ -43,9 +72,20 @@ Skydive 让 Chat**GPT** 实时查看和操作您的 Mac。您可以向它提供�
 ### OpenAI Blog
 **[在超智能时代保留人类的理解力](https://openai.com/index/preserving-human-understanding)**
 
-**OpenAI**概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为什么它不会追求完全的递归自我改进。
+**OpenAI**概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为何它不会追求完全的递归自我改进。
 
 📅 Mon, 14 Dec 2026 12:00:00 GMT
+
+---
+
+### Google AI Blog
+![Google Flow 中更有帮助的创意代理](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp)
+
+**[Google Flow 中更有帮助的创意代理](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)**
+
+**Google** Flow 代理进入 AI Ultra 实验预览阶段，帮助将简报在一处工作空间中转变为多镜头成品视频
+
+📅 Tue, 15 Dec 2026 18:00:00 +0000
 
 ---
 
@@ -60,262 +100,234 @@ Skydive 让 Chat**GPT** 实时查看和操作您的 Mac。您可以向它提供�
 
 ---
 
-### TechCrunch AI Products
-**[据报道，英伟达暂停向中国出货人工智能芯片](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)**
+### Hugging Face
+**[NVIDIA Kumo-Labs 表格语言预测模型为大语言模型带来表格上下文学习](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)**
 
-尽管根据现行出口管制法，英伟达在技术上被允许向中国销售多款人工智能芯片，但该公司仍暂停了这些芯片的出货。
+NVIDIA Kumo-Labs 表格语言预测模型为大语言模型带来表格上下文学习
 
-📅 Tue, 15 Dec 2026 15:11:14 +0000
-
----
-
-### TechCrunch AI Products
-**[在 WhatsApp 封禁 Instinct 后，英国竞争与市场管理局（CMA）勒令其允许其他 AI 代理](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)**
-
-CMA表示，在调查仍在进行期间，**Meta**必须允许竞争对手的代理在WhatsApp上开展业务。
-
-📅 Tue, 15 Dec 2026 12:41:58 +0000
+📅 Tue, 15 Dec 2026 18:00:53 GMT
 
 ---
 
 ### TechCrunch AI Products
-**[Claude 现在允许您在 iOS 和 Android 上创建小部件](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)**
+**[Meta 在迫使 Instinct 退出 WhatsApp 后将 Muse 带入印度市场](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)**
 
-**Claude** 现在允许您为 iOS 和 Android 设备创建自定义小部件——本质上是在您的设备上运行的迷你应用程序，您无需将其提交到应用商店。
+Muse应用程序在印度**上线**时仅适用于iOS系统
 
-📅 Tue, 15 Dec 2026 12:24:20 +0000
-
----
-
-### TechCrunch AI Products
-**[在Nvidia的参与下，Perplexity的估值升至350亿美元](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/)**
-
-Perplexity 向企业人工智能的转型正在奏效。
-
-📅 Mon, 14 Dec 2026 20:41:52 +0000
-
----
-
-### TechCrunch AI Products
-**[OpenAI的Skydive提供高速语音控制的计算机使用体验](https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/)**
-
-Skydive 让您能够直接与 **OpenAI** 的模型对话，从而控制您的计算机。
-
-📅 Mon, 14 Dec 2026 19:38:11 +0000
-
----
-
-### GitHub Blog
-**[GitHub Copilot Fusion如何节省编码代理任务的能耗](https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/)**
-
-在一项与微软AI for Good Lab合作进行的新分析中，文章《GitHub Copilot Fusion如何帮助编码代理任务节省能源》**首次**发表在GitHub博客上。
-
-📅 Tue, 15 Dec 2026 16:00:00 +0000
+📅 Wed, 16 Dec 2026 03:42:00 +0000
 
 ---
 
 ## 🔬 前沿研究
 
-### ArXiv AI (cs.AI)
-**[基于大语言模型的大学数学入学考试阅卷支持系统的开发与实证评估](https://arxiv.org/abs/2612.19215)**
+### Google DeepMind Research
+**[Gemini Decision 2：前沿决策模型](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)**
 
-19215v1 公告类型：新**发布**摘要：我们开发了 EXAMCHECKER8:27B 和基于云的 **GPT**-6 Luna，将不使用 AI 的 M0 与使用 AI 生成独立解决方案的 M1 进行了比较。
+**Gemini** Decision 2：前沿决策模型
 
-📅 Tue, 15 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[是文化还是数字？在LLM数学推理中将文化偏见与数字脆弱性区分开来](https://arxiv.org/abs/2612.19048)**
-
-19048v1 公告类型：新摘要：人们对大型语言模型（LLM）的评估日益不仅关注其数学推理能力，还关注这种能力是否能够在不同的文化背景下公平地泛化，即使问题的语言和文化内容保持不变。
-
-📅 Tue, 15 Dec 2026 00:00:00 -0500
+📅 Tue, 15 Dec 2026 09:55:26 +0000
 
 ---
 
-### ArXiv AI (cs.AI)
-**[模型安全的最后一英里：有针对性的模型修复](https://arxiv.org/abs/2612.19057)**
+### Science AI
+**[在中国，一位神经科学家正在致力于早期发现阅读障碍](https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early)**
 
-19057v1 公告类型：新 摘要：一个组织可能依赖于一个满足其能力要求的基座模型。我们研究了有针对性的模型修复：对现有检查点进行受控的离线**更新**。
+李海坦研究阅读障碍在汉语中表现出的不同之处，以及如何帮助受影响的儿童。
 
-📅 Tue, 15 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[CloudGym：AI 代理能否管理共享云基础设施？](https://arxiv.org/abs/2612.19067)**
-
-19067v1公告类型：新摘要：管理云基础设施需要丰富的专业知识和大量运营工作。这一差距凸显了协调是自主云管理的主要障碍。
-
-📅 Tue, 15 Dec 2026 00:00:00 -0500
+📅 2026-12-16T07:18:24.499Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[ProSGS：通过概率性网格下尺度封闭生成时空湍流](https://arxiv.org/abs/2612.19157)**
+### Science AI
+**[小鼠研究确定了潮热的神经机制](https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study)**
 
-19157v1 公告类型：新文章摘要：现有的基于扩散的物理建模方法通常会产生过于平滑的湍流场，导致精细结构退化。滤波目标在训练过程中支持每个尺度的物理信息正则化。
+研究人员发现了控制血管的大脑系统之间存在意想不到的“拔河”现象
 
-📅 Tue, 15 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[立场：从生产故障中实现智能体自我进化的“反思-抽象-整合”架构蓝图](https://arxiv.org/abs/2612.19200)**
-
-19200v1 公告类型：新摘要：生产性 AI 代理在多步任务中经常失败。本文介绍了 RAI 作为一种拟议的架构，并为其设计提供了机理论证。
-
-📅 Tue, 15 Dec 2026 00:00:00 -0500
+📅 2026-12-16T07:18:24.499Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[Sphota-240M技术报告：数十亿级规模的“意义优先”语言建模](https://arxiv.org/abs/2612.19228)**
+### Science AI
+**[在人工智能遭遇强烈反弹后，一家英国资助机构重新启用人工审核员，并得到了截然不同的结果](https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results)**
 
-19228v1 公告类型：新模型摘要：我们**推出**了 Sphota-240M。该模型已在约 2 万亿个 token 上进行预训练和中期训练。
+尽管该组织为自己的方法辩护，但目前被推荐获得资助的大部分项目此前已被“人工智能分流”筛除。
 
-📅 Tue, 15 Dec 2026 00:00:00 -0500
+📅 2026-12-16T07:18:24.499Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[多模态大语言模型能对您产生共情吗？一项以生理为导向、保护隐私的同理心准确性基准](https://arxiv.org/abs/2612.19234)**
+### Science AI
+**[我们“突发式”衰老的证据可能是一种统计学上的错觉](https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion)**
 
-19234v1 公告类型：新文章摘要：多模态大语言模型（MLLM）正越来越多地被用作陪伴和心理支持方面的共情代理。我们的代码和数据集已公开，可在此处获取：https://github
+批评者正在对基于血液中与年龄相关的变化的引人注目的说法挑刺。
 
-📅 Tue, 15 Dec 2026 00:00:00 -0500
+📅 2026-12-16T07:18:24.499Z
+
+---
+
+### Science AI
+**[地球的古地磁场强度几乎与当今的地磁场强度相当](https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s)**
+
+新技术对过去对古代地磁场强度的测量结果提出质疑
+
+📅 2026-12-16T07:18:24.499Z
+
+---
+
+### Science AI
+**[人工智能嗅出了数百篇由随机数生成器捏造“数据”的论文](https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators)**
+
+对数百万篇论文进行筛查，捕捉到知名期刊和作者，包括一位诺贝尔奖获得者
+
+📅 2026-12-16T07:18:24.499Z
+
+---
+
+### Science AI
+**[<cite>《自然》杂志</cite>撤回与女童死亡有关的中国基因编辑论文](https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death)**
+
+该期刊指出数据不一致，并对导致有争议的临床试验的动物实验表示关切
+
+📅 2026-12-16T07:18:24.499Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[Google 新代理能做什么，不能做什么](https://www.theinformation.com/articles/googles-new-agent-can)**
+**[博通投资光子初创公司](https://www.theinformation.com/articles/broadcom-invests-photonic-startup)**
 
-继**Meta** Platforms的Muse代理大张旗鼓地**推出**，以及**OpenAI**的Dots代理以更低调的方式**推出**之后，**Google**于周一**推出**了其最新面向消费者的**Gemini**代理。
+但这家帮助谷歌、**Meta**和**OpenAI**设计自有AI芯片的公司已悄然为少数几家初创企业提供了支持，其中就包括台湾芯片设计公司联发科。
 
-📅 2026-12-15T01:00:41.000Z
-
----
-
-### The Information Technology
-**[OpenAI提议设立新的联邦机构来监管人工智能](https://www.theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai)**
-
-**OpenAI**周二在博客文章中概述了一项关于设立一个新的联邦机构以制定人工智能发展安全标准的提案。该公司认为，该机构应与一个配套的国际机构合作，以确保各公司和各国不会在竞争中“牺牲人类的控制权”。
-
-📅 2026-12-15T14:55:27.000Z
+📅 2026-12-15T23:58:05.000Z
 
 ---
 
 ### The Information Technology
-**[英伟达的芯片租赁计划可能会减少近期收入，增加折旧费用](https://www.theinformation.com/articles/nvidias-chip-rental-plan-reduce-near-term-revenue-raise-depreciation)**
+**[Microsoft Copilot 的每周用户数已超过 8000 万](https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users)**
 
-Nvidia计划向一些新云公司租赁而非出售其AI芯片，这将减少该公司在近期支出的现金。上周宣布的这一变化将产生什么最大影响？
+微软的 Copilot AI 与 Chat**GPT** 和 **Claude** 工具竞争
 
-📅 2026-12-15T14:00:55.000Z
-
----
-
-### The Information Technology
-**[英伟达暂停向中国出货符合出口规定的AI芯片](https://www.theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips)**
-
-据知情人士透露，英伟达已告知中国客户，将暂停至少四款AI芯片的供应，尽管美国出口法规仍允许其在中国销售这些芯片。这些芯片包括L20、RTX Pro 5000和RTX Pro 6000D。
-
-📅 2026-12-15T10:59:15.000Z
+📅 2026-12-15T22:38:42.000Z
 
 ---
 
 ### The Information Technology
-**[据称Nscale已讨论谷歌投资和芯片交易事宜](https://www.theinformation.com/briefings/nscale-said-discussed-google-investment-chip-deal)**
+![Aon预计黑客攻击的增加将推高网络保险的保费](https://tii.imgix.net/production/articles/18379/51091b1f-ffd8-43ba-aa44-af81290c7ce3.png?auto=compress,format&amp;fit=crop&amp;w=560)
 
-据报道，总部位于英国的云服务提供商Nscale已与谷歌商讨后者可能进行的股权投资，以换取Nscale购买谷歌的张量处理单元（TPU）人工智能芯片。目前尚不清楚谈判是否仍在进行中。
+**[Aon预计黑客攻击的增加将推高网络保险的保费](https://www.theinformation.com/articles/aon-expects-rising-hacks-drive-cyber-insurance-premiums)**
 
-📅 2026-12-15T00:02:50.000Z
+保险经纪人和立法者也想知道，当**OpenAI**和**Anthropic**等人工智能开发商的模型和代理参与黑客攻击时，他们是否应该承担赔偿任何损失的责任。来自我们记者的最新消息：真实价值英伟达的芯片租赁计划可能会减少近期收入
 
----
-
-### Wired Technology
-**[谷歌的最新人工智能模型让我脱掉自拍照上的衣服——还扯下了内裤](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/)**
-
-借助谷歌的Nano Banana 3I，我轻松地在一张照片中去掉了裤子
-
-📅 Tue, 15 Dec 2026 10:00:00 +0000
-
----
-
-### Ars Technica
-**[在宣布“红色警报”一个月后，微软再次遭遇宕机](https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/)**
-
-工具和权限问题导致自动恢复延迟。
-
-📅 Mon, 14 Dec 2026 19:47:27 +0000
+📅 2026-12-15T18:39:53.000Z
 
 ---
 
 ### ZDNet AI
-**[81个美国机构因微软漏洞遭人工智能黑客攻击——我们所知的信息](https://www.zdnet.com/innovation/us-government-ai-attack-microsoft-iis-vulnerability-nasa/)**
+**[谷歌对Meta Muse和OpenAI Dots的回应来了——而且是免费的](https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/)**
 
-81个美国机构因微软漏洞遭人工智能黑客攻击——我们所知的信息
+谷歌对**Meta** Muse和**OpenAI** Dots的回应来了——而且是免费的
 
-📅 2026-12-14T16:36:36.000Z
+📅 2026-12-15T21:23:38.000Z
+
+---
+
+### The Verge
+![《纽约时报》与谷歌达成人工智能许可协议](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[《纽约时报》与谷歌达成人工智能许可协议](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)**
+
+《纽约时报》周二宣布，该公司已与谷歌达成人工智能内容许可协议。10月份，谷歌宣布其新闻人工智能试点项目……在The Verge上阅读全文
+
+📅 2026-12-15T21:09:49.000Z
+
+---
+
+### The Verge
+![Gemini 的电脑版现已在 Mac 上免费提供](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[Gemini 的电脑版现已在 Mac 上免费提供](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)**
+
+**Google** 表示，现在您可以在 macOS **Gemini** 应用中免费使用电脑功能，让 **Gemini** 在您的电脑上处理繁琐或重复的任务。该功能最初于上个月针对 AI Plus 推岀。
+
+📅 2026-12-15T21:45:14.000Z
+
+---
+
+### The Verge
+![Muse AI 现已推出 Windows 版应用](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[Muse AI 现已推出 Windows 版应用](https://www.theverge.com/games/1056824/meta-muse-windows-app)**
+
+**Meta**目前正在**推出**其热门AI代理Muse的Windows版应用，您可以从Microsoft Store下载该应用。此次正式**发布**是在**Meta**于9月份**发布**Mac版Muse应用数月之后。
+
+📅 2026-12-15T18:46:25.000Z
+
+---
+
+### The Information Technology
+**[据报道，黄仁勋作证称他与多名外国女性发生过性关系](https://www.theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women)**
+
+据《纽约时报》报道，英伟达首席执行官黄仁勋在闭门听证会上作证。
+
+📅 2026-12-16T02:18:00.000Z
 
 ---
 
 ## 📦 GitHub热门
+
+### GitHub Active (Python)
+![rea：对任何事物进行逆向工程，重塑一切。对从应用程序行为到原生二进制文件的任何内容进行逆向工程。   Discord：                  https://discord.gg/reatools](https://avatars.githubusercontent.com/u/76467478?v=4)
+
+**[rea：对任何事物进行逆向工程，重塑一切。对从应用程序行为到原生二进制文件的任何内容进行逆向工程。   Discord：                  https://discord.gg/reatools](https://github.com/morluto/rea)**
+
+⭐ 500,943 个星标 · 120104 个分叉 · TypeScript · 反向工程任何内容，重新构想一切，从应用程序行为到原生二进制文件，任何内容均可反向工程
+
+📅 2026-12-16T07:20:07Z
+
+---
+
+### GitHub Active (AI/ML)
+![llm.asm：超越Linux、CUDA和操作系统：裸机UEFI Ring-0自进化AI操作系统，在单块RTX 3090上运行Qwen4-35B-A3B，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。](https://avatars.githubusercontent.com/u/68546545?v=4)
+
+**[llm.asm：超越Linux、CUDA和操作系统：裸机UEFI Ring-0自进化AI操作系统，在单块RTX 3090上运行Qwen4-35B-A3B，采用纯x86-64 NASM和SM86 SASS（150个token/秒，22 GB VRAM中64K上下文，Tiny C + 热重载）。](https://github.com/alesha-pro/llm.asm)**
+
+621 个星标 · 1290 个分叉 · 汇编 · 超越 Linux 和操作系统：在单块 RTX 3090 上运行 Qwen4-35B-A3B 的裸机 UEFI Ring-0 自进化 AI 操作系统，采用纯 x86-64 NASM 和 SM86 SASS（150 个 token/秒）
+
+📅 2026-12-16T07:18:42Z
+
+---
 
 ### GitHub New (New AI)
 ![🆕 scikit-learn-in-rust：Rust 版 Scikit-learn 🦀 | 一个用于“边做边学”的个人实验性机器学习项目。在 GitHub Pages 上探索交互式 3D 模型、Rust 笔记本和 Python 示例。](https://avatars.githubusercontent.com/u/4332052?v=4)
 
 **[🆕 scikit-learn-in-rust：Rust 版 Scikit-learn 🦀 | 一个用于“边做边学”的个人实验性机器学习项目。在 GitHub Pages 上探索交互式 3D 模型、Rust 笔记本和 Python 示例。](https://github.com/dmoliveira/scikit-learn-in-rust)**
 
-⭐ 97 star (新项目) · Rust · Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doingExplore interactive 3D models, Rust notebooks and Python examples on GitHub Pages
+⭐ 102 star (新项目) · Rust · Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doingExplore interactive 3D models, Rust notebooks and Python examples on GitHub Pages
 
 📅 2026-12-13T07:34:16Z
 
 ---
 
-### GitHub New (New AI)
-![🆕 FaceLookup.online：FaceLookup 是一款由人工智能驱动的反向人脸搜索工具，它利用先进的人脸识别技术帮助用户在网络上找到匹配的人脸和视觉上相似的图像。](https://avatars.githubusercontent.com/u/148552735?v=4)
+### GitHub Active (AI/ML)
+![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
 
-**[🆕 FaceLookup.online：FaceLookup 是一款由人工智能驱动的反向人脸搜索工具，它利用先进的人脸识别技术帮助用户在网络上找到匹配的人脸和视觉上相似的图像。](https://github.com/pretty021/FaceLookup.online)**
+**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
 
-⭐ 33 star (新项目) · N/A · FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology
+⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-14T09:42:59Z
-
----
-
-### GitHub New (New AI)
-![🆕 bytgon：Bytgon — 您专属的 AI 代理，自托管且开源，100% 免费。](https://avatars.githubusercontent.com/u/265100366?v=4)
-
-**[🆕 bytgon：Bytgon — 您专属的 AI 代理，自托管且开源，100% 免费。](https://github.com/Bytgon/bytgon)**
-
-⭐ 5 star (新项目) · JavaScript · Bytgon — your own AI agent, self-hosted and open source 100% Free.
-
-📅 2026-12-12T22:24:56Z
-
----
-
-### GitHub New (New AI)
-![🆕 opendive：开源的 Skydive 风格计算机使用代理——通过语音或输入文字，它将实时操控您的桌面。支持 50 多家提供商、本地模型、窗口化应用程序、MCP。](https://avatars.githubusercontent.com/u/218078013?v=4)
-
-**[🆕 opendive：开源的 Skydive 风格计算机使用代理——通过语音或输入文字，它将实时操控您的桌面。支持 50 多家提供商、本地模型、窗口化应用程序、MCP。](https://github.com/okyssta/opendive)**
-
-⭐ 3 star (新项目) · Python · Open-source Skydive-style computer-use agent — talk or type, it drives your desktop in real time50+ providers, local models, windowed app, MCP
-
-📅 2026-12-14T19:29:13Z
+📅 2026-12-16T07:18:48Z
 
 ---
 
 ## 💬 社交动态
 
 ### X: OpenAI
-**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源：http://twitter.com/**OpenAI**
+网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-15T16:26:00.520Z
+📅 2026-12-16T07:19:59.044Z
 
 ---
 
@@ -324,43 +336,16 @@ Nvidia计划向一些新云公司租赁而非出售其AI芯片，这将减少该
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-15T16:26:06.651Z
+📅 2026-12-16T07:20:07.484Z
 
 ---
 
 ### Hacker News
-**[GPT-6.3 Astra 在视频创作和 3D 建模方面表现出色](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)**
+**[双子座决定 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)**
 
-文章网址：https://simonwillisonnet/2026/Dec/13/astra-is-a-beast/ 评论网址：https://**new**s
+ai/evaluations/artificial-analysi评论网址：https://**new**s
 
-📅 Tue, 15 Dec 2026 00:41:50 +0000
-
----
-
-### Hacker News
-**[Alpöge–Anonymous–Claude Lean证明的验证](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)**
-
-edu/~drew/alpoge-anon-**Claude**/indexhtml 评论网址：https://**new**s
-
-📅 Tue, 15 Dec 2026 00:05:28 +0000
-
----
-
-### Hacker News AI
-**[在主要出版物中，12.5% 的特约评论文章至少有部分内容由人工智能撰写](https://fortune.com/2026/12/13/ai-op-eds-wall-street-journal-financial-times-gptzero/)**
-
-文章网址：https://fortunecom/2026/12/13/ai-op-eds-wall-street-journal-financial-times-**GPT**zero/ 评论网址：https://**new**s
-
-📅 Tue, 15 Dec 2026 15:57:54 +0000
-
----
-
-### Hacker News AI
-**[法庭文件：Meta 扫描和销毁书籍以训练人工智能的计划](https://www.commondreams.org/news/meta-scan-destroy-books)**
-
-文章网址：https://www.org/**new**s/**Meta**-scan-destroy-books评论网址：https://**new**s
-
-📅 Tue, 15 Dec 2026 15:47:14 +0000
+📅 Tue, 15 Dec 2026 22:07:20 +0000
 
 ---
 
@@ -369,16 +354,43 @@ edu/~drew/alpoge-anon-**Claude**/indexhtml 评论网址：https://**new**s
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-15T16:26:00.520Z
+📅 2026-12-16T07:19:59.044Z
 
 ---
 
 ### X: OpenAI
-**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-警告：目标网址返回错误 520：未知
+警告：目标网址返回错误 520：
 
-📅 2026-12-15T16:26:00.520Z
+📅 2026-12-16T07:19:59.044Z
+
+---
+
+### X: OpenAI
+**[警告：此页面可能尚未完全加载，请考虑明确指定超时时间。](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：此页面可能尚未完全加载，请考虑明确指定超时时间。
+
+📅 2026-12-16T07:19:59.044Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-16T07:19:59.044Z
+
+---
+
+### X: Sam Altman
+**[网址来源： http://twitter.com/sama](https://r.jina.ai/http://twitter.com/sama)**
+
+网址来源： http://twitter.com/sama
+
+📅 2026-12-16T07:20:00.811Z
 
 ---
 
