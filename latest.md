@@ -1,12 +1,12 @@
 ---
 title: "2026年12月16日 - TZ日报"
-date: 2026-12-16T10:07:26.977Z
+date: 2026-12-16T22:34:58.944Z
 draft: false
 ---
 
 # 2026年12月16日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/16 10:07:26
+> 📊 今日汇总 38 条 · 🕐 2026/12/16 22:34:58
 
 ---
 
@@ -23,374 +23,370 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming)**
+**[动态怪异机器编程](https://openai.com/index/dynamic-weird-machine-programming)**
 
-**OpenAI** used **GPT**-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerabilitySome flaws may be more reliably exploitable than previously thought
+**OpenAI** 使用 **GPT**-6 Cyber 和动态怪异机器编程来评估 NGINX HTTP/2 漏洞。一些漏洞可能比先前认为的更容易被利用。
 
 📅 Tue, 15 Dec 2026 18:00:00 GMT
 
 ---
 
 ### Google AI Blog
-![How Gemini 4 is helping scientists accelerate their research](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp)
+![Gemini 4 如何帮助科学家加速研究](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp)
 
-**[How Gemini 4 is helping scientists accelerate their research](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)**
+**[Gemini 4 如何帮助科学家加速研究](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/)**
 
-See how **Gemini** 4 and **Google** Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation
+了解**Gemini** 4和**Google** Antigravity如何加速量子物理学、蛋白质生物学和科学模拟领域的发现
 
 📅 Tue, 15 Dec 2026 17:30:00 +0000
 
 ---
 
 ### OpenAI Blog
-**[How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex)**
+**[德国电信如何将对话转化为联系](https://openai.com/business/customer-stories/deutsche-telekom-iaw)**
 
-Built with **GPT**‑61 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review
+了解德国电信如何使用**OpenAI**模型和Codex将实时AI翻译应用于电话通话，从而打破语言障碍并加速创新
+
+📅 Wed, 16 Dec 2026 00:00:00 GMT
+
+---
+
+### OpenAI Blog
+**[Meesho 如何让 AI 处理低风险的拉取请求](https://openai.com/business/customer-stories/meesho-code-review-codex)**
+
+Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可检查已知的漏洞并标记高风险变更，供人工审查。
 
 📅 Tue, 15 Dec 2026 08:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”](https://openai.com/index/norad-tracks-santa-2026)**
+**[OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜](https://openai.com/index/norad-tracks-santa-2026)**
 
-Explore three holiday activities from **OpenAI** and NORAD in the Holiday WorkshopDress up an elf, design your own toy, or put your own spin on a classic holiday story
+探索 **OpenAI** 和 NORAD 提供的三项节日活动：为小精灵穿上节日盛装，设计您自己的玩具，或为经典节日故事增添您的独特创意
 
 📅 Mon, 14 Dec 2026 20:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[Meet Skydive](https://openai.com/index/meet-skydive)**
+**[认识Skydive](https://openai.com/index/meet-skydive)**
 
-Skydive lets Chat**GPT** see and operate your Mac in real timeGive it typed or voice instructions and guide it while it works
+Skydive 让 Chat**GPT** 实时查看和操作您的 Mac。您可以向它提供文字或语音指令，并在它工作时进行引导。
 
 📅 Mon, 14 Dec 2026 18:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[Preserving human understanding in the age of superintelligence](https://openai.com/index/preserving-human-understanding)**
+**[在超级智能时代保留人类的理解力](https://openai.com/index/preserving-human-understanding)**
 
-**OpenAI** outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement
+**OpenAI**概述了其计划如何使人工智能研究始终在人类的指导下进行，以及为什么它不会追求完全的递归自我改进。
 
 📅 Mon, 14 Dec 2026 12:00:00 GMT
 
 ---
 
 ### Google AI Blog
-![A more helpful creative agent in Google Flow](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp)
+![借助 Gemini Titanium 推进前沿网络防御](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16.max-600x600.format-webp.webp)
 
-**[A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)**
+**[借助 Gemini Titanium 推进前沿网络防御](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)**
 
-**Google** Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-shot videos in one workspace
+**Gemini** Titanium 是我们的前沿网络安全模型，具备最先进的网络防御性能
+
+📅 Wed, 16 Dec 2026 16:00:00 +0000
+
+---
+
+### Google AI Blog
+![Google Flow 中更有帮助的创意代理](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp)
+
+**[Google Flow 中更有帮助的创意代理](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)**
+
+**Google** Flow 代理进入 AI Ultra 实验性预览阶段，帮助将简报转换为一个工作区中的多镜头成品视频
 
 📅 Tue, 15 Dec 2026 18:00:00 +0000
 
 ---
 
 ### Google AI Blog
-![How scientists really use AI, according to new data](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp)
+![根据最新数据，科学家们是如何真正使用人工智能的](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp)
 
-**[How scientists really use AI, according to new data](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)**
+**[根据最新数据，科学家们是如何真正使用人工智能的](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)**
 
-**new** **Google**, **Google** DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer **new** questions
+**Google**、**Google** DeepMind和麻省理工学院FutureTech的新研究表明，科学家如何利用人工智能来节省时间并回答新问题
 
 📅 Tue, 15 Dec 2026 15:00:00 +0000
 
 ---
 
-### DeepMind Blog
-**[Gemini Decision 2: A frontier decision model](https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/)**
-
-**Gemini** Decision 2: A frontier decision model
-
-📅 Tue, 15 Dec 2026 09:55:26 +0000
-
----
-
-### Hugging Face
-**[NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model)**
-
-NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs
-
-📅 Tue, 15 Dec 2026 18:00:53 GMT
-
----
-
 ## 🔬 前沿研究
 
-### Science AI
-**[In China, a neuroscientist is on a quest to spot dyslexia early](https://www.science.org/content/article/china-neuroscientist-quest-spot-dyslexia-early)**
+### ArXiv AI (cs.AI)
+**[超越完成任务：将客服代表的成就与他们的看法和行为区分开来](https://arxiv.org/abs/2612.22981)**
 
-Li Hai Tan studies how the reading disorder manifests differently in Chinese—and how to help affected kids
+在 45 个成对任务中，**GPT**-6 Sol 在 GUI 执行方面的表现排名垫底，得分为 847\%；**DeepSeek** V4
 
-📅 2026-12-16T10:04:33.894Z
+📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Machine Learning (cs.LG)
+**[GaussW：具有来自权重分布的逐权重步长的动量](https://arxiv.org/abs/2612.23077)**
+
+没有重现优势：与AdamW的配对差异的95%区间包括**GPT**59点上的零），但在**GPT**和语言模型上表现更差，在SST-2上持平；在这些种子中，GaussW本身在**GPT**和SST-2上也落后于AdamW。
+
+📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Machine Learning (cs.LG)
+**[直接偏好优化的长度反馈和反向样本排名](https://arxiv.org/abs/2612.23080)**
+
+23080v1 公告类型：新 摘要：即使其输入能够区分翻转的偏好对和未翻转的偏好对，提供给双网络模型的隐性奖励边际也会将未翻转的偏好对排在翻转的偏好对之上，AUC 为 0。
+
+📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ---
 
 ### Science AI
-**[Neural mechanism for hot flashes pinned down in mouse study](https://www.science.org/content/article/neural-mechanism-hot-flashes-pinned-down-mouse-study)**
+**[OpenAI基金会成为生物医学研究的主要资助方](https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research)**
 
-Researchers uncovered an unexpected tug of war between brain systems that control blood vessels
+这家新成立的慈善机构宣布将为结核病和新生儿死亡率相关项目提供2亿美元的资助，其资产估值约为1600亿美元。
 
-📅 2026-12-16T10:04:33.894Z
-
----
-
-### Science AI
-**[After AI backlash, a U.K. funder returned to human reviewers—and got very different results](https://www.science.org/content/article/after-ai-backlash-u-k-funder-returned-human-reviewers-and-got-very-different-results)**
-
-Bulk of projects now recommended for funding had been discarded by “AI triage,” though organization defends its methods
-
-📅 2026-12-16T10:04:33.894Z
+📅 2026-12-16T22:31:24.800Z
 
 ---
 
-### Science AI
-**[Evidence that we age in ‘bursts’ may be a statistical illusion](https://www.science.org/content/article/evidence-we-age-bursts-may-be-statistical-illusion)**
+### ArXiv AI (cs.AI)
+**[一种由 LLM 驱动的证据约束多智能体框架，用于具有闭环设计-分析验证的可审计机械设计](https://arxiv.org/abs/2612.22966)**
 
-Critics are poking holes in high-profile claims based on age-related changes in blood
+22966v1 公告类型：新 摘要：为解决将大语言模型 (LLM) 代理应用于长周期机械设计的问题，主设计代理协调 CAD 建模和 CAE 分析代理，通过 MCP 桥接驱动 Autodesk Inventor 和 ANSYS Workbench。
 
-📅 2026-12-16T10:04:33.894Z
-
----
-
-### Science AI
-**[Earth’s ancient magnetic field was nearly as strong as today’s](https://www.science.org/content/article/earth-s-ancient-magnetic-field-was-nearly-strong-today-s)**
-
-**new** technique casts doubt on past measures of ancient field strength
-
-📅 2026-12-16T10:04:33.894Z
+📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[AI sniffs out hundreds of papers with ‘data’ cooked up by random number generators](https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators)**
+### ArXiv AI (cs.AI)
+**[SkillRefiner：从历史座席轨迹中离线精炼技能](https://arxiv.org/abs/2612.22969)**
 
-Trawl through millions of papers captures high-profile journals and authors—including a Nobelist
+22969v1公告类型：新摘要：技能捕捉有助于客服代表解决复杂任务的程序性知识。现有的技能优化方法通过生成具有候选技能的新版本来改进这些指令。
 
-📅 2026-12-16T10:04:33.894Z
-
----
-
-### Science AI
-**[<cite>Nature</cite> retracts Chinese gene-editing paper linked to girl’s death](https://www.science.org/content/article/nature-retracts-chinese-gene-editing-paper-linked-girl-s-death)**
-
-Journal cited data inconsistencies and concerns over the animal experiments that led to controversial clinical trial
-
-📅 2026-12-16T10:04:33.894Z
+📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ---
 
-### Science AI
-**[Naked mole rats can breathe through their skin](https://www.science.org/content/article/naked-mole-rats-can-breathe-through-their-skin)**
+### ArXiv AI (cs.AI)
+**[让求解器进行推理，让模型进行理解：以证明义务为导向的桥接](https://arxiv.org/abs/2612.22994)**
 
-In laboratory experiments, oddball rodents pull off a feat normally associated with amphibians
+22994v1 公告类型：新 摘要：神经符号方法旨在将神经模型灵活的语言理解能力与符号求解器的严谨推理能力相结合，即使单个自然语言语句得到忠实形式化，也是如此。
 
-📅 2026-12-16T10:04:33.894Z
+📅 Wed, 16 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv AI (cs.AI)
+**[对“思维链”的依赖并不能保证可监测性](https://arxiv.org/abs/2612.22997)**
+
+22997v1 公告类型：新摘要：关于“思维链”（CoT）可监测性的一种普遍假设：简单地增加任务难度会增加模型对其 CoT 的依赖性。
+
+📅 Wed, 16 Dec 2026 00:00:00 -0500
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[Broadcom Invests in Photonic Startup](https://www.theinformation.com/articles/broadcom-invests-photonic-startup)**
+**[美国各州寻求迫使Anthropic等公司将安全监督权移交给独立评估机构](https://www.theinformation.com/briefings/u-s-states-seek-force-anthropic-ai-developers-cede-ai-safety-oversight-independent-firms)**
 
-But the company—which helps **Google**, **Meta** and **OpenAI** design their own AI chips—has quietly backed a small number of startupsand counts Taiwanese chip designer MediaTek
+**OpenAI**Meta和SpaceX将把对其人工智能的监督权移交给独立评估机构，由其验证人工智能的安全性
 
-📅 2026-12-15T23:58:05.000Z
-
----
-
-### The Information Technology
-**[Microsoft Copilot Surpasses 80 Million Weekly Users](https://www.theinformation.com/briefings/microsoft-copilot-surpasses-80-million-weekly-users)**
-
-Microsoft’s Copilot AIwhich competes with Chat**GPT** and **Claude** tools
-
-📅 2026-12-15T22:38:42.000Z
-
----
-
-### The Information Technology
-![Aon Expects Rising Hacks to Drive Up Cyber Insurance Premiums](https://tii.imgix.net/production/articles/18379/51091b1f-ffd8-43ba-aa44-af81290c7ce3.png?auto=compress,format&amp;fit=crop&amp;w=560)
-
-**[Aon Expects Rising Hacks to Drive Up Cyber Insurance Premiums](https://www.theinformation.com/articles/aon-expects-rising-hacks-drive-cyber-insurance-premiums)**
-
-Insurance brokers and lawmakers also wonder whether AI developers such as **OpenAI** and **Anthropic** should be on the hook to cover any damages when their models and agents are involved in hacks**new** From Our Reporters True Value Nvidia’s Chip Rental Plan Could Reduce Near-Term Revenue
-
-📅 2026-12-15T18:39:53.000Z
+📅 2026-12-16T16:55:38.000Z
 
 ---
 
 ### ZDNet AI
-**[Google’s answer to Meta Muse and OpenAI Dots is here – and it’s free](https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/)**
+**[谷歌对Meta Muse和OpenAI Dots的回应来了——而且是免费的](https://www.zdnet.com/innovation/how-to-use-google-gemini-free-ai-agent-muse-dots-rival/)**
 
-**Google**’s answer to **Meta** Muse and **OpenAI** Dots is here – and it’s free
+谷歌对**Meta** Muse和**OpenAI** Dots的回应来了——而且是免费的
 
 📅 2026-12-15T21:23:38.000Z
 
 ---
 
-### The Verge
-![The New York Times reaches AI licensing deal with Google](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+**[根据联邦贸易委员会（FTC）的和解协议，谷歌同意让学校使用无人工智能的搜索引擎](https://www.theinformation.com/briefings/google-agrees-let-schools-use-ai-free-search-engine-ftc-settlement)**
 
-**[The New York Times reaches AI licensing deal with Google](https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal)**
+作为与美国联邦贸易委员会（FTC）和解的一部分，谷歌同意支付10亿美元，并允许学校和家长使用其不带人工智能功能的搜索引擎。该协议解决了FTC的指控，即谷歌在未事先通知的情况下在搜索和**Gemini**聊天机器人中启用了人工智能功能。
 
-The **new** York Times has struck an AI content licensing deal with **Google**, the publisher **announce**d on TuesdayIn October, **Google** **announce**d that its **new**s AI pilot pr … Read the full story at The Verge
-
-📅 2026-12-15T21:09:49.000Z
-
----
-
-### The Verge
-![Gemini’s computer use is now free on Mac](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
-
-**[Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free)**
-
-**Google** says you can have **Gemini** handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS **Gemini** app" The feature initially **launch**ed last month for AI Plus
-
-📅 2026-12-15T21:45:14.000Z
-
----
-
-### The Verge
-![Muse AI now has a Windows app](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
-
-**[Muse AI now has a Windows app](https://www.theverge.com/games/1056824/meta-muse-windows-app)**
-
-**Meta** is now rolling out a Windows app for Muse, its buzzy AI agent, and you can download the app from the Microsoft Storeand the official **launch** comes months after **Meta** **release**d a Muse app for Mac in September
-
-📅 2026-12-15T18:46:25.000Z
+📅 2026-12-16T19:16:53.000Z
 
 ---
 
 ### The Information Technology
-**[Chinese Executive Linked to Megaspeed Resigns as Chairman of Shanghai-Listed Company](https://www.theinformation.com/briefings/chinese-executive-linked-megaspeed-resigns-chairman-shanghai-listed-company)**
+**[谷歌推出全新网络安全模型Gemini Titanium](https://www.theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium)**
 
-has resigned as chairman of Shanghai-listed company Jiangsu Lettall ElectronicShao, a Chinese citizen, was charged by US prosecutors last week in an indictment accusing
+周三，谷歌**发布**了**Gemini** 4系列中的一款全新网络安全模型，据称该模型将用于为其Wiz安全部门内部集成的一个代理提供支持。这款名为**Gemini** 4 Titanium的新模型还将提供给Fairwind计划的部分参与者使用，该计划旨在帮助
 
-📅 2026-12-16T07:36:22.000Z
+📅 2026-12-16T16:01:03.000Z
+
+---
+
+### ZDNet AI
+**[谷歌推出全新Gemini Titanium网络模型，以及“更严格”的访问级别](https://www.zdnet.com/innovation/google-gemini-titanium-model-cybersecurity/)**
+
+谷歌**推出**全新**Gemini** Titanium网络模型，以及“更严格”的访问级别
+
+📅 2026-12-16T16:04:42.000Z
+
+---
+
+### The Verge
+![以下是我们最喜爱的特价礼品，它们将及时送达，赶上圣诞节。](https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[以下是我们最喜爱的特价礼品，它们将及时送达，赶上圣诞节。](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)**
+
+91 在亚马逊Amazon Alexa相框Alexa相框是一款10英寸的防眩光触摸屏，有多种设计款式可供选择。如果您的受礼者拥有初代款，则无需再花钱购买任何新配件。
+
+📅 2026-12-16T17:26:06.000Z
+
+---
+
+### The Information Technology
+**[SpaceX正与博通合作开发Nvidia的替代方案](https://www.theinformation.com/briefings/spacex-working-nvidia-alternative-broadcom)**
+
+据路透社报道，SpaceX正在与博通合作开发一款人工智能芯片。该媒体报道称，该芯片预计将于2028年中期开始生产，并将由台湾积体电路制造股份有限公司（台积电）制造。
+
+📅 2026-12-16T22:14:54.000Z
+
+---
+
+### The Information Technology
+**[Meta将于1月推出AI代币预算，以控制成本](https://www.theinformation.com/articles/meta-roll-ai-token-budgets-january-rein-costs)**
+
+**Meta** Platforms将于1月开始为全职员工**推出**每月AI代币预算，以期控制其内部AI成本。**Meta**将根据员工的职位为其设定预算。
+
+📅 2026-12-16T20:59:54.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub Active (AI/ML)
-![SynapseML: Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark](https://avatars.githubusercontent.com/u/6154722?v=4)
+![PyTorch：在 Python 中实现张量和动态神经网络，并具备强大的 GPU 加速功能](https://avatars.githubusercontent.com/u/21003710?v=4)
 
-**[SynapseML: Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark](https://github.com/microsoft/SynapseML)**
+**[PyTorch：在 Python 中实现张量和动态神经网络，并具备强大的 GPU 加速功能](https://github.com/pytorch/pytorch)**
 
-⭐ 5,264 star · 879 fork · Scala · Simple and Distributed Machine Learning Python Library porting ML algorithms for Spark
+⭐ 106,050 个星标 · 30672 个分叉 · Python · 使用 Python 实现的张量和动态神经网络，具有强大的 GPU 加速功能
 
-📅 2026-12-16T10:02:25Z
+📅 2026-12-16T22:29:45Z
+
+---
+
+### GitHub Active (Python)
+![versatile_thermostat：一款功能齐全的Home Assistant恒温器：预设、窗户、运动、存在和超负荷管理](https://avatars.githubusercontent.com/u/1712374?v=4)
+
+**[versatile_thermostat：一款功能齐全的Home Assistant恒温器：预设、窗户、运动、存在和超负荷管理](https://github.com/jmcollin78/versatile_thermostat)**
+
+⭐ 1,337 个星标 · 183 个分叉 · Python · 适用于 Home Assistant 的全功能恒温器：预设、窗口、运动、存在和超控管理
+
+📅 2026-12-16T22:33:08Z
 
 ---
 
 ### GitHub Active (AI/ML)
-![awesome-opensource-ai: Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.](https://avatars.githubusercontent.com/u/119799979?v=4)
+![AITreasureBox: 🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎](https://avatars.githubusercontent.com/u/1154692?v=4)
 
-**[awesome-opensource-ai: Curated list of the best truly open-source AI projects, models, tools, and infrastructure. Daily updated.](https://github.com/tonyzedginidze/awesome-opensource-ai)**
+**[AITreasureBox: 🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎](https://github.com/superiorlu/AITreasureBox)**
 
-⭐ 5,120 star · 870 fork · Python · Curated list of the best truly open-source AI projects, models, tools, and infrastructureDaily **update**d
+⭐ 935 star · 127 fork · Ruby · 🤖 Automatically collected AI repos, tools, websites, papers & tutorials实用AI百宝箱 💎
 
-📅 2026-12-16T10:02:48Z
+📅 2026-12-16T22:28:42Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 scikit-learn-in-rust: Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.](https://avatars.githubusercontent.com/u/4332052?v=4)
+![🆕 scikit-learn-in-rust：Rust 版 Scikit-learn 🦀 | 一个以“学以致用”为宗旨的个人实验性机器学习项目。在 GitHub Pages 上探索交互式 3D 模型、Rust 笔记本和 Python 示例。](https://avatars.githubusercontent.com/u/4332052?v=4)
 
-**[🆕 scikit-learn-in-rust: Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doing. Explore interactive 3D models, Rust notebooks and Python examples on GitHub Pages.](https://github.com/dmoliveira/scikit-learn-in-rust)**
+**[🆕 scikit-learn-in-rust：Rust 版 Scikit-learn 🦀 | 一个以“学以致用”为宗旨的个人实验性机器学习项目。在 GitHub Pages 上探索交互式 3D 模型、Rust 笔记本和 Python 示例。](https://github.com/dmoliveira/scikit-learn-in-rust)**
 
-⭐ 102 star (新项目) · Rust · Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doingExplore interactive 3D models, Rust notebooks and Python examples on GitHub Pages
+⭐ 105 star (新项目) · Rust · Scikit-learn in Rust 🦀 | A personal, experimental machine learning project for learning by doingExplore interactive 3D models, Rust notebooks and Python examples on GitHub Pages
 
 📅 2026-12-13T07:34:16Z
-
----
-
-### GitHub Active (AI/ML)
-![awesome-ml-internships-2027: Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.](https://avatars.githubusercontent.com/u/217731079?v=4)
-
-**[awesome-ml-internships-2027: Live AI and machine learning internships for students, refreshed through the Zapply job pipeline.](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
-
-⭐ 479 star · 39 fork · N/A · Live AI and machine learning internships for students, refreshed through the Zapply job pipeline
-
-📅 2026-12-16T10:02:56Z
 
 ---
 
 ## 💬 社交动态
 
 ### Hacker News
-**[Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness](https://twitter.com/ArtificialAnlys/status/2133008110524805444)**
+**[Gemini Live 1 和 Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/)**
 
-Article URL: https://twittercom/ArtificialAnlys/status/2133008110524805444 Comments URL: https://**new**s
+文章网址： https://blog.**Google**/innovation-and-ai/models-and-research/**Gemini**-models/**Gemini**-live-duplex-1/ 评论网址： https://**new**s
 
-📅 Wed, 16 Dec 2026 09:15:56 +0000
+📅 Wed, 16 Dec 2026 20:07:25 +0000
+
+---
+
+### X: OpenAI
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+网址来源：http://twitter.com/**OpenAI**
+
+📅 2026-12-16T22:33:20.331Z
+
+---
+
+### X: DeepSeek
+**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+
+网址来源： http://twitter.com/**DeepSeek**_ai
+
+📅 2026-12-16T22:33:29.249Z
 
 ---
 
 ### Hacker News
-**[Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt)**
+**[Muse Ember 1.1](https://dev.meta.ai/models/muse-ember)**
 
-Article URL: https://githubcom/yazinsai/local**GPT** Comments URL: https://**new**s
+文章网址： https://devai/models/muse-ember 评论网址： https://**new**s
 
-📅 Wed, 16 Dec 2026 04:35:52 +0000
+📅 Wed, 16 Dec 2026 20:31:53 +0000
+
+---
+
+### Hacker News
+**[Alpöge–Anon–Claude放弃的41个定理之外的更多定理](https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html)**
+
+edu/~drew/alpoge-anon-**Claude**/further/indexhtml 评论网址：https://**new**s
+
+📅 Wed, 16 Dec 2026 19:15:05 +0000
 
 ---
 
 ### Hacker News AI
-**[When Google's AI Told a Teen to Cut Off Her Parents](https://www.wsj.com/tech/ai/when-googles-ai-told-a-teen-to-cut-off-her-parents-284f8a6d)**
+**[提问HN：在人工智能时代，技术面试应该是什么样的？](https://news.ycombinator.com/item?id=50926250)**
 
-Article URL: https://wwwcom/tech/ai/when-**Google**s-ai-told-a-teen-to-cut-off-her-parents-284f8a6d Comments URL: https://**new**s
+但后来我想：在像**Claude**这样的人工智能编程助手的时代，技术面试到底是什么样的？它是否已经发生了变化，以适应新的人工智能现实？
 
-📅 Wed, 16 Dec 2026 08:05:07 +0000
-
----
-
-### Hacker News
-**[North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/)**
-
-Article URL: https://wwwcom/Top_**new**s/World-**new**s/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/ Comments URL: https://**new**s
-
-📅 Wed, 16 Dec 2026 09:09:48 +0000
+📅 Wed, 16 Dec 2026 21:12:47 +0000
 
 ---
 
-### Hacker News
-**[I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved)**
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://jaywamstedcom/p/i-dont-want-to-brag-but-i-solved Comments URL: https://**new**s
+标题：520：Web 服务器返回未知错误
 
-📅 Wed, 16 Dec 2026 04:54:00 +0000
-
----
-
-### Hacker News
-**[Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/)**
-
-it is fully open sourcecom/sparkyniner/undertone Comments URL: https://**new**s
-
-📅 Wed, 16 Dec 2026 04:43:43 +0000
+📅 2026-12-16T22:33:20.331Z
 
 ---
 
-### Hacker News
-**[Elliptic Curve Discrete Logarithms in L[1/2] Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026)**
+### X: OpenAI
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://githubcom/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026 Comments URL: https://**new**s
+警告：目标网址返回错误 520：未知
 
-📅 Wed, 16 Dec 2026 03:48:24 +0000
-
----
-
-### Hacker News
-**[AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)**
-
-Article URL: https://krebsonsecuritycom/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://**new**s
-
-📅 Wed, 16 Dec 2026 03:26:39 +0000
+📅 2026-12-16T22:33:20.331Z
 
 ---
 
