@@ -1,12 +1,12 @@
 ---
-title: "2026年12月17日 - TZ日报"
-date: 2026-12-17T19:35:08.417Z
+title: "2026年12月18日 - TZ日报"
+date: 2026-12-18T02:00:18.123Z
 draft: false
 ---
 
-# 2026年12月17日 - TZ日报
+# 2026年12月18日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/17 19:35:08
+> 📊 今日汇总 38 条 · 🕐 2026/12/18 02:00:18
 
 ---
 
@@ -34,7 +34,7 @@ draft: false
 ### OpenAI Blog
 **[PerfectTed 正在让每个人都能从人工智能中受益](https://openai.com/business/customer-stories/perfectted)**
 
-了解PerfectTed如何使用Chat**GPT**Codex和**OpenAI** API来激发创造力
+了解PerfectTed如何使用Chat**GPT**Codex和**OpenAI** API释放创造力
 
 📅 Thu, 17 Dec 2026 00:00:00 GMT
 
@@ -72,18 +72,9 @@ draft: false
 ### OpenAI Blog
 **[Meesho 如何让 AI 处理低风险的拉取请求](https://openai.com/business/customer-stories/meesho-code-review-codex)**
 
-Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可检查已知的漏洞并标记高风险变更，以便人工审查。
+Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可检查已知的漏洞并标记高风险变更，供人工审查。
 
 📅 Tue, 15 Dec 2026 08:00:00 GMT
-
----
-
-### OpenAI Blog
-**[OpenAI和北美防空司令部为“北美防空司令部追踪圣诞老人”带来更多节日惊喜](https://openai.com/index/norad-tracks-santa-2026)**
-
-探索 **OpenAI** 和 NORAD 提供的三项节日活动：为小精灵穿上节日盛装、设计您自己的玩具，或为经典节日故事增添您的独特创意
-
-📅 Mon, 14 Dec 2026 20:00:00 GMT
 
 ---
 
@@ -92,7 +83,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 
 **[试用 iOS 版全新 Google Finance 应用，获取实时市场数据和即时洞察。](https://blog.google/products-and-platforms/products/search/google-finance-ios-app/)**
 
-全新的 **Google** Finance 应用现已**上线** iOS。使用实时数据跟踪投资组合，并获得即时 AI 洞察。
+全新的**Google**财经应用现已**上线**iOS，可使用实时数据跟踪投资组合，并获得即时AI洞察
 
 📅 Thu, 17 Dec 2026 17:00:00 +0000
 
@@ -114,9 +105,20 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 
 **[Google Flow 中更有帮助的创意代理](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/)**
 
-**Google** Flow 代理进入 AI Ultra 实验预览阶段，帮助将简报转换为一个工作区中的多镜头成品视频
+**Google** Flow 代理进入 AI Ultra 的实验预览阶段，帮助将简报转换为一个工作区中的多镜头成品视频
 
 📅 Tue, 15 Dec 2026 18:00:00 +0000
+
+---
+
+### Google AI Blog
+![根据最新数据，科学家们是如何真正使用人工智能的](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp)
+
+**[根据最新数据，科学家们是如何真正使用人工智能的](https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/)**
+
+**Google**、**Google** DeepMind和麻省理工学院FutureTech的新研究表明，科学家如何利用人工智能来节省时间并回答新问题
+
+📅 Tue, 15 Dec 2026 15:00:00 +0000
 
 ---
 
@@ -125,7 +127,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv Natural Language Processing (cs.CL)
 **[当一致性被打破时：LLM 如何处理中心嵌入中的竞争名词](https://arxiv.org/abs/2612.25450)**
 
-25450v1 公告类型：新摘要：在嵌入式动词位置的协议是否取决于其应匹配的名词前面名词的个数？我们还基于最小对任务，在来自 **OpenAI** 和 **Anthropic** 的七个专有系统上使用了平衡的 A/B 强制选择任务。
+25450v1 公告类型：新摘要：在嵌入式动词位置的语意一致性是否取决于与其应匹配的名词之前出现的名词的数？我们还基于最小对任务，对 **OpenAI** 和 **Anthropic** 的七个专有系统进行了平衡的 A/B 强制选择任务。
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -134,7 +136,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv Natural Language Processing (cs.CL)
 **[BaLeQA：孟加拉语法律问答基准](https://arxiv.org/abs/2612.25477)**
 
-25477v1 公告类型：新摘要：大型语言模型（LLM）已在法律知识和推理方面展现出有前景的能力。跨不同模型系列的实验表明，**GPT**-6-Luna和**Gemini**-3
+25477v1 公告类型：新摘要：大型语言模型（LLM）已在法律知识和推理方面展现出有希望的能力。跨不同模型系列的实验表明，**GPT**-6-Luna 和 **Gemini**-3
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -143,7 +145,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv AI (cs.AI)
 **[框架：提示缓存作为代理上下文的第三个类别，与记忆和技能并列](https://arxiv.org/abs/2612.25352)**
 
-25352v1 公告类型：新摘要：语言代理管理两类上下文：记忆储存代理所知的信息（Park 等人，2023；**Anthropic**，2025）
+25352v1 公告类型：新摘要：语言智能体管理两类语境：记忆储存智能体所知内容（Park 等人，2023 年；**Anthropic**，2025 年）
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -152,7 +154,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv Natural Language Processing (cs.CL)
 **[CulTURLU：学习土耳其文化，保持通用技能](https://arxiv.org/abs/2612.25428)**
 
-25428v1 公告类型：新 摘要：开放语言模型主要使用英文文本进行训练，在涉及土耳其语等代表性不足的语言文化时，往往会给出流利但错误的答案，且每个示例均由源文本生成，并由独立的模型或程序进行验证。
+25428v1 公告类型：新 摘要：开放语言模型主要使用英文文本进行训练，在涉及土耳其语等代表性较低的语言文化时，往往会给出流利但错误的答案，且每个示例均由源文本生成，并由另一个模型或程序进行验证。
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -161,16 +163,16 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### Science AI
 **[OpenAI基金会成为生物医学研究的主要资助方](https://www.science.org/content/article/openai-foundation-emerges-major-funder-biomedical-research)**
 
-这家新成立的慈善机构宣布将为结核病和新生儿死亡率相关项目提供2亿美元的资助，其资产估值约为1600亿美元。
+这家新成立的慈善机构宣布将为结核病和新生儿死亡率防治工作提供2亿美元的资助，其资产估值约为1600亿美元。
 
-📅 2026-12-17T19:32:00.622Z
+📅 2026-12-18T01:57:28.747Z
 
 ---
 
 ### ArXiv AI (cs.AI)
-**[RSIGraph：一种用于可扩展图推理的递归自我改进规划器](https://arxiv.org/abs/2612.25152)**
+**[RSIGraph：一种用于可扩展图推理的递归自改进规划器](https://arxiv.org/abs/2612.25152)**
 
-25152v1 公告类型：新摘要：大型语言模型（LLM）已展现出强大的数学推理能力，但图算法任务仍具有挑战性。
+25152v1 公告类型：新摘要：大型语言模型（LLM）已展现出强大的数学推理能力，但图算法任务仍然具有挑战性。
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -179,7 +181,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv AI (cs.AI)
 **[校准用于临床预测的智能体大语言模型](https://arxiv.org/abs/2612.25160)**
 
-25160v1 公告类型：新摘要：自主大型语言模型（LLM）在使用真实世界临床数据进行临床预测方面表现出巨大潜力（预测概率是否准确反映绝对临床风险）在很大程度上仍不清楚。
+25160v1公告类型：新摘要：自主大型语言模型（LLM）在利用真实世界临床数据进行临床预测方面表现出巨大潜力，但预测概率是否准确反映绝对临床风险在很大程度上仍不清楚。
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -188,7 +190,7 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ### ArXiv AI (cs.AI)
 **[教育任务的表现是否取决于大语言模型的数学能力？](https://arxiv.org/abs/2612.25177)**
 
-25177v1 公告类型：新 摘要：大型语言模型（LLM）正日益成为数学教育任务的基础模型，从而产生一系列具有共同架构和预训练的年级水平模型。
+25177v1 公告类型：新摘要：大型语言模型（LLM）正日益成为数学教育任务的基础模型，从而产生一系列具有共同架构和预训练的年级水平模型。
 
 📅 Thu, 17 Dec 2026 00:00:00 -0500
 
@@ -196,37 +198,37 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 
 ## 🌍 行业展望
 
-### The Verge
-![Signal的Meredith Whittaker警告称，人工智能可能在两年内终结私人消息](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Meredith-Whittaker.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+![Anthropic是如何蚕食IT服务和利基AI应用的](https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?auto=compress,format&amp;fit=crop&amp;w=560)
 
-**[Signal的Meredith Whittaker警告称，人工智能可能在两年内终结私人消息](https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption)**
+**[Anthropic是如何蚕食IT服务和利基AI应用的](https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps)**
 
-从那以后，**Claude**就变得生动活泼了。”而且它将有45段，没有人会读，因为你让Chat**GPT**来写的。
+**Anthropic**和**OpenAI**也在蚕食“垂直”AI应用Zip的客户也越来越多地使用来自多家顶级提供商（即**Anthropic**和**OpenAI**）的AI模型来自动化任务记者独家报道最新消息**Meta**计划于2027年上半年**推出**Muse助手的企业版文：Jyoti Mann独家报道微软在席位增长急剧放缓后隐瞒了Copilot的数字文：Aaron Holmes独家报道随着**OpenAI**设备**发布**时间表的推迟
 
-📅 2026-12-17T15:00:00.000Z
+📅 2026-12-17T20:18:39.000Z
 
 ---
 
 ### The Information Technology
-**[Anthropic的崛起与OpenAI的IPO时机](https://www.theinformation.com/articles/anthropics-rally-openais-ipo-timing)**
+**[软件巨头如何挤压Glean的生存空间](https://www.theinformation.com/articles/software-giants-squeezing-glean)**
 
-我的同事Valida Pau周三独家报道称，**OpenAI**的一些人正在讨论明年春季可能进行IPO（我们敢打赌，软银将是最高兴的股东之一，该公司借入巨额资金对**OpenAI**进行了大量投资）。
+这家成立近八年的公司率先开发了一款使用人工智能（最终使用大型语言模型）的应用程序，以帮助员工在公司内部查找信息，从而修复软件漏洞。如今，**Anthropic**、**OpenAI**和大多数大型软件公司都提供了类似的产品。
 
-📅 2026-12-17T01:01:25.000Z
+📅 2026-12-17T23:59:35.000Z
 
 ---
 
 ### The Information Technology
 **[随着OpenAI设备发布时间推迟，该公司正寻求企业用途](https://www.theinformation.com/articles/openai-device-timeline-slips-company-looks-corporate-uses)**
 
-**OpenAI**的领导人萨姆·阿尔特曼（Sam Altman）和格雷格·布罗克曼（Greg Brockman）正试图阻止公司期待已久的首款硬件设备的延迟。他们还需要弄清楚这款设备如何契合Chat**GPT**制造商不断变化的业务战略。
+**OpenAI**的领导人萨姆·阿尔特曼（Sam Altman）和格雷格·布罗克曼（Greg Brockman）正试图阻止公司期待已久的首款硬件设备的延迟。他们还需要弄清楚这款设备如何融入Chat**GPT**制造商不断变化的业务战略。
 
 📅 2026-12-17T14:01:03.000Z
 
 ---
 
 ### Wired Technology
-**[人工智能内部人士希望使用——没错，您猜对了——更多的人工智能来审计前沿实验室](https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/)**
+**[人工智能业内人士希望使用——没错，您猜对了——更多人工智能来审计前沿实验室](https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/)**
 
 其中包括**OpenAI**和**Anthropic**的工作人员，他们希望将可信赖的AI代理嵌入到公司内部，以确保强大的模型能够表现良好。
 
@@ -244,9 +246,9 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ---
 
 ### The Verge
-![人们正在将GPT-6.3 Astra变成一台监控机器，这正在迅速传播开来。](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![人们正在将GPT-6.3 Astra变成一台监控机器，这正在成为一种潮流。](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[人们正在将GPT-6.3 Astra变成一台监控机器，这正在迅速传播开来。](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)**
+**[人们正在将GPT-6.3 Astra变成一台监控机器，这正在成为一种潮流。](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine)**
 
 **OpenAI**的最新旗舰模型似乎具备一种令人惊叹的能力，能够揭示许多人可能更希望保密的信息。就在**GPT**-6**发布**后的短短几天内，
 
@@ -259,38 +261,38 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 
 **[您现在可以使用 Claude 在其他应用程序和网站中听写文本](https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation)**
 
-**Claude** 桌面应用程序中的全新快速写作测试版功能让您可以在 Windows 的其他应用程序中直接通过语音输入 AI 生成的文本。您还可以使用第二个快捷键，让 **Claude** 为您生成草稿，而无需自己逐字听写。
+**Claude** 桌面应用程序中的全新快速写作测试版功能让您可以在 Windows 的其他应用程序中直接通过语音输入 AI 生成的文本。您还可以使用第二个快捷键，让 **Claude** 为您生成草稿，而无需自己逐字口述。
 
 📅 2026-12-17T18:12:25.000Z
 
 ---
 
 ### The Information Technology
-**[参议院银行委员会召集英伟达董事会成员作证](https://www.theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify)**
+**[亚马逊考虑撤离纽约；参议院的英伟达董事会策略](https://www.theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit)**
 
-参议院银行委员会主席蒂姆·斯科特（Tim Scott）周四在与商务部长霍华德·卢特尼克（Howard Lutnick）举行的监督听证会开始时宣布，该委员会已致函英伟达董事会，要求其四名董事于1月出庭作证。此外，还要求另外六名董事出庭。
+请关注这条新闻：纽约市议会周四通过了一项新法律。对于我们这些住在纽约的人来说，这已经够让人头疼了——亚马逊在其网站和包裹上张贴了警告，称由于这些变化，每笔订单的派送费可能会增加5美元——但它可能预示着其他城市也会采取类似举措。
 
-📅 2026-12-17T18:07:50.000Z
+📅 2026-12-18T01:01:23.000Z
 
 ---
 
 ## 📦 GitHub热门
 
-### GitHub New (New AI)
-![🆕 FaceLookup.online：FaceLookup 是一款由人工智能驱动的反向人脸搜索工具，它利用先进的人脸识别技术帮助用户在网络上找到匹配的人脸和视觉上相似的图像。](https://avatars.githubusercontent.com/u/148552735?v=4)
+### GitHub Active (AI/ML)
+![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
 
-**[🆕 FaceLookup.online：FaceLookup 是一款由人工智能驱动的反向人脸搜索工具，它利用先进的人脸识别技术帮助用户在网络上找到匹配的人脸和视觉上相似的图像。](https://github.com/pretty021/FaceLookup.online)**
+**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
 
-⭐ 32 star (新项目) · N/A · FaceLookup is an AI-powered reverse face search engine that helps users find matching faces and visually similar images across the web using advanced facial recognition technology
+⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-14T09:42:59Z
+📅 2026-12-18T01:53:54Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 opendive：您的计算机代理不应在每次点击、按键或决策时都需要使用昂贵的模型。  OpenDive将确定性自动化、自适应模型路由和独立操作验证相结合，使计算机使用代理更加高效、可靠。](https://avatars.githubusercontent.com/u/101198384?v=4)
+![🆕 opendive：您的计算机代理不应在每次点击、按键或决策时都需要一个昂贵的模型。  OpenDive将确定性自动化、自适应模型路由和独立操作验证相结合，使计算机使用代理更加高效、可靠。](https://avatars.githubusercontent.com/u/101198384?v=4)
 
-**[🆕 opendive：您的计算机代理不应在每次点击、按键或决策时都需要使用昂贵的模型。  OpenDive将确定性自动化、自适应模型路由和独立操作验证相结合，使计算机使用代理更加高效、可靠。](https://github.com/SawhneySatvik/opendive)**
+**[🆕 opendive：您的计算机代理不应在每次点击、按键或决策时都需要一个昂贵的模型。  OpenDive将确定性自动化、自适应模型路由和独立操作验证相结合，使计算机使用代理更加高效、可靠。](https://github.com/SawhneySatvik/opendive)**
 
 ⭐ 9 star (新项目) · Swift · Your computer agent shouldn't need an expensive model for every click, keystroke or decisionadaptive model routing and independent action verification to make computer-use agents more efficient and reliable
 
@@ -310,60 +312,69 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 ---
 
 ### GitHub New (New AI)
-![🆕 opendive：开源的 Skydive 风格计算机使用代理——通过语音或文字输入，实时操控您的桌面。支持 50 多家提供商、本地模型、窗口化应用程序、MCP。](https://avatars.githubusercontent.com/u/218078013?v=4)
+![🆕 theboringcode-dev：如果代码只能是一种东西，那么它就应该是无聊的。](https://avatars.githubusercontent.com/u/5429721?v=4)
 
-**[🆕 opendive：开源的 Skydive 风格计算机使用代理——通过语音或文字输入，实时操控您的桌面。支持 50 多家提供商、本地模型、窗口化应用程序、MCP。](https://github.com/okyssta/opendive)**
+**[🆕 theboringcode-dev：如果代码只能是一种东西，那么它就应该是无聊的。](https://github.com/ilangranot/theboringcode-dev)**
 
-⭐ 7 star (新项目) · Python · Open-source Skydive-style computer-use agent — talk or type, it drives your desktop in real time50+ providers, local models, windowed app, MCP
+⭐ 2 star (新项目) · JavaScript · If code should be only one thing, then it should be boring.
 
-📅 2026-12-14T19:29:13Z
+📅 2026-12-16T01:56:16Z
 
 ---
 
 ## 💬 社交动态
-
-### Hacker News
-**[Claude 推测](https://www.anthropic.com/conjectures)**
-
-文章网址：https://www.com/conjectures评论网址：https://**new**s
-
-📅 Thu, 17 Dec 2026 17:05:34 +0000
-
----
 
 ### X: OpenAI
 **[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
 网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-17T19:33:25.550Z
+📅 2026-12-18T01:58:39.619Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源： http://twitter.com/**DeepSeek**_ai
+网址来源：http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-17T19:33:33.000Z
+📅 2026-12-18T01:58:52.818Z
+
+---
+
+### Hacker News
+**[Show HN：我的DeepSeek Harness插件：看板、Handoff、Sidecar、YAML工作流](https://lukstei.com/dsh-plugins/)**
+
+文章网址：https://luksteicom/dsh-plugins/ 评论网址：https://**new**s
+
+📅 Thu, 17 Dec 2026 22:30:17 +0000
+
+---
+
+### Hacker News
+**[Show HN：Whiteboard（YC W26）——针对1万行代码的PR的代码审查](https://whiteboard.build/)**
+
+为了解决这个问题，我们此前开发了一款**开源**桌面应用程序 [3]，旨在帮助开发者在就要求或设计决策提出主张时，了解其由人工智能生成的代码。
+
+📅 Thu, 17 Dec 2026 19:35:30 +0000
 
 ---
 
 ### Hacker News AI
-**[向HN提问：Anthropic是人工智能领域的保罗·阿崔德吗？](https://news.ycombinator.com/item?id=50941051)**
+**[回复：无环簇簇的函子性HMS（或教授/AI Scoop博士后）](https://sites.google.com/view/josiehlavinka/statement-on-functorial-hms-for-acyclic-cluster-varieties?pli=1&authuser=0)**
 
-每当Anthropic**发布**一款新模型，并附上一篇论文或文章解释其危险性时，我都会一直思考这个问题。评论网址：https://**new**s
+文章网址：https://sitespli=1&authuser=0 评论网址：https://**new**s
 
-📅 Thu, 17 Dec 2026 19:19:18 +0000
+📅 Fri, 18 Dec 2026 01:26:31 +0000
 
 ---
 
 ### Hacker News AI
-**[陷入了呼叫中心的死循环？被人工智能聊天机器人“精神操控”了？怪就怪黄仁勋综合征](https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia)**
+**[Google，不要止步于学校。让每个人都能在搜索中选择是否使用人工智能](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search)**
 
-文章网址：https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia 评论网址：https://**new**s
+文章网址：https://wwworg/deeplinks/2026/12/**Google**-dont-stop-schools-give-everyone-choice-over-ai-search 评论网址：https://**new**s
 
-📅 Thu, 17 Dec 2026 18:37:55 +0000
+📅 Thu, 17 Dec 2026 23:51:32 +0000
 
 ---
 
@@ -372,25 +383,16 @@ Meesho 的代码审查系统采用 **GPT**‑61 Sol 和 Codex SDK 构建，可�
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-17T19:33:25.550Z
+📅 2026-12-18T01:58:39.619Z
 
 ---
 
 ### X: OpenAI
-**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-警告：目标网址返回错误 520：未知
+警告：目标网址返回错误 520：
 
-📅 2026-12-17T19:33:25.550Z
-
----
-
-### X: OpenAI
-**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-Markdown 内容
-
-📅 2026-12-17T19:33:25.550Z
+📅 2026-12-18T01:58:39.619Z
 
 ---
 
