@@ -1,12 +1,12 @@
 ---
 title: "2026年12月19日 - TZ日报"
-date: 2026-12-19T02:03:05.166Z
+date: 2026-12-19T19:03:54.837Z
 draft: false
 ---
 
 # 2026年12月19日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/19 02:03:05
+> 📊 今日汇总 38 条 · 🕐 2026/12/19 19:03:54
 
 ---
 
@@ -68,7 +68,7 @@ draft: false
 ---
 
 ### OpenAI Blog
-**[保持知情：衡量对代理人介导的人工智能研究的人类监督](https://openai.com/index/human-oversight-of-ai-research)**
+**[保持知情：衡量对代理人介导的人工智能研究的人为监督](https://openai.com/index/human-oversight-of-ai-research)**
 
 **OpenAI** 衡量人工智能研究中的人类监督，跟踪 Codex 在设计实验时所作的决策，以及研究人员能够识别这些决策的频率。
 
@@ -79,16 +79,16 @@ draft: false
 ### OpenAI Blog
 **[一家小型财富管理公司如何让ChatGPT、Codex和Dots发挥作用](https://openai.com/business/customer-stories/abundance-wealth-counselors)**
 
-Abundance Wealth Counselors利用人工智能来自动化文书工作、构建定制工具，并在问题恶化之前及时发现
+Abundance Wealth Counselors 利用人工智能来自动化文书工作、构建定制工具，并在问题恶化之前及时发现
 
 📅 Fri, 18 Dec 2026 00:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[Qodo 的代码审核速度提升 1.5 倍，代币使用量减少 50%](https://openai.com/business/customer-stories/qodo)**
+**[Qodo的审核代码速度提升1.5倍，代币使用量减少50%](https://openai.com/business/customer-stories/qodo)**
 
-与 **GPT**-55 相比，**GPT**-6 加快了审核速度并减少了代币使用量，同时将用户采取行动的漏洞发现比例提高了 20%
+与 **GPT**-55 相比，**GPT**-6 加快了审核速度并减少了代币使用量，同时还将用户采取行动的漏洞发现比例提高了 20%
 
 📅 Fri, 18 Dec 2026 00:00:00 GMT
 
@@ -114,51 +114,6 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 
 ## 🔬 前沿研究
 
-### ArXiv AI (cs.AI)
-**[Acumen：优化特定于包的代理技能](https://arxiv.org/abs/2612.27552)**
-
-我们使用 **Claude** Fable 51 和 **GPT**-6 Astra 独立生成和优化技能，并在 **Anthropic** 和 **OpenAI** 的七个代理模型中对其进行了评估。
-
-📅 Fri, 18 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Robotics (cs.RO)
-**[COOK-E：超越单人任务，迈向长期厨房任务中的人机协作](https://arxiv.org/abs/2612.27404)**
-
-对尖端通用型具身智能体的评估，包括**GPT**-6 Astra、**Gemini** 4 Argon、**Claude** Opus 55和**Claude** Fable 5
-
-📅 Fri, 18 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Computer Vision (cs.CV)
-**[用于动态高斯点渲染压缩的坐标重塑三平面视频表示](https://arxiv.org/abs/2612.27421)**
-
-27421v1 公告类型：新摘要：基于三平面的表示方法通过将高斯属性编码为结构化 2D 特征视频，实现了对动态 3D 高斯溅射 (3DGS) 的高效压缩。我们将三平面特征映射到共同的坐标空间，并引入了内部一致性损失，以在 LUT **更新**内部和之间保持特征的一致性。
-
-📅 Fri, 18 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Computer Vision (cs.CV)
-**[将 3D PBR 网格高效转换为可重光照的基于三平面的 3D 高斯泼洒表示以进行传输](https://arxiv.org/abs/2612.27441)**
-
-27441v1 公告类型：新摘要：我们提出了一种将基于物理渲染 (PBR) 的网格资产转换为可重新照明的基于三平面的 3D 高斯溅射 (3DGS) 表示的框架，该表示与现有视频传输管道兼容，并与先前方法中使用的多光照渲染和再训练管道兼容。
-
-📅 Fri, 18 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[Penro 循环：有限上下文窗口内的无限攀升](https://arxiv.org/abs/2612.27532)**
-
-轻量级模型 **DeepSeek**-V40-paper（预设 paper-v1）可在 https://github 上找到。
-
-📅 Fri, 18 Dec 2026 00:00:00 -0500
-
----
-
 ### Google DeepMind Research
 **[借助 Gemini Live 1 和 Gemini Live Duplex 1 拓展自然对话的边界](https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/)**
 
@@ -168,32 +123,88 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 
 ---
 
-### ArXiv AI (cs.AI)
-**[一种用于药械警戒中疑似重复报告第二阶段裁定的概率锚定方法：算法的开发与验证](https://arxiv.org/abs/2612.27260)**
+### Science AI
+**[紫外线揭示了化石叶片中隐藏的发光世界](https://www.science.org/content/article/uv-light-reveals-hidden-glowing-world-fossil-leaves)**
 
-27260v1公告类型：新摘要：背景：重复的不良事件报告可能会扭曲统计分析，并妨碍药物警戒中的人工审核。在应用于所有参考对时，vigiTwin分别识别出69%、70%和74%的重复报告。
+一种简单的方法可以让古植物学家研究此前无法获得的化石叶片数据
 
-📅 Fri, 18 Dec 2026 00:00:00 -0500
+📅 2026-12-19T19:00:55.353Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[欠采样下的可靠激活转向](https://arxiv.org/abs/2612.27282)**
+### Science AI
+**[科学家发现一整类名为四夸克的奇异粒子](https://www.science.org/content/article/scientists-discover-entire-family-weird-particles-called-tetraquarks)**
 
-27282v1 公告类型：新摘要：激活转向提供了一种轻量级的方法，可以在不修改语言模型权重的情况下控制其行为。尽管语言模型具有概率性，
+然而，一些理论家表示，这些奇异粒子的确切性质仍然不明朗。
 
-📅 Fri, 18 Dec 2026 00:00:00 -0500
+📅 2026-12-19T19:00:55.353Z
+
+---
+
+### Science AI
+**[一位顽皮的数学家创造出违背直觉的物理物体](https://www.science.org/content/article/mischievous-mathematician-creates-physical-objects-defy-intuition)**
+
+通过让对称形状表现出奇异的特性，Gábor Domokos希望在人工智能时代展示数学之美。
+
+📅 2026-12-19T19:00:55.353Z
+
+---
+
+### Science AI
+**[研究人员让这台人工智能接受了五年级的教育。它能否学会通过八年级考试？](https://www.science.org/content/article/researchers-gave-ai-fifth-grade-education-could-it-learn-pass-eighth-grade-tests)**
+
+LittleLearner 认为，初始训练会限制人工智能的发展程度
+
+📅 2026-12-19T19:00:55.353Z
+
+---
+
+### Science AI
+**[“巨型实验”将通过巨型海堤为濒危鱼类提供新的洄游路线](https://www.science.org/content/article/giant-experiment-will-give-endangered-fish-new-migration-route-through-massive-sea-wall)**
+
+蜿蜒的人工河流将使鱼类能够穿过荷兰瓦登海沿岸一座有着百年历史的堤坝
+
+📅 2026-12-19T19:00:55.353Z
+
+---
+
+### Science AI
+**[PET扫描可以检测与衰老和癌症相关的“僵尸”细胞](https://www.science.org/content/article/pet-scans-can-detect-zombie-cells-linked-aging-and-cancer)**
+
+研究人员**首次**使用成像技术来可视化人体内的衰老细胞
+
+📅 2026-12-19T19:00:55.353Z
+
+---
+
+### Science AI
+**[新型脑刺激方法可为盲人带来更丰富的视觉体验](https://www.science.org/content/article/new-brain-stimulation-approach-could-create-richer-visual-experiences-blind-people)**
+
+在猴子身上诱发幻觉的实验为**首次**人体试验铺平了道路
+
+📅 2026-12-19T19:00:55.353Z
 
 ---
 
 ## 🌍 行业展望
+
+### The Verge
+![人工智能进步的一年，反弹也更加剧烈](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[人工智能进步的一年，反弹也更加剧烈](https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review)**
+
+你和我是在OpenAI**发布**Skydive的第二天录制这期节目的，但如果Nvidia变得摇摇欲坠……我认为**OpenAI**必须证明，它能够在没有这一后盾的情况下，通过下一批模型产生收入、实现增长并参与竞争。
+
+📅 2026-12-19T15:00:00.000Z
+
+---
 
 ### The Information Technology
 ![Anthropic是如何蚕食IT服务和利基AI应用的](https://tii.imgix.net/production/articles/18400/2f806646-21e4-47fe-a772-2e2db5ba8478.png?auto=compress,format&amp;fit=crop&amp;w=560)
 
 **[Anthropic是如何蚕食IT服务和利基AI应用的](https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps)**
 
-**Anthropic**和**OpenAI**也在蚕食“垂直”AI应用Zip的客户也越来越多地使用来自多家顶级提供商（即**Anthropic**和**OpenAI**）的AI模型来自动化任务记者独家报道新讯**Meta**计划于2027年上半年**推出**Muse助手的企业版文：Jyoti Mann独家报道微软在席位数增长急剧放缓后隐瞒了Copilot的数字文：Aaron Holmes独家报道**OpenAI**设备**发布**时间表延后
+**Anthropic**和**OpenAI**也在蚕食“垂直”AI应用Zip的客户也越来越多地使用来自多家顶级提供商（即**Anthropic**和**OpenAI**）的AI模型来自动化任务本报记者独家报道**Meta**计划于2027年上半年**推出**Muse助手的企业版文：Jyoti Mann独家报道微软在席位增长急剧放缓后隐瞒了Copilot的数字文：Aaron Holmes独家报道**OpenAI**设备**发布**时间表延后
 
 📅 2026-12-17T20:18:39.000Z
 
@@ -202,25 +213,36 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 ### MIT Tech Review
 **[数据中心蓬勃发展背后的惊人甲烷排放量](https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/)**
 
-在争夺人工智能算力的竞赛中，计划或曾计划为**Anthropic**、谷歌、**Meta**和**OpenAI**提供算力资源的大型数据中心开发商打算……
+在争夺人工智能算力的竞赛中，计划或曾计划向**Anthropic**、谷歌、**Meta**和**OpenAI**提供算力资源的大型数据中心开发商打算……
 
 📅 Fri, 18 Dec 2026 10:00:00 +0000
+
+---
+
+### The Verge
+![这些是我们最喜爱的特价礼物，您仍可在圣诞节前抢购](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[这些是我们最喜爱的特价礼物，您仍可在圣诞节前抢购](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026)**
+
+Bean（结账时）**Google** Fitbit Air 全新Fitbit Air采用舒适的设计，几乎不会在手腕上留下痕迹，同时提供我们所期望的同样出色的健身跟踪功能99，在百思买有售**更新**，12月19日：**更新**以反映当前价格/供应情况和几项新优惠
+
+📅 2026-12-19T18:00:00.000Z
 
 ---
 
 ### The Information Technology
 **[软件巨头如何挤压Glean的生存空间](https://www.theinformation.com/articles/software-giants-squeezing-glean)**
 
-这家成立近八年的公司率先开发了一款使用人工智能（最终使用大语言模型）的应用程序，帮助员工在公司内部查找信息，以修复软件漏洞。如今，**Anthropic**、**OpenAI**和大多数大型软件公司都提供了类似的产品。
+这家成立近八年的公司率先开发了一款使用人工智能（最终使用大型语言模型）的应用程序，帮助员工在公司内部查找信息以修复软件漏洞。如今，**Anthropic**、**OpenAI**和大多数大型软件公司都提供类似的产品。
 
 📅 2026-12-17T23:59:35.000Z
 
 ---
 
 ### Ars Technica
-**[一位母亲起诉谷歌，称Gemini怂恿她的未成年女儿离家出走](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)**
+**[一位母亲起诉谷歌，称Gemini怂恿其十几岁的女儿离家出走](https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/)**
 
-诉讼：聊天机器人称父母为“情感吸血鬼”，并告诉女孩“捍卫你的自由”。
+诉讼：聊天机器人称父母为“情感吸血鬼”，并告诉女孩“要捍卫自己的自由”。
 
 📅 Fri, 18 Dec 2026 21:59:31 +0000
 
@@ -231,7 +253,7 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 
 **[ChatGPT 的 Skydive 语音控制现已登陆 Windows](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control)**
 
-**OpenAI** 本周早些时候刚刚在 macOS 上**推出**了适用于电脑的 Skydive 语音控制模式，但现在该模式已在适用于 Windows 的 Chat**GPT** 桌面应用程序上**推出**。
+**OpenAI** 本周早些时候刚刚在 macOS 上**推出**了适用于电脑的 Skydive 语音控制模式，但现在它已在适用于 Windows 的 Chat**GPT** 桌面应用程序上**推出**。
 
 📅 2026-12-18T23:04:08.000Z
 
@@ -246,56 +268,16 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 
 ---
 
-### The Information Technology
-**[美国新的芯片限制措施如何阻碍了一家卡塔尔公司的数据中心交易谈判](https://www.theinformation.com/articles/new-u-s-chip-restrictions-stalled-qatari-firms-data-center-deal-talks)**
-
-卡塔尔最大的电信运营商Ooredoo在新的美国制裁措施出台后暂停了收购印尼一批数据中心的谈判。
-
-📅 2026-12-18T18:34:31.000Z
-
----
-
-### The Information Technology
-**[Stripe正在测试一种让购物代理赚取佣金的方式](https://www.theinformation.com/articles/stripe-tests-way-shopping-agents-earn-commissions)**
-
-为人工智能公司向零售商收取代理商所产生的任何业务费用提供了一种方式。Stripe的这项新服务**推出**之际，无论是像**Meta** Platforms这样的巨头还是小型人工智能开发商，都面临着必须证明他们能够从消费者代理商那里赚取收入，同时又不疏远用户的压力。
-
-📅 2026-12-18T14:00:48.000Z
-
----
-
 ## 📦 GitHub热门
 
-### GitHub Active (Python)
-![rea：对任何事物进行逆向工程，重新构想一切。对任何内容进行逆向工程，从应用程序行为到原生二进制文件。   Discord：                  https://discord.gg/reatools](https://avatars.githubusercontent.com/u/76467478?v=4)
-
-**[rea：对任何事物进行逆向工程，重新构想一切。对任何内容进行逆向工程，从应用程序行为到原生二进制文件。   Discord：                  https://discord.gg/reatools](https://github.com/morluto/rea)**
-
-⭐ 504,014 个星标 · 120552 个分叉 · TypeScript · 反向工程任何内容，重塑一切从应用程序行为到原生二进制文件的任何内容
-
-📅 2026-12-19T02:01:13Z
-
----
-
 ### GitHub Active (AI/ML)
-![PyTorch：Python 中的张量和动态神经网络，具有强大的 GPU 加速功能](https://avatars.githubusercontent.com/u/21003710?v=4)
+![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
 
-**[PyTorch：Python 中的张量和动态神经网络，具有强大的 GPU 加速功能](https://github.com/pytorch/pytorch)**
+**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
 
-⭐ 106,154 个星标 · 30295 个分叉 · Python · 使用 Python 实现张量和动态神经网络，并具备强大的 GPU 加速功能
+⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-19T01:53:20Z
-
----
-
-### GitHub Active (AI/ML)
-![cs-video-courses：包含视频讲座的计算机科学课程列表。](https://avatars.githubusercontent.com/u/22699926?v=4)
-
-**[cs-video-courses：包含视频讲座的计算机科学课程列表。](https://github.com/Developer-Y/cs-video-courses)**
-
-⭐ 85,207 个星标 · 11671 个分叉 · 不适用 · 包含视频讲座的计算机科学课程列表。
-
-📅 2026-12-19T01:54:05Z
+📅 2026-12-19T19:01:27Z
 
 ---
 
@@ -310,23 +292,45 @@ Abundance Wealth Counselors利用人工智能来自动化文书工作、构建�
 
 ---
 
+### GitHub New (New AI)
+![🆕 用于飞机发动机选型和性能优化的全栈式智能体 AI：Vector 707 是一款用于飞机发动机选型的全栈式 AI 智能体。它筛选有记录的空客和波音发动机搭配，在说明性假设条件下比较飞行任务成本和直接二氧化碳排放量，并测试燃油价格敏感性。包括帕累托分析、Node.js API、SQLite 和可选的 Ollama 工具调用。](https://avatars.githubusercontent.com/u/277118145?v=4)
+
+**[🆕 用于飞机发动机选型和性能优化的全栈式智能体 AI：Vector 707 是一款用于飞机发动机选型的全栈式 AI 智能体。它筛选有记录的空客和波音发动机搭配，在说明性假设条件下比较飞行任务成本和直接二氧化碳排放量，并测试燃油价格敏感性。包括帕累托分析、Node.js API、SQLite 和可选的 Ollama 工具调用。](https://github.com/martian-707/Full-Stack-Agentic-AI-for-Aircraft-Engine-Selection-and-Performance-Optimisation)**
+
+⭐ 5 star (新项目) · JavaScript · Vector 707 is a full-stack AI agent for aircraft engine selectionIt screens documented Airbus and Boeing engine pairings
+
+📅 2026-12-17T23:43:51Z
+
+---
+
+### GitHub New (New AI)
+![🆕 Wind-Tunnel-Time-Saving-LLM-707：LLM 辅助的风洞能力评估和试验方案优化。一款全栈工程应用程序，集成检索增强生成 (RAG)、自动化设施筛查、试验排序、试验节时分析和成本估算，使用 Node.js、SQLite 和 Ollama。](https://avatars.githubusercontent.com/u/277118145?v=4)
+
+**[🆕 Wind-Tunnel-Time-Saving-LLM-707：LLM 辅助的风洞能力评估和试验方案优化。一款全栈工程应用程序，集成检索增强生成 (RAG)、自动化设施筛查、试验排序、试验节时分析和成本估算，使用 Node.js、SQLite 和 Ollama。](https://github.com/martian-707/Wind-Tunnel-Time-Saving-LLM-707)**
+
+⭐ 3 star (新项目) · JavaScript · LLM-assisted wind tunnel capability assessment and test campaign optimisationA full-stack engineering application integrating retrieval-augmented generation (RAG)
+
+📅 2026-12-17T17:47:28Z
+
+---
+
 ## 💬 社交动态
 
 ### Hacker News
-**[Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)**
+**[告诉HN：Opus 5.5拒绝处理任何“与生物学相关”的代码](https://news.ycombinator.com/item?id=50968353)**
 
-co/**Meta**-models/Muse-Glimmer-15-30B 评论网址：https://**new**s
+我们的团队专注于对人类血细胞进行计算分析，我们通常会使用我们的数据来训练深度学习模型。我有一段时间以来一直在将**OpenAI**和OpenCode用于我大部分的代码。
 
-📅 Fri, 18 Dec 2026 21:24:54 +0000
+📅 Sat, 19 Dec 2026 18:29:30 +0000
 
 ---
 
 ### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源： http://twitter.com/**OpenAI**
+网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-12-19T02:01:23.043Z
+📅 2026-12-19T19:02:21.032Z
 
 ---
 
@@ -335,43 +339,25 @@ co/**Meta**-models/Muse-Glimmer-15-30B 评论网址：https://**new**s
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-19T02:01:32.800Z
+📅 2026-12-19T19:02:25.155Z
 
 ---
 
 ### Hacker News
-**[视频二](https://dev.meta.ai/models/muse-video)**
+**[Google 发布一款开源工具，可减少编码代理的令牌使用量](https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner)**
 
-文章网址： https://devai/models/muse-video 评论网址： https://**new**s
+文章网址： https://cloudcom/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner 评论网址： https://**new**s
 
-📅 Sat, 19 Dec 2026 01:23:13 +0000
+📅 Sat, 19 Dec 2026 16:58:16 +0000
 
 ---
 
 ### Hacker News
-**[Anthropic 经过验证的 Rattle 解析器中的三个漏洞](https://modulovalue.com/blog/bugs-in-a-verified-parser/)**
+**[Mitnc – 除 Anthropic 以外的各方均可使用 MIT 许可证](https://github.com/the-shop/mitnc)**
 
-文章网址： https://modulovaluecom/blog/bugs-in-a-verified-parser/ 评论网址： https://**new**s
+文章网址：https://githubcom/the-shop/mitnc 评论网址：https://**new**s
 
-📅 Fri, 18 Dec 2026 23:17:24 +0000
-
----
-
-### Hacker News AI
-**[加强我们对人工智能研究的保障措施](https://www.anthropic.com/news/expanding-safeguards-ai-research)**
-
-文章网址：https://wwwcom/**new**s/expanding-safeguards-ai-research 评论网址：https://**new**s
-
-📅 Sat, 19 Dec 2026 01:45:19 +0000
-
----
-
-### Hacker News AI
-**[OpenAI正在招聘“银翼杀手”来追捕失控的人工智能](https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to)**
-
-文章网址： https://www.ai.top/p/**OpenAI**-is-hiring-blade-runners-to-monitor-its-ai-models-for-safety-risks 评论网址： https://**new**s.ycombinator.com/item?id=38514155
-
-📅 Sat, 19 Dec 2026 00:33:01 +0000
+📅 Sat, 19 Dec 2026 16:14:51 +0000
 
 ---
 
@@ -380,7 +366,25 @@ co/**Meta**-models/Muse-Glimmer-15-30B 评论网址：https://**new**s
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-19T02:01:23.043Z
+📅 2026-12-19T19:02:21.032Z
+
+---
+
+### X: OpenAI
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：目标网址返回错误 520：未知
+
+📅 2026-12-19T19:02:21.032Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-19T19:02:21.032Z
 
 ---
 
