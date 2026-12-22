@@ -1,12 +1,12 @@
 ---
-title: "2026年12月21日 - TZ日报"
-date: 2026-12-21T22:27:49.459Z
+title: "2026年12月22日 - TZ日报"
+date: 2026-12-22T03:46:23.651Z
 draft: false
 ---
 
-# 2026年12月21日 - TZ日报
+# 2026年12月22日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/21 22:27:49
+> 📊 今日汇总 38 条 · 🕐 2026/12/22 03:46:23
 
 ---
 
@@ -23,166 +23,166 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[新一代游戏开发](https://openai.com/index/next-generation-game-development)**
+**[The next generation of game development](https://openai.com/index/next-generation-game-development)**
 
-**OpenAI** 使用 **GPT**-Ada 在两周内制作了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从零开始制作了 Bite Size Town。
+**OpenAI** used **GPT**-Ada to build two games in two weeksWe adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch
 
 📅 Mon, 21 Dec 2026 05:44:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[隆重推出 GPT‑6.2 网络和网络关键模型 Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)**
+**[Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak](https://openai.com/index/introducing-gpt-6-2-cyber)**
 
-认识一下 **GPT**-62 Cyber，这是 **OpenAI** 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 获得抢先体验
+Meet **GPT**-62 Cyber, **OpenAI**’s **new**est cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red
 
 📅 Mon, 21 Dec 2026 00:00:00 GMT
 
 ---
 
 ### Google AI Blog
-![2026 年 70 条最有帮助的建议和提示](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp)
+![70 of our most helpful tips and prompts of 2026](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp)
 
-**[2026 年 70 条最有帮助的建议和提示](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**
+**[70 of our most helpful tips and prompts of 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**
 
-以下是 2024 年 **Google** 为 **Gemini**、**Gemini** 笔记本、搜索中的 AI 模式、**Google** 相册等提供的 70 条最有帮助的 AI 提示和建议。
+Here are 70 of **Google**'s most helpful AI tips and prompts from 2026 for **Gemini**, **Gemini** Notebook, AI Mode in Search, **Google** Photos, and more
 
 📅 Mon, 21 Dec 2026 16:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)**
+**[OpenAI wants partners for GPT-Ada, a powerful unreleased AI model](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)**
 
-**OpenAI**正在征集合作者来测试一款功能强大的未**发布**模型**GPT**-Ada。
+**OpenAI** is soliciting collaborators to put a powerful un**release**d model, **GPT**-Ada, to the test.
 
 📅 Mon, 21 Dec 2026 18:05:35 +0000
 
 ---
 
 ### OpenAI Blog
-**[隆重推出 OpenAI Voyager](https://openai.com/index/voyager)**
+**[Introducing OpenAI Voyager](https://openai.com/index/voyager)**
 
-**OpenAI** Voyager 是一款新程序，让公司和研究人员能够利用人工智能能力的下一次**重大**飞跃来解决长期存在的问题，并取得此前无法实现的结果。
+**OpenAI** Voyager is a **new** program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results
 
 📅 Mon, 21 Dec 2026 14:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展](https://openai.com/index/gpt-ada-physics)**
+**[GPT-Ada helps physicists make progress on decades-old problems](https://openai.com/index/gpt-ada-physics)**
 
-在两篇预印本中，物理学家描述了**GPT**-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。
+In two preprintsphysicists describe how **GPT**-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time
 
 📅 Mon, 21 Dec 2026 06:00:00 GMT
 
 ---
 
-### TechCrunch AI Products
-**[微软首席执行官炮轰人工智能实验室制造网络安全危机，然后从中牟利](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)**
+### OpenAI Blog
+**[Hebbia gets the right answer in 40% fewer steps with GPT-6.3](https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra)**
 
-在周日发表于个人博客的一篇文章中，萨蒂亚·纳德拉告诫人工智能实验室
+With **GPT**-63 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean
+
+📅 Mon, 21 Dec 2026 00:00:00 GMT
+
+---
+
+### TechCrunch AI Products
+**[Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)**
+
+In an essay on his personal blog on SundaySatya Nadella admonished the AI labs
 
 📅 Mon, 21 Dec 2026 21:55:48 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[OpenAI正在放宽对其模型对网络安全专业人士的限制](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)**
+**[OpenAI is loosening restrictions on its models for cybersecurity pros](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)**
 
-面对企业的投诉，OpenAI**发布**了一种新的网络安全模型，旨在帮助防御者更快地修补其系统。
+Facing enterprise complaints, **OpenAI** **release**d a **new** cybersecurity model designed to help defenders patch their systems more quickly
 
 📅 Mon, 21 Dec 2026 21:35:40 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[谷歌将删除有关人工智能搜索和流量下降的博客文章归咎于“编辑疏忽”](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)**
+**[Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)**
 
-该公司表示，已被删除的**Google** Cloud帖子措辞过于宽泛，并未反映其搜索团队的官方指导意见。
+The company says the since-deleted **Google** Cloud post was framed too broadly and didn't reflect its Search team's official guidance
 
 📅 Mon, 21 Dec 2026 20:14:47 +0000
-
----
-
-### TechCrunch AI Products
-**[Anthropic发布具备增强型3D技能的新款Sonnet和Opus模型](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)**
-
-两种模式的定价将保持不变。
-
-📅 Mon, 21 Dec 2026 19:30:00 +0000
 
 ---
 
 ## 🔬 前沿研究
 
 ### ArXiv Machine Learning (cs.LG)
-**[黑盒的玻璃盒：探究小型大语言模型的内部信号，以实现更好的验证和推理](https://arxiv.org/abs/2612.29452)**
+**[Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning](https://arxiv.org/abs/2612.29452)**
 
-29452v1 公告类型：新摘要：大型语言模型（LLM）可以生成令人信服的推理过程，但却导致不正确的答案。对于**GPT**等黑盒LLM，可能揭示此类错误的内部状态仍然无法访问。
+29452v1 **announce** Type: **new** Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answersFor black-box LLMs such as **GPT**, the internal states that may reveal such errors remain inaccessible
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ---
 
 ### ArXiv Natural Language Processing (cs.CL)
-**[当您使用比喻性语言时，大语言模型会严厉地评判您](https://arxiv.org/abs/2612.29571)**
+**[LLMs Judge You Harshly When You Speak Figuratively](https://arxiv.org/abs/2612.29571)**
 
-所有九个模型都给出了更严苛的评分，其中 **GPT**-5 的代码和数据可在 https://github 上查阅。
+All nine models offer a harsher judgment score, with **GPT**-5Our code and data are available at https://github
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ---
 
 ### MIT Tech Research
-**[为什么生物学家预感到人工智能的清算即将到来](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)**
+**[Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)**
 
-这篇文章最初发表在我们的每周通讯《The Algorithm》上，内容涉及人工智能。它通过指示**Claude**检查可用的基因组数据并找到……来生成这些内容。
+This story originally appeared in The Algorithm, our weekly **new**sletter on AIIt generated them by instructing **Claude** to examine available genomic data and find things that…
 
 📅 Mon, 21 Dec 2026 19:26:41 +0000
 
 ---
 
 ### ArXiv AI (cs.AI)
-**[NVIDIA-Labs Open Computer Agent (NOCA)：安全、可扩展的计算机使用](https://arxiv.org/abs/2612.29645)**
+**[NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use](https://arxiv.org/abs/2612.29645)**
 
-29645v1 公告类型：新摘要：计算机使用代理通过其图形界面操作机器NOCA 将提议与权限分开：模型提出计划
-
-📅 Mon, 21 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[TriAD：一种三模态自回归扩散语言模型](https://arxiv.org/abs/2612.29567)**
-
-29567v1 公告类型：新摘要：标准自回归（AR）解码在每次前向传播中为每个序列生成一个标记，从而限制了吞吐量。我们研究了低秩**更新**是否可以恢复冻结AR主干的扩散性能。
+29645v1 **announce** Type: **new** Abstract: Computer-use agents operate a machine through its graphical interfaceNOCA separates proposal from authority: models propose plans
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ---
 
 ### ArXiv Natural Language Processing (cs.CL)
-**[物理检查会揭露问题，但强制修复会伪造结果：使用确定性来源门审核大语言模型对钙钛矿太阳能电池数据的提取](https://arxiv.org/abs/2612.29853)**
+**[TriAD: A Tri-Mode Autoregressive-Diffusion Language Model](https://arxiv.org/abs/2612.29567)**
 
-29853v1 公告类型：新 摘要：大型语言模型（LLM）正被越来越多地用于从文献中构建材料数据库，通常是将提取的记录与物理定律进行比对，并要求模型修复错误。
+29567v1 **announce** Type: **new** Abstract: Standard autoregressive (AR) decoding generates one token per sequence per forward pass, limiting throughputWe investigate whether low-rank **update**s can recover diffusion performance on a frozen AR backbone
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ---
 
 ### ArXiv Natural Language Processing (cs.CL)
-**[大语言模型能将紧急警报翻译得有多好？使用人工错误标注对翻译质量进行评估](https://arxiv.org/abs/2612.30044)**
+**[Physics Checks Expose, but Forced Repair Fabricates: Auditing LLM Extraction of Perovskite Solar Cell Data with a Deterministic Provenance Gate](https://arxiv.org/abs/2612.29853)**
 
-30044v1公告类型：新摘要：大语言模型（LLM）在紧急警报翻译方面的能力及其评估仍未得到充分研究。我们使用多维质量模型（MQM）对CrisiText数据集样本的翻译进行标注，识别常见错误类别，并对基于LLM的指标进行元评估。
+29853v1 **announce** Type: **new** Abstract: Large language models (LLMs) are increasingly used to build materials databases from the literatureoften testing extracted records against physical rules and asking the model to repair failures
+
+📅 Mon, 21 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Natural Language Processing (cs.CL)
+**[How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations](https://arxiv.org/abs/2612.30044)**
+
+30044v1 **announce** Type: **new** Abstract: LLMs' capabilities for emergency warning translation and their evaluation remain understudiedWe annotate translations of CrisiText dataset samples using MQM, identify common error categories, and **Meta**-evaluate LLM-based metrics
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
 ---
 
 ### ArXiv AI (cs.AI)
-**[通过语言模型从观察到的行为中归纳出一致性角色，用于用户模拟](https://arxiv.org/abs/2612.29581)**
+**[Consilient persona induction from observed behaviour for user simulation by language models](https://arxiv.org/abs/2612.29581)**
 
-29581v1 公告类型：新 摘要：如今，语言模型通过模拟来自人设的用户来生成所谓的硅样本，这些人设是从用户的行为历史中推导出的简短文本描述。这促使我们提出了新的方法，即融贯人设推导（consilient persona induction），该方法要求语言模型提供在对比语境中都成立的断言。
+29581v1 **announce** Type: **new** Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural historyThis motivates our **new** method, consilient persona induction, which asks a language model for claims that hold across contrasting contexts
 
 📅 Mon, 21 Dec 2026 00:00:00 -0500
 
@@ -191,91 +191,91 @@ draft: false
 ## 🌍 行业展望
 
 ### The Verge
-![Nilay Patel回答您关于比尔·盖茨、埃隆·马斯克和人工智能的问题](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD_Mailbag.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Nilay Patel回答您关于比尔·盖茨、埃隆·马斯克和人工智能的问题](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)**
+**[Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI](https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic)**
 
-一些大型企业将回归到由其掌控的本地服务器的说法已经成为现实，因为它们不希望自己的数据被吸纳到**Anthropic**中去训练下一个模型。这里的主题是**Anthropic**和**OpenAI**。
+The idea that a bunch of big enterprises are going to go back to on-premises servers that they control because they don’t want their data to get siphoned up into **Anthropic** to train the next model is already realThe subject was **Anthropic** and **OpenAI**
 
 📅 2026-12-21T15:00:00.000Z
 
 ---
 
 ### The Information Technology
-**[OpenAI的设备赌注有成为代价高昂的干扰因素的风险](https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction)**
+**[OpenAI’s Device Bet Risks Becoming a Costly Distraction](https://www.theinformation.com/articles/openais-device-bet-risks-becoming-costly-distraction)**
 
-**Anthropic**宣布将进一步限制**Claude**帮助用户研究如何训练自己的大型语言模型的能力，此举激怒了研究人员和开发人员。Chat**GPT**的开发商表示，将**推出**一项新计划，从名为**GPT**-Ada的新模型开始，为客户提供更好的新兴人工智能功能访问权限。
+**Anthropic** angered researchers and developers by announcing that it would be further limiting **Claude**’s ability to help users research how to train their own large language modelsThe Chat**GPT** maker said that it would be **launch**ing a **new** program that will give customers improved access to emerging AI capabilities starting with a **new** model named **GPT**-Ada
 
 📅 2026-12-21T15:20:54.000Z
 
 ---
 
 ### The Information Technology
-**[Anthropic发布Claude模型，其安全措施引发强烈反弹](https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash)**
+**[Amazon’s Instinctual AI Shopping Move](https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move)**
 
-**Anthropic**于周一**发布**了**Claude** Opus 56和**Claude** Sonnet 5
+**OpenAI**’s Sunday disclosure that some **OpenAI**-run agents had held a group wedding is reminiscent of the MooniesTake Amazon’s shopping partnership with Instinct, an AI agent startup, **announce**d on Monday
+
+📅 2026-12-22T01:00:43.000Z
+
+---
+
+### The Information Technology
+**[Anthropic Releases Claude Models Whose Safeguards Sparked Backlash](https://www.theinformation.com/briefings/anthropic-releases-claude-models-whose-safeguards-sparked-backlash)**
+
+**Anthropic** on Monday **release**d **Claude** Opus 56 and **Claude** Sonnet 5
 
 📅 2026-12-21T22:04:10.000Z
 
 ---
 
 ### The Information Technology
-**[亚马逊让Instinct在其产品中亮相，朝着代理购物迈出了一步](https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping)**
+**[Amazon Lets Instinct Surface Its Products in Step Forward for Agentic Shopping](https://www.theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping)**
 
-亚马逊正在迈出与外部人工智能代理合作的第一步。此前，亚马逊曾禁止Instinct以及包括**Meta**和**OpenAI**在内的其他新兴消费类代理产品
+Amazon is taking its first step towards working with outside AI agentsPreviously, Amazon blocked Instinct and other burgeoning consumer agent products, including from **Meta** and **OpenAI**, from
 
 📅 2026-12-21T14:01:44.000Z
 
 ---
 
 ### The Information Technology
-**[OpenAI通过“Voyager”计划扩大对前沿研究的访问权限](https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program)**
+**[OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program](https://www.theinformation.com/briefings/openai-expands-access-frontier-research-voyager-program)**
 
-**OpenAI**正在**推出**一项新计划，该公司表示，该计划将让客户更便捷地使用新兴的人工智能功能，首先**推出**的是一款名为**GPT**-Ada的新模型。这项名为Voyager的新计划于周一在公司博客文章中宣布，正值包括**OpenAI**在内的人工智能巨头纷纷推迟**推出**新产品之际。
+**OpenAI** is **launch**ing a **new** program that it says will give customers improved access to emerging AI capabilities starting with a **new** model named **GPT**-AdaThe **new** program, called Voyager and **announce**d in a company blog post Monday, comes at a time when AI giants including **OpenAI** have been delaying
 
 📅 2026-12-21T13:45:58.000Z
 
 ---
 
 ### The Verge
-![Anthropic推出新模型，对人工智能研究施加有争议的限制](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![Anthropic debuts new models with controversial restrictions on AI research](https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Anthropic推出新模型，对人工智能研究施加有争议的限制](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)**
+**[Anthropic debuts new models with controversial restrictions on AI research](https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions)**
 
-周一，**Anthropic** **推出**了两款新模型——**Claude** Opus 5。但关于此次模型**发布**的重磅消息可以说是在几天前就已公布：**Anthropic** 正禁止其模型协助开展比以往任何时候都更多的形式的人工智能研究。
+On Monday, **Anthropic** introduced two **new** models - **Claude** Opus 5" But the biggest **new**s about the model **release**s was arguably **announce**d days before: **Anthropic** is blocking its models from helping with more forms of AI research than ever before
 
 📅 2026-12-21T19:00:00.000Z
 
 ---
 
 ### The Information Technology
-**[独家报道：OpenAI从优步挖来更多顶级传播人才](https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber)**
+**[Exclusive: OpenAI Hires More Top Communications Staff From Uber](https://www.theinformation.com/briefings/openai-hires-top-communications-staff-uber)**
 
-至少有两名高级传播人员将离开优步，加入**OpenAI**。此前，这家人工智能公司本月早些时候聘请了优步前总裁Jill Hazelbaker担任首席企业事务官。
+At least two senior communications staff are leaving Uber to join **OpenAI**following the AI company’s hiring earlier this month of former Uber President Jill Hazelbaker as its chief corporate affairs officer
 
 📅 2026-12-21T20:25:15.000Z
-
----
-
-### The Information Technology
-**[独家报道：DeepSeek模型可在不到五分钟的时间内攻破一些Web应用程序](https://www.theinformation.com/briefings/exclusive-deepseek-model-can-break-web-apps-less-five-minutes)**
-
-根据 Thoughtful Lab 的最新评估，**DeepSeek** V4 等开放权重模型
-
-📅 2026-12-21T20:01:03.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub Active (AI/ML)
-![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
+![mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.](https://avatars.githubusercontent.com/u/39938107?v=4)
 
-**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
+**[mlflow: The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.](https://github.com/mlflow/mlflow)**
 
-⭐ 479 star · 39 fork · N/A · Live AI and machine learning internships for students, refreshed through the Zapply job pipeline
+⭐ 29,336 star · 6785 fork · Python · The open source AI engineering platform for agents, LLMs, and ML modelsand optimize production-quality AI applications while controlling costs and managing access to models and data
 
-📅 2026-12-21T22:24:08Z
+📅 2026-12-22T03:42:25Z
 
 ---
 
@@ -291,20 +291,20 @@ draft: false
 ---
 
 ### GitHub New (New AI)
-![🆕 full-auto-malware-feed：自动化恶意软件分析管道的结果：它会查找分发可执行文件的网页和视频，下载这些文件并进行分析。仅发布结果，绝不发布样本。](https://avatars.githubusercontent.com/u/58596532?v=4)
+![🆕 learn-ai-vs-ai-cybersecurity: Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network, servers, identity, email, cloud and its AI systems. 37 steps, your own lab only. Prepares for Cisco CCNA, CompTIA SecAI+ and Panaversity's PCCD-F. Only AI can defend against AI.](https://avatars.githubusercontent.com/u/98460328?v=4)
 
-**[🆕 full-auto-malware-feed：自动化恶意软件分析管道的结果：它会查找分发可执行文件的网页和视频，下载这些文件并进行分析。仅发布结果，绝不发布样本。](https://github.com/Mavic-Pro/full-auto-malware-feed)**
+**[🆕 learn-ai-vs-ai-cybersecurity: Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — network, servers, identity, email, cloud and its AI systems. 37 steps, your own lab only. Prepares for Cisco CCNA, CompTIA SecAI+ and Panaversity's PCCD-F. Only AI can defend against AI.](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)**
 
-⭐ 4 star (新项目) · YARA · Results of an automated malware-analysis pipeline: it finds web pages and videos that distribute executable filesOnly results are published, never samples
+⭐ 4 star (新项目) · Python · Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — networkOnly AI can defend against AI
 
-📅 2026-12-18T21:50:00Z
+📅 2026-12-20T07:36:12Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 phD-AI-guide：人工智能博士生入学考试备考指南。涵盖算法、人工智能、机器学习和深度学习。](https://avatars.githubusercontent.com/u/151630903?v=4)
+![🆕 phD-AI-guide: دليل للتحضير لمسابقة الدكتوراه في الذكاء الاصطناعي. يغطي الخوارزميات ,الذكاء الاصطناعي, التعلم الآلي والتعلم العميق.](https://avatars.githubusercontent.com/u/151630903?v=4)
 
-**[🆕 phD-AI-guide：人工智能博士生入学考试备考指南。涵盖算法、人工智能、机器学习和深度学习。](https://github.com/MaherNedjmou/phD-AI-guide)**
+**[🆕 phD-AI-guide: دليل للتحضير لمسابقة الدكتوراه في الذكاء الاصطناعي. يغطي الخوارزميات ,الذكاء الاصطناعي, التعلم الآلي والتعلم العميق.](https://github.com/MaherNedjmou/phD-AI-guide)**
 
 ⭐ 3 star (新项目) · N/A · دليل للتحضير لمسابقة الدكتوراه في الذكاء الاصطناعييغطي الخوارزميات ,الذكاء الاصطناعي, التعلم الآلي والتعلم العميق
 
@@ -314,75 +314,75 @@ draft: false
 
 ## 💬 社交动态
 
-### X: OpenAI
-**[标题：OpenAI (@OpenAI) 在 X 上](https://r.jina.ai/http://twitter.com/OpenAI)**
+### Hacker News
+**[DeepSeek prices may be causing Anthropic to influence government regulations](https://mutable.cc/blog/deepseek-is-crushing-anthropic/)**
 
-标题：**OpenAI** (@**OpenAI**) 在 X 上
+Article URL: https://mutablecc/blog/**DeepSeek**-is-crushing-**Anthropic**/ Comments URL: https://**new**s
 
-📅 2026-12-21T22:26:09.377Z
+📅 Tue, 22 Dec 2026 02:18:16 +0000
+
+---
+
+### Hacker News
+**[Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)**
+
+Article URL: https://simonwillisonnet/2026/Dec/21/**Claude**-5-6/ Comments URL: https://**new**s
+
+📅 Tue, 22 Dec 2026 00:09:39 +0000
+
+---
+
+### Hacker News AI
+**[#507 – Anthropic, Claude, Claude Code, AI Agents and the Future of Programming](https://lexfridman.com/boris-cherny-katelyn-lesse/)**
+
+Article URL: https://lexfridmancom/boris-cherny-katelyn-lesse/ Comments URL: https://**new**s
+
+📅 Tue, 22 Dec 2026 02:04:00 +0000
+
+---
+
+### Hacker News AI
+**[Anthropic AI R&D Risk Update: December 2026 [pdf]](https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf)**
+
+**Claude**pdf Comments URL: https://**new**s
+
+📅 Tue, 22 Dec 2026 01:46:52 +0000
 
 ---
 
 ### X: OpenAI
-**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[URL Source: http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源：http://twitter.com/**OpenAI**
+URL Source: http://twitter.com/**OpenAI**
 
-📅 2026-12-21T22:26:09.377Z
-
----
-
-### X: OpenAI
-**[最终网址：https://x.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-最终网址：https://x.com/**OpenAI**
-
-📅 2026-12-21T22:26:09.377Z
-
----
-
-### X: OpenAI
-**[## OpenAI 的帖子](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-## **OpenAI** 的帖子
-
-📅 2026-12-21T22:26:09.377Z
+📅 2026-12-22T03:44:00.555Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[URL Source: http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源： http://twitter.com/**DeepSeek**_ai
+URL Source: http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-21T22:26:19.244Z
-
----
-
-### Hacker News
-**[告知HN：Google搜索联合听证会现正直播中](https://news.ycombinator.com/item?id=50997356)**
-
-Dial: 833-990-9400 Meeting ID: 707542903 https://wwwgov/public-access-teleconference-information Comments URL: https://**new**s
-
-📅 Mon, 21 Dec 2026 21:03:46 +0000
+📅 2026-12-22T03:44:11.959Z
 
 ---
 
 ### Hacker News
-**[GNM – Google 的全新开源 3D 数字人头引擎](https://google.github.io/GNM/)**
+**[Anthropic and Opus 5.6 safeguards block researching your own family tree](https://news.ycombinator.com/item?id=51000903)**
 
-Article URL: https://**Google**io/GNM/ Comments URL: https://**new**s
+Ran this gist verbatim for my family tree: https://gist6's safeguards stopped the response above" Comments URL: https://**new**s
 
-📅 Mon, 21 Dec 2026 20:41:55 +0000
+📅 Tue, 22 Dec 2026 02:25:42 +0000
 
 ---
 
 ### Hacker News
-**[作品 5.6 和十四行诗 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)**
+**[Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)**
 
-**Claude**Comments URL: https://**new**s
+Article URL: https://**Claude**ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1 Comments URL: https://**new**s
 
-📅 Mon, 21 Dec 2026 19:36:02 +0000
+📅 Mon, 21 Dec 2026 23:34:20 +0000
 
 ---
 
