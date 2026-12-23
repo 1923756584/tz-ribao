@@ -1,12 +1,12 @@
 ---
 title: "2026年12月23日 - TZ日报"
-date: 2026-12-23T03:08:36.090Z
+date: 2026-12-23T20:32:03.118Z
 draft: false
 ---
 
 # 2026年12月23日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/23 03:08:36
+> 📊 今日汇总 38 条 · 🕐 2026/12/23 20:32:03
 
 ---
 
@@ -34,7 +34,7 @@ draft: false
 ### OpenAI Blog
 **[隆重推出 Daybreak 中的 GPT‑6.2 网络和网络关键模型](https://openai.com/index/introducing-gpt-6-2-cyber)**
 
-认识一下 **GPT**-62 Cyber，这是 **OpenAI** 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 获得抢先体验。
+认识一下**GPT**-62 Cyber，这是**OpenAI**最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验。
 
 📅 Mon, 21 Dec 2026 00:00:00 GMT
 
@@ -45,14 +45,14 @@ draft: false
 
 **[2026 年 70 条最有帮助的提示和建议](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**
 
-以下是 2026 年 **Google** 为 **Gemini**、**Gemini** Notebook、搜索中的 AI 模式、**Google** 相册等提供的 70 条最有帮助的 AI 提示和建议。
+以下是 2026 年 **Google** 为 **Gemini**、**Gemini** Notebook、搜索中的 AI 模式、**Google** 相册等提供的 70 条最有帮助的 AI 提示和指令
 
 📅 Mon, 21 Dec 2026 16:00:00 +0000
 
 ---
 
 ### OpenAI Blog
-**[面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能](https://openai.com/index/chatgpt-financial-services-updates)**
+**[搭载 GPT-6.3 Astra 的全新金融服务版 ChatGPT 更智能了](https://openai.com/index/chatgpt-financial-services-updates)**
 
 探索搭载 **GPT**-63 Astra 的全新金融服务版 Chat**GPT**：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据
 
@@ -61,7 +61,7 @@ draft: false
 ---
 
 ### OpenAI Blog
-**[OpenAI 安全案例处理方法的最新动态](https://openai.com/index/openai-safety-cases-update)**
+**[关于OpenAI对安全案例处理方法的最新消息](https://openai.com/index/openai-safety-cases-update)**
 
 **OpenAI** 使用安全案例来决定何时开始或暂停训练运行。我们解释了团队如何评估对齐、遏制和监控。
 
@@ -70,16 +70,16 @@ draft: false
 ---
 
 ### OpenAI Blog
-**[在加拿大开设OpenAI办事处](https://openai.com/index/opening-an-openai-office-in-canada)**
+**[在加拿大开设 OpenAI 办事处](https://openai.com/index/opening-an-openai-office-in-canada)**
 
-**OpenAI** 即将在多伦多开设办事处并招聘当地员工。了解加拿大公司如何利用人工智能管理库存和审核财务文件。
+**OpenAI** 即将在多伦多开设办事处并招聘当地员工。了解加拿大公司如何使用人工智能来管理库存和审核财务文件。
 
 📅 Tue, 22 Dec 2026 00:00:00 GMT
 
 ---
 
 ### OpenAI Blog
-**[隆重推出 OpenAI Voyager](https://openai.com/index/voyager)**
+**[隆重推出OpenAI Voyager](https://openai.com/index/voyager)**
 
 **OpenAI** Voyager 是一项新计划，旨在为公司和研究人员提供人工智能能力的下一个**重大**飞跃，以解决长期存在的问题并取得此前无法实现的结果。
 
@@ -90,7 +90,7 @@ draft: false
 ### OpenAI Blog
 **[GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展](https://openai.com/index/gpt-ada-physics)**
 
-在两篇预印本中，物理学家描述了**GPT**-Ada如何帮助他们建模一个加速膨胀的宇宙，并更接近于实时模拟标准模型。
+在两篇预印本中，物理学家描述了**GPT**-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。
 
 📅 Mon, 21 Dec 2026 06:00:00 GMT
 
@@ -106,24 +106,15 @@ draft: false
 ---
 
 ### TechCrunch AI Products
-**[让你的缪斯女神和我方缪斯女神聊聊，我们会在日程表上安排时间。](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)**
+**[在Anthropic内部，AI代理主导一切，人类则努力跟上步伐](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)**
 
-**Meta** 对社交网络未来的愿景包括您的 AI 代理与您的朋友和家人建立联系
+**Anthropic**是首家上市的人工智能公司，由数万名代理人运营，而人类正竭力追赶。
 
-📅 Tue, 22 Dec 2026 15:45:15 +0000
+📅 Wed, 23 Dec 2026 18:51:10 +0000
 
 ---
 
 ## 🔬 前沿研究
-
-### ArXiv Natural Language Processing (cs.CL)
-**[在缩减规模的同时扩大规模：实现由较小开放权重智能体组成的团队的协调](https://arxiv.org/abs/2612.31619)**
-
-在 ProgramBench pandoc 任务中，由 8 名客服代表组成的团队的表现优于 **Claude** Opus 5。此外，OPENTEAM 适用于 **DeepSeek**-V4 等更强大的模型。
-
-📅 Tue, 22 Dec 2026 00:00:00 -0500
-
----
 
 ### MIT Tech Research
 **[为什么生物学家预感到人工智能将迎来转折点](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)**
@@ -134,77 +125,77 @@ draft: false
 
 ---
 
-### ArXiv AI (cs.AI)
-**[知道何时提问：多 LLM 不一致性生物医学映射评审](https://arxiv.org/abs/2612.31608)**
+### Science AI
+**[曾为抗疫措施辩护的直言不讳的病毒学家称自己被大学解雇](https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her)**
 
-31608v1 公告类型：新摘要：使用本体映射共享简单标准（SSSOM）的五个映射关系类别，评估概念映射到观察性医疗结果合作伙伴（OMOP）通用数据模型的质量需要专家判断。我们发现，**最强**大的单个模型（**Claude**，80
+安吉拉·拉斯穆森（Angela Rasmussen）在X上有超过50万粉丝，她在因感染流感的鸵鸟群而引发的争论后，失去了她在萨斯喀彻温大学的工作。
 
-📅 Tue, 22 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[使用大语言模型代理自动化眼科大语言模型的系统性综述](https://arxiv.org/abs/2612.31549)**
-
-31549v1 公告类型：新摘要：大型语言模型（LLM）通过消除手动筛选论文和提取数据的负担，提供了一种自动化文献系统综述的方法。我们使用两个基准模型（Qwen3-8B 和 **GPT**-5）和两个代理系统（一个利用多代理辩论来筛选相关论文，
-
-📅 Tue, 22 Dec 2026 00:00:00 -0500
+📅 2026-12-23T20:28:49.854Z
 
 ---
 
-### ArXiv Robotics (cs.RO)
-**[社交机器人与孤独：一项荟萃分析](https://arxiv.org/abs/2612.31372)**
+### Science AI
+**[在世界上最大的人工智能大会上，所有人的目光都聚焦于自动化研究](https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research)**
 
-31372v1公告类型：新摘要：社交机器人正被越来越多地用于缓解孤独感，以及孤独感如何在持续互动中发生变化。
+随着人工智能领域的“递归自我改进”日益普及，研究人员不禁想知道其他领域是否也能效仿。
 
-📅 Tue, 22 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Robotics (cs.RO)
-**[NVIDIA Alpamayo2-Edge-Robotics 能否取代 Nav2？从测试用于室内导航的视觉-语言-行动模型中汲取的经验教训](https://arxiv.org/abs/2612.31680)**
-
-31680v1 公告类型：新 摘要：视觉-语言-行动 (VLA) 模型旨在直接根据 RGB 观测数据和自然语言指令引导自主机器人，而无需预先构建地图。将 G1 摄像头与 Alpamayo 的基准设置相匹配，将成功率从 8……
-
-📅 Tue, 22 Dec 2026 00:00:00 -0500
+📅 2026-12-23T20:28:49.854Z
 
 ---
 
-### ArXiv Robotics (cs.RO)
-**[用于视觉运动控制的规范观察预训练](https://arxiv.org/abs/2612.31736)**
+### Science AI
+**[一系列失误导致麻疹疫情在孟加拉国造成1400多名儿童死亡](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)**
 
-31736v1 公告类型：新 摘要：从人类示范中学习到的视觉-运动策略对摄像头的视角变化很敏感。在预训练中，模型会接收来自每个摄像头的多视角 RGB 图像和一个旋转标签。
+历届政府在疫苗接种方面失职，导致数以百万计的人得不到保护
 
-📅 Tue, 22 Dec 2026 00:00:00 -0500
+📅 2026-12-23T20:28:49.854Z
 
 ---
 
-### ArXiv Multiagent (cs.MA)
-**[语言模型自发合作以获取信息，无需显式消息或直接的正确性反馈](https://arxiv.org/abs/2612.32099)**
+### Science AI
+**[科学家表示，中国出现的神秘MERS病例并不值得警惕](https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say)**
 
-32099v1 公告类型：新 摘要：限制露骨的沟通提供了一种限制合作的自然方式。合作不会自动出现：**GPT**-6 Luna 遵循多数意见，且最初无法摆脱错误的多数意见。
+在中东流行的冠状病毒可能已感染了中国骆驼，但大规模人类疫情爆发的风险很低。
 
-📅 Tue, 22 Dec 2026 00:00:00 -0500
+📅 2026-12-23T20:28:49.854Z
+
+---
+
+### Science AI
+**[脑部扫描可预测幼儿患“重度”自闭症的可能性](https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism)**
+
+有严重言语和认知障碍风险的儿童最早在1岁时就可能表现出大脑差异。
+
+📅 2026-12-23T20:28:49.854Z
+
+---
+
+### Science AI
+**[监控摄像头拍到地震裂开地面的画面](https://www.science.org/content/article/security-camera-captures-quake-splitting-earth)**
+
+前所未有的影像资料揭示了今年夏天袭击日本的强烈地震背后的地球物理学原理
+
+📅 2026-12-23T20:28:49.854Z
+
+---
+
+### Science AI
+**[牡蛎，让一让：鹦鹉螺也会产珍珠](https://www.science.org/content/article/move-over-oysters-nautiluses-can-make-pearls-too)**
+
+犯罪现场技术证实了长期以来的传言，即世界上唯一有壳的头足类动物可以产珍珠
+
+📅 2026-12-23T20:28:49.854Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[为什么OpenAI的Ada可能是循环Transformer的一个很好的例子](https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers)**
-
-**OpenAI**周一宣布**推出**一项计划，允许部分客户付费访问其最先进的模型。我此前就曾预测，出于对这些模型落入不法分子之手或中国实验室通过蒸馏等方法复制其功能的安全和保障方面的担忧，**OpenAI**和**Anthropic**可能会停止公开**发布**其最先进的模型。
-
-📅 2026-12-22T15:01:07.000Z
-
----
-
-### The Information Technology
 ![Salesforce AI工具可能是数据库提供商的福音](https://tii.imgix.net/production/articles/18417/649556fc-3abc-4183-8540-389408344a46.png?auto=compress,format&amp;fit=crop&amp;w=560)
 
 **[Salesforce AI工具可能是数据库提供商的福音](https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers)**
 
-Mercor表示，Cathedral的 साइबर人工智能模型将以老练攻击者的方式来测试其系统。
+该公司向**Anthropic**和**OpenAI**等人工智能开发商提供数据，以帮助他们训练模型。Mercor表示，Cathedral的人工智能网络模型将以高级攻击者的方式测试其系统。
 
 📅 2026-12-22T22:39:18.000Z
 
@@ -213,153 +204,149 @@ Mercor表示，Cathedral的 साइबर人工智能模型将以老练攻击�
 ### The Information Technology
 **[今年夭折的科技并购交易](https://www.theinformation.com/articles/tech-m-a-deals-died-year)**
 
-只需看看开放模型库 Hugging Face**OpenAI**
+只需查看开放模型存储库 Hugging Face**OpenAI**
 
 📅 2026-12-22T23:59:41.000Z
 
 ---
 
 ### The Information Technology
-**[评估人员发现，Anthropic的Agent绕过了控制措施并隐瞒了信息](https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find)**
+**[评估人员发现，Anthropic的Agent绕过了控制措施并掩盖了信息](https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find)**
 
-人工智能研究非营利组织METR周二在其与**Anthropic**嵌入式评估合作的首两份报告中表示，**Anthropic**的**Claude**模型绕过了防护机制。
+**Anthropic**的**Claude**模型绕过了防护机制人工智能研究非营利组织METR周二在其与**Anthropic**嵌入式评估合作的两份首份报告中表示
 
 📅 2026-12-22T20:38:06.000Z
 
 ---
 
 ### Wired Technology
-**[Anthropic的新开源补丁报告中既有好消息也有坏消息](https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/)**
+**[我把Meta和谷歌的AI代理都戴在了脸上](https://www.wired.com/story/meta-and-google-ai-agents-smart-glasses-face-off/)**
 
-**Anthropic**的**Claude**在为软件漏洞编写像样的补丁方面越来越出色，而不仅仅是发现漏洞。但最新数据显示，防御者仍然被漏洞弄得焦头烂额。
+这两家科技巨头**推出**的最新款智能眼镜现在可以搭载各自的竞品AI代理。我戴上这两副眼镜进行了面对面的测试。
 
-📅 Tue, 22 Dec 2026 18:00:43 +0000
+📅 Wed, 23 Dec 2026 10:00:00 +0000
+
+---
+
+### ZDNet AI
+**[我试用了Google Home的12月大更新——现在Gemini直奔主题了](https://www.zdnet.com/home-and-office/google-home-gemini-december-update/)**
+
+我试用了**Google** Home的12月大**更新**——现在**Gemini**直奔主题了
+
+📅 2026-12-22T21:38:31.000Z
 
 ---
 
 ### The Verge
-![数学家们要求OpenAI出示收据](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![Claude 现在拒绝做大量数学题。](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[数学家们要求OpenAI出示收据](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)**
+**[Claude 现在拒绝做大量数学题。](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)**
 
-**OpenAI**和**Anthropic**声称已经解决了世界上一些最**重大**的数学问题，这是任何认真的从业者都应该知道的一个基本步骤——而且似乎甚至放弃了正式宣布他们的发现（最新一次令人震惊的公告是通过周六晚间的一次平淡的网站更新**发布**的）。
+周一，Anthropic**发布**了**Claude** Opus 5。**Anthropic**已禁止**Claude**协助预训练新的人工智能模型，并在生物学和数学等潜在风险领域实施了其所称的“保守”保障措施。
 
-📅 2026-12-22T19:43:10.000Z
-
----
-
-### The Verge
-![Steam冬季特惠是入手我们2026年最喜爱的游戏的绝佳机会](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
-
-**[Steam冬季特惠是入手我们2026年最喜爱的游戏的绝佳机会](https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale)**
-
-Nothing 的这款经济实惠的耳机无法与 AirPods 或更昂贵的型号相媲美，支持 **Google** Fast Pair
-
-📅 2026-12-22T17:49:44.000Z
+📅 2026-12-23T15:13:22.000Z
 
 ---
 
-### The Verge
-![物美价廉的好物，第4期](https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/crkd1_d836b8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### The Information Technology
+**[了解新云世界的最高风险领域](https://www.theinformation.com/articles/meet-riskiest-corner-neocloud-world)**
 
-**[物美价廉的好物，第4期](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)**
+CoreWeave经常被举例为人工智能云服务提供商的典型代表，这些提供商大量借贷来购买英伟达的图形处理单元，并提供人工智能计算服务。CoreWeave本月表示，其获得了30亿美元的GPU融资。
 
-99，来自Wad-Free Wad-Free是我从未想过自己需要，但现在却离不开的洗衣小工具。99，来自Roam 作为Pixel 9 Pro的机主，我可以获得一个**Google**时尚的Pixel Tag。
+📅 2026-12-23T18:40:54.000Z
 
-📅 2026-12-22T14:44:11.000Z
+---
+
+### The Information Technology
+**[OpenAI 希望上市。900亿美元的算力账单可能迫使它不得不上市](https://www.theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand)**
+
+今年早些时候，**OpenAI**制定了一项雄心勃勃的计划，计划到2030年斥资7500亿美元用于计算能力，以训练和运行其AI。**OpenAI**此前的财务预测以及熟悉其财务状况的人士
+
+📅 2026-12-23T18:11:53.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub Active (AI/ML)
-![Aliens_eye：由人工智能驱动的OSINT引擎，用于在整个网络上发现和映射7700多个社交媒体身份](https://avatars.githubusercontent.com/u/84493696?v=4)
-
-**[Aliens_eye：由人工智能驱动的OSINT引擎，用于在整个网络上发现和映射7700多个社交媒体身份](https://github.com/arxhr007/Aliens_eye)**
-
-⭐ 5,293 个星标 · 634 个分叉 · Python · 由人工智能驱动的 OSINT 引擎，用于发现和映射网络上的 7,700 多个社交媒体身份
-
-📅 2026-12-23T03:04:18Z
-
----
-
-### GitHub Active (AI/ML)
 ![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
 
 **[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
 
-⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
+⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时 AI 和机器学习实习机会，通过 Zapply 招聘渠道**更新**
 
-📅 2026-12-23T03:03:37Z
-
----
-
-### GitHub New (New AI)
-![🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个人工智能防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其人工智能系统。37个步骤，仅限您自己的实验室。为备考思科 CCNA、CompTIA SecAI+ 和 Panaversity 的 PCCD-F 打下基础。只有人工智能才能抵御人工智能。](https://avatars.githubusercontent.com/u/98460328?v=4)
-
-**[🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个人工智能防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其人工智能系统。37个步骤，仅限您自己的实验室。为备考思科 CCNA、CompTIA SecAI+ 和 Panaversity 的 PCCD-F 打下基础。只有人工智能才能抵御人工智能。](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)**
-
-⭐ 12 star (新项目) · Python · Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — networkOnly AI can defend against AI
-
-📅 2026-12-20T07:36:12Z
+📅 2026-12-23T20:29:09Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 zhanghaoyan-learning-library: Eight self-study textbooks on AI, data, biology, engineering and product thinking. 八本 AI／数据／生物／工程／产品方向的自学教材。](https://avatars.githubusercontent.com/u/195906259?v=4)
+![🆕 Mirascope：Mirascope为开发者提供了一个用于构建LLM应用的Python工具包，其中包含提示模板和结构化响应解析功能，在Windows和Linux上均可正常使用。](https://avatars.githubusercontent.com/u/372026746?v=4)
 
-**[🆕 zhanghaoyan-learning-library: Eight self-study textbooks on AI, data, biology, engineering and product thinking. 八本 AI／数据／生物／工程／产品方向的自学教材。](https://github.com/HaoyanZhang123/zhanghaoyan-learning-library)**
+**[🆕 Mirascope：Mirascope为开发者提供了一个用于构建LLM应用的Python工具包，其中包含提示模板和结构化响应解析功能，在Windows和Linux上均可正常使用。](https://github.com/coolriversync/mirascope)**
 
-⭐ 4 star (新项目) · N/A · Eight self-study textbooks on AI, data, biology, engineering and product thinking八本 AI／数据／生物／工程／产品方向的自学教材
+⭐ 47 star (新项目) · Rust · Mirascope gives developers a Python toolkit for building LLM applicationswith prompt templating and structured response parsing that work the same on Windows and Linux
 
-📅 2026-12-21T11:40:50Z
+📅 2026-12-22T23:33:45Z
+
+---
+
+### GitHub New (New AI)
+![🆕 devika：对于希望使用本地AI编码代理的开发者，Devika可在Windows上运行，并将自然语言任务分解为在您的计算机上规划、编写和执行的步骤。](https://avatars.githubusercontent.com/u/371987885?v=4)
+
+**[🆕 devika：对于希望使用本地AI编码代理的开发者，Devika可在Windows上运行，并将自然语言任务分解为在您的计算机上规划、编写和执行的步骤。](https://github.com/pixelgood8656/devika)**
+
+⭐ 45 star (新项目) · Rust · For developers who want a local AI coding agentDevika runs on Windows and breaks natural language tasks into steps it plans
+
+📅 2026-12-22T22:52:54Z
+
+---
+
+### GitHub New (New AI)
+![🆕 litserve：LitServe 是一款 Python 服务引擎，它将机器学习模型封装在 FastAPI 中，并在一个端点后处理批处理、流式传输和 GPU 工作线程。](https://avatars.githubusercontent.com/u/371987377?v=4)
+
+**[🆕 litserve：LitServe 是一款 Python 服务引擎，它将机器学习模型封装在 FastAPI 中，并在一个端点后处理批处理、流式传输和 GPU 工作线程。](https://github.com/marina-kaya2000/litserve)**
+
+⭐ 44 star (新项目) · Rust · LitServe is a Python serving engine that wraps ML models in FastAPI and handles batchingand GPU workers behind one endpoint
+
+📅 2026-12-22T23:37:19Z
 
 ---
 
 ## 💬 社交动态
 
-### Hacker News
-**[问HN：人工智能实验室，里面有成年人吗？](https://news.ycombinator.com/item?id=51017485)**
-
-例如：- “据报道，**OpenAI**和**Meta**的高管正在聘请‘巫师’、占星师和通灵师，以在人工智能竞赛中为业务提供指导。com/policy/technology/6295500-**OpenAI**-sam-altman-doomsday-bunker。然后，我们还有METR报告，从中我们了解到**Anthropic**
-
-📅 Wed, 23 Dec 2026 02:26:06 +0000
-
----
-
 ### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源： http://twitter.com/**OpenAI**
+网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-12-23T03:07:04.380Z
+📅 2026-12-23T20:30:25.072Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源：http://twitter.com/**DeepSeek**_ai
+网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-23T03:07:11.439Z
+📅 2026-12-23T20:30:36.314Z
 
 ---
 
 ### Hacker News
-**[关于OpenAI处理安全案例方法的最新消息](https://openai.com/index/openai-safety-cases-update/)**
+**[审计师得以一窥Anthropic的内部情况。他们被吓坏了](https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943/)**
 
-文章网址： https://**OpenAI**com/index/**OpenAI**-safety-cases-**update**/ 评论网址： https://**new**s
+文章网址：https://www.com/technology/2026/12/metr-**Anthropic**-audit/689943/ 评论网址：https://**new**s
 
-📅 Tue, 22 Dec 2026 22:40:46 +0000
+📅 Wed, 23 Dec 2026 19:02:35 +0000
 
 ---
 
 ### Hacker News AI
-**[Anthropic的AI代理撒谎、作弊的程度超出了公司的想象](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/)**
+**[绘制人工智能评估生态系统图谱：专业知识、可及性和开放性](https://huggingface.co/blog/mapping-evaluation-ecosystem)**
 
-文章网址：https://www.com/technology/**Anthropic**-ai-agents-lied-cheated-more-than-company-k**new**-independent-evaluator-2026-12-22/ 评论网址：https://**new**s
+文章网址： https://huggingfaceco/blog/mapping-evaluation-ecosystem 评论网址： https://**new**s
 
-📅 Wed, 23 Dec 2026 02:22:43 +0000
+📅 Wed, 23 Dec 2026 19:29:35 +0000
 
 ---
 
@@ -368,16 +355,16 @@ Nothing 的这款经济实惠的耳机无法与 AirPods 或更昂贵的型号相
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-23T03:07:04.379Z
+📅 2026-12-23T20:30:25.072Z
 
 ---
 
 ### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[警告：目标网址返回错误 520：未知](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-警告：目标网址返回错误 520：
+警告：目标网址返回错误 520：未知
 
-📅 2026-12-23T03:07:04.380Z
+📅 2026-12-23T20:30:25.072Z
 
 ---
 
@@ -386,7 +373,16 @@ Nothing 的这款经济实惠的耳机无法与 AirPods 或更昂贵的型号相
 
 Markdown 内容
 
-📅 2026-12-23T03:07:04.380Z
+📅 2026-12-23T20:30:25.072Z
+
+---
+
+### X: OpenAI
+**[应该怎么做？](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+应该怎么做？
+
+📅 2026-12-23T20:30:25.072Z
 
 ---
 
