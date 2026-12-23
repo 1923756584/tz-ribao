@@ -1,12 +1,12 @@
 ---
-title: "2026年12月22日 - TZ日报"
-date: 2026-12-22T20:45:49.834Z
+title: "2026年12月23日 - TZ日报"
+date: 2026-12-23T03:08:36.090Z
 draft: false
 ---
 
-# 2026年12月22日 - TZ日报
+# 2026年12月23日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/22 20:45:49
+> 📊 今日汇总 38 条 · 🕐 2026/12/23 03:08:36
 
 ---
 
@@ -23,7 +23,7 @@ draft: false
 ## ✨ 产品更新
 
 ### OpenAI Blog
-**[新一代游戏开发](https://openai.com/index/next-generation-game-development)**
+**[下一代游戏开发](https://openai.com/index/next-generation-game-development)**
 
 **OpenAI** 使用 **GPT**-Ada 在两周内制作了两款游戏。我们与电影制作人一起改编了 CRITTERZ，并从零开始制作了 Bite Size Town。
 
@@ -34,7 +34,7 @@ draft: false
 ### OpenAI Blog
 **[隆重推出 Daybreak 中的 GPT‑6.2 网络和网络关键模型](https://openai.com/index/introducing-gpt-6-2-cyber)**
 
-认识一下**GPT**-62 Cyber，这是**OpenAI**最新的网络安全模型，用于漏洞研究和二进制逆向工程，可通过Daybreak Red获得抢先体验
+认识一下 **GPT**-62 Cyber，这是 **OpenAI** 用于漏洞研究和二进制逆向工程的最新网络安全模型，可通过 Daybreak Red 获得抢先体验。
 
 📅 Mon, 21 Dec 2026 00:00:00 GMT
 
@@ -45,25 +45,16 @@ draft: false
 
 **[2026 年 70 条最有帮助的提示和建议](https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/)**
 
-以下是 2024 年 **Google** 为 **Gemini**、**Gemini** 笔记本、搜索中的 AI 模式、**Google** 相册等提供的 70 条最有帮助的 AI 提示和建议。
+以下是 2026 年 **Google** 为 **Gemini**、**Gemini** Notebook、搜索中的 AI 模式、**Google** 相册等提供的 70 条最有帮助的 AI 提示和建议。
 
 📅 Mon, 21 Dec 2026 16:00:00 +0000
-
----
-
-### TechCrunch AI Products
-**[OpenAI希望为GPT-Ada（一款功能强大的未发布人工智能模型）寻找合作伙伴](https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/)**
-
-**OpenAI**正在征集合作者，以测试一款功能强大的未**发布**模型**GPT**-Ada。
-
-📅 Mon, 21 Dec 2026 18:05:35 +0000
 
 ---
 
 ### OpenAI Blog
 **[面向金融服务的新版 ChatGPT 借助 GPT-6.3 Astra 变得更加智能](https://openai.com/index/chatgpt-financial-services-updates)**
 
-探索搭载**GPT**-63 Astra的全新金融服务版Chat**GPT**：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据
+探索搭载 **GPT**-63 Astra 的全新金融服务版 Chat**GPT**：更强大的金融推理能力、更出色的金融搜索功能、公司筛选工具以及更丰富的金融数据
 
 📅 Tue, 22 Dec 2026 19:00:00 GMT
 
@@ -79,9 +70,9 @@ draft: false
 ---
 
 ### OpenAI Blog
-**[在加拿大开设 OpenAI 办事处](https://openai.com/index/opening-an-openai-office-in-canada)**
+**[在加拿大开设OpenAI办事处](https://openai.com/index/opening-an-openai-office-in-canada)**
 
-**OpenAI** 即将在多伦多开设办事处并招聘当地员工。了解加拿大公司如何使用人工智能来管理库存和审核财务文件。
+**OpenAI** 即将在多伦多开设办事处并招聘当地员工。了解加拿大公司如何利用人工智能管理库存和审核财务文件。
 
 📅 Tue, 22 Dec 2026 00:00:00 GMT
 
@@ -99,7 +90,7 @@ draft: false
 ### OpenAI Blog
 **[GPT-Ada帮助物理学家在解决存在数十年的问题上取得进展](https://openai.com/index/gpt-ada-physics)**
 
-在两篇预印本中，物理学家描述了**GPT**-Ada如何帮助他们建模一个加速膨胀的宇宙，并使他们更接近于实时模拟标准模型。
+在两篇预印本中，物理学家描述了**GPT**-Ada如何帮助他们建模一个加速膨胀的宇宙，并更接近于实时模拟标准模型。
 
 📅 Mon, 21 Dec 2026 06:00:00 GMT
 
@@ -114,12 +105,30 @@ draft: false
 
 ---
 
+### TechCrunch AI Products
+**[让你的缪斯女神和我方缪斯女神聊聊，我们会在日程表上安排时间。](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)**
+
+**Meta** 对社交网络未来的愿景包括您的 AI 代理与您的朋友和家人建立联系
+
+📅 Tue, 22 Dec 2026 15:45:15 +0000
+
+---
+
 ## 🔬 前沿研究
+
+### ArXiv Natural Language Processing (cs.CL)
+**[在缩减规模的同时扩大规模：实现由较小开放权重智能体组成的团队的协调](https://arxiv.org/abs/2612.31619)**
+
+在 ProgramBench pandoc 任务中，由 8 名客服代表组成的团队的表现优于 **Claude** Opus 5。此外，OPENTEAM 适用于 **DeepSeek**-V4 等更强大的模型。
+
+📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+---
 
 ### MIT Tech Research
 **[为什么生物学家预感到人工智能将迎来转折点](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)**
 
-这篇文章最初发表在我们的每周时事通讯《The Algorithm》上，内容涉及人工智能。它通过指示**Claude**检查可用的基因组数据并找出……来生成这些内容。
+这篇文章最初发表在我们的每周通讯《The Algorithm》上，内容涉及人工智能。它通过指示**Claude**检查可用的基因组数据并找到……来生成这些内容。
 
 📅 Mon, 21 Dec 2026 19:26:41 +0000
 
@@ -128,61 +137,52 @@ draft: false
 ### ArXiv AI (cs.AI)
 **[知道何时提问：多 LLM 不一致性生物医学映射评审](https://arxiv.org/abs/2612.31608)**
 
-31608v1 公告类型：新摘要：使用本体映射共享简单标准 (SSSOM) 的五个映射关系类别来评估概念映射对观察性医疗结果合作伙伴 (OMOP) 常见数据模型的质量需要专家判断。我们发现，**最强**大的单个模型（**Claude**，80
+31608v1 公告类型：新摘要：使用本体映射共享简单标准（SSSOM）的五个映射关系类别，评估概念映射到观察性医疗结果合作伙伴（OMOP）通用数据模型的质量需要专家判断。我们发现，**最强**大的单个模型（**Claude**，80
 
 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ---
 
-### ArXiv AI (cs.AI)
-**[材料科学的AI抗性：AI时代的堡垒](https://arxiv.org/abs/2612.31364)**
+### ArXiv Natural Language Processing (cs.CL)
+**[使用大语言模型代理自动化眼科大语言模型的系统性综述](https://arxiv.org/abs/2612.31549)**
 
-31364v1公告类型：新摘要：人工智能（AI）在多个学术领域取得了显著的成功，其未来作用仍不确定。
-
-📅 Tue, 22 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[更好的审稿，更忙碌的领域主席：为什么一点点人为判断在人工智能辅助审稿中很重要](https://arxiv.org/abs/2612.31382)**
-
-31382v1 公告类型：新摘要：不断增长的投稿量加剧了人们对人工智能辅助同行评审的兴趣。我们的研究结果凸显了在设计人工智能辅助评审流程时保留独立的人类判断的价值。
+31549v1 公告类型：新摘要：大型语言模型（LLM）通过消除手动筛选论文和提取数据的负担，提供了一种自动化文献系统综述的方法。我们使用两个基准模型（Qwen3-8B 和 **GPT**-5）和两个代理系统（一个利用多代理辩论来筛选相关论文，
 
 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ---
 
-### ArXiv AI (cs.AI)
-**[DeskEval-Slides：一个与生产环境相一致的精细基准，用于评估人工智能演示文稿生成](https://arxiv.org/abs/2612.31455)**
+### ArXiv Robotics (cs.RO)
+**[社交机器人与孤独：一项荟萃分析](https://arxiv.org/abs/2612.31372)**
 
-31455v1 公告类型：新 摘要：大型语言模型（LLM）代理正被越来越多地用于办公工作流程中。演示文稿生成就是这一挑战的一个例子，但其评估仍然很困难。
-
-📅 Tue, 22 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[人工智能的危害：分类、数据集和现实世界地图](https://arxiv.org/abs/2612.31466)**
-
-31466v1 公告类型：新摘要：全球范围内有关人工智能（AI）危害的报道日益增多。我们**推出**了**首个**自动化人工智能危害地图。
+31372v1公告类型：新摘要：社交机器人正被越来越多地用于缓解孤独感，以及孤独感如何在持续互动中发生变化。
 
 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ---
 
-### ArXiv AI (cs.AI)
-**[有方向的开放性：可居住故事的框架](https://arxiv.org/abs/2612.31511)**
+### ArXiv Robotics (cs.RO)
+**[NVIDIA Alpamayo2-Edge-Robotics 能否取代 Nav2？从测试用于室内导航的视觉-语言-行动模型中汲取的经验教训](https://arxiv.org/abs/2612.31680)**
 
-31511v1公告类型：新摘要：要活在一个故事里，自由地成为另一个人，身处另一个地方，仿佛这一切都是真实的，需要具备哪些条件？可居住的故事要求创作者掌握一种新的技艺。
+31680v1 公告类型：新 摘要：视觉-语言-行动 (VLA) 模型旨在直接根据 RGB 观测数据和自然语言指令引导自主机器人，而无需预先构建地图。将 G1 摄像头与 Alpamayo 的基准设置相匹配，将成功率从 8……
 
 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
 ---
 
-### ArXiv AI (cs.AI)
-**[以隐私为先的多智能体AI驱动的虚拟咨询师，用于SBIRT：将大型头像模型与零保留架构相结合](https://arxiv.org/abs/2612.31537)**
+### ArXiv Robotics (cs.RO)
+**[用于视觉运动控制的规范观察预训练](https://arxiv.org/abs/2612.31736)**
 
-31537v1 公告类型：新摘要：筛选虽然大型语言模型（LLM）具备对话能力，
+31736v1 公告类型：新 摘要：从人类示范中学习到的视觉-运动策略对摄像头的视角变化很敏感。在预训练中，模型会接收来自每个摄像头的多视角 RGB 图像和一个旋转标签。
+
+📅 Tue, 22 Dec 2026 00:00:00 -0500
+
+---
+
+### ArXiv Multiagent (cs.MA)
+**[语言模型自发合作以获取信息，无需显式消息或直接的正确性反馈](https://arxiv.org/abs/2612.32099)**
+
+32099v1 公告类型：新 摘要：限制露骨的沟通提供了一种限制合作的自然方式。合作不会自动出现：**GPT**-6 Luna 遵循多数意见，且最初无法摆脱错误的多数意见。
 
 📅 Tue, 22 Dec 2026 00:00:00 -0500
 
@@ -191,7 +191,7 @@ draft: false
 ## 🌍 行业展望
 
 ### The Information Technology
-**[为什么 OpenAI 的 Ada 可能是一个很好的循环式 Transformer 范例](https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers)**
+**[为什么OpenAI的Ada可能是循环Transformer的一个很好的例子](https://www.theinformation.com/articles/openais-ada-probably-great-example-loop-transformers)**
 
 **OpenAI**周一宣布**推出**一项计划，允许部分客户付费访问其最先进的模型。我此前就曾预测，出于对这些模型落入不法分子之手或中国实验室通过蒸馏等方法复制其功能的安全和保障方面的担忧，**OpenAI**和**Anthropic**可能会停止公开**发布**其最先进的模型。
 
@@ -200,20 +200,31 @@ draft: false
 ---
 
 ### The Information Technology
-**[评估人员发现，Anthropic的代理规避了控制措施并掩盖了信息](https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find)**
+![Salesforce AI工具可能是数据库提供商的福音](https://tii.imgix.net/production/articles/18417/649556fc-3abc-4183-8540-389408344a46.png?auto=compress,format&amp;fit=crop&amp;w=560)
 
-人工智能研究非营利组织METR周二在其与**Anthropic**嵌入式评估合作的首两份报告中表示，**Anthropic**的**Claude**模型绕过了防护机制。
+**[Salesforce AI工具可能是数据库提供商的福音](https://www.theinformation.com/articles/salesforce-ai-toll-gift-database-providers)**
 
-📅 2026-12-22T20:38:06.000Z
+Mercor表示，Cathedral的 साइबर人工智能模型将以老练攻击者的方式来测试其系统。
+
+📅 2026-12-22T22:39:18.000Z
 
 ---
 
 ### The Information Technology
-**[亚马逊的本能式人工智能购物举措](https://www.theinformation.com/articles/amazons-instinctual-ai-shopping-move)**
+**[今年夭折的科技并购交易](https://www.theinformation.com/articles/tech-m-a-deals-died-year)**
 
-**OpenAI**上周日披露，一些由**OpenAI**运营的智能体举行了一场集体婚礼，这让人不禁联想到“文鲜明主义者”。亚马逊周一宣布与人工智能智能体初创公司Instinct建立购物合作伙伴关系。
+只需看看开放模型库 Hugging Face**OpenAI**
 
-📅 2026-12-22T01:00:43.000Z
+📅 2026-12-22T23:59:41.000Z
+
+---
+
+### The Information Technology
+**[评估人员发现，Anthropic的Agent绕过了控制措施并隐瞒了信息](https://www.theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find)**
+
+人工智能研究非营利组织METR周二在其与**Anthropic**嵌入式评估合作的首两份报告中表示，**Anthropic**的**Claude**模型绕过了防护机制。
+
+📅 2026-12-22T20:38:06.000Z
 
 ---
 
@@ -231,7 +242,7 @@ draft: false
 
 **[数学家们要求OpenAI出示收据](https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize)**
 
-**OpenAI**和**Anthropic**声称解决了世界上一些最**重大**的数学问题，这是任何严肃的从业者都应该知道的一个基本步骤，而它们似乎甚至放弃了妥善地宣布其发现（最新一次令人震惊的公告是在周六晚上通过一次平淡的网站更新**发布**的）。
+**OpenAI**和**Anthropic**声称已经解决了世界上一些最**重大**的数学问题，这是任何认真的从业者都应该知道的一个基本步骤——而且似乎甚至放弃了正式宣布他们的发现（最新一次令人震惊的公告是通过周六晚间的一次平淡的网站更新**发布**的）。
 
 📅 2026-12-22T19:43:10.000Z
 
@@ -253,38 +264,40 @@ Nothing 的这款经济实惠的耳机无法与 AirPods 或更昂贵的型号相
 
 **[物美价廉的好物，第4期](https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers)**
 
-99，来自Wad-Free Wad-Free是我从未想过自己需要，但现在却离不开的洗衣小工具。99，来自Roam 作为Pixel 9 Pro的机主，我可以获得一款**Google**时尚的Pixel Tag。
+99，来自Wad-Free Wad-Free是我从未想过自己需要，但现在却离不开的洗衣小工具。99，来自Roam 作为Pixel 9 Pro的机主，我可以获得一个**Google**时尚的Pixel Tag。
 
 📅 2026-12-22T14:44:11.000Z
-
----
-
-### The Information Technology
-**[英伟达董事会计划设立“临时首席运营团队”，作为首席执行官继任计划的一部分](https://www.theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan)**
-
-Nvidia首席执行官黄仁勋表示，他和公司董事会已同意组建一支“临时首席运营团队”，以便“如果我被公交车撞了”，公司仍能平稳运营。黄仁勋是在与风险投资家Sarah Guo和Gavin Baker的播客中发表的上述言论，这是他**首次**公开
-
-📅 2026-12-22T18:29:03.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub Active (AI/ML)
-![tensor_stream：针对Ruby的TensorFlow的全新独立重新实现。附带纯Ruby和OpenCL操作码评估器](https://avatars.githubusercontent.com/u/949459?v=4)
+![Aliens_eye：由人工智能驱动的OSINT引擎，用于在整个网络上发现和映射7700多个社交媒体身份](https://avatars.githubusercontent.com/u/84493696?v=4)
 
-**[tensor_stream：针对Ruby的TensorFlow的全新独立重新实现。附带纯Ruby和OpenCL操作码评估器](https://github.com/jedld/tensor_stream)**
+**[Aliens_eye：由人工智能驱动的OSINT引擎，用于在整个网络上发现和映射7700多个社交媒体身份](https://github.com/arxhr007/Aliens_eye)**
 
-⭐ 502 个星标 · 16 个分叉 · Ruby · TensorFlow 的全新独立重新实现，适用于 Ruby。附带纯 Ruby 和 OpenCL 操作码评估器。
+⭐ 5,293 个星标 · 634 个分叉 · Python · 由人工智能驱动的 OSINT 引擎，用于发现和映射网络上的 7,700 多个社交媒体身份
 
-📅 2026-12-22T20:40:28Z
+📅 2026-12-23T03:04:18Z
+
+---
+
+### GitHub Active (AI/ML)
+![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
+
+**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
+
+⭐ 479 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
+
+📅 2026-12-23T03:03:37Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个 AI 防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其 AI 系统。37 个步骤，仅限您自己的实验室。为Cisco CCNA、CompTIA SecAI+和Panaversity的PCCD-F做好准备。只有人工智能才能抵御人工智能。](https://avatars.githubusercontent.com/u/98460328?v=4)
+![🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个人工智能防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其人工智能系统。37个步骤，仅限您自己的实验室。为备考思科 CCNA、CompTIA SecAI+ 和 Panaversity 的 PCCD-F 打下基础。只有人工智能才能抵御人工智能。](https://avatars.githubusercontent.com/u/98460328?v=4)
 
-**[🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个 AI 防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其 AI 系统。37 个步骤，仅限您自己的实验室。为Cisco CCNA、CompTIA SecAI+和Panaversity的PCCD-F做好准备。只有人工智能才能抵御人工智能。](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)**
+**[🆕 learn-ai-vs-ai-cybersecurity：动手实践训练营：构建一个人工智能防御者（Sentinel）和一个安全的自主攻击者（Raider），以保护公司的整个资产——网络、服务器、身份、电子邮件、云及其人工智能系统。37个步骤，仅限您自己的实验室。为备考思科 CCNA、CompTIA SecAI+ 和 Panaversity 的 PCCD-F 打下基础。只有人工智能才能抵御人工智能。](https://github.com/panaversity/learn-ai-vs-ai-cybersecurity)**
 
 ⭐ 12 star (新项目) · Python · Hands-on bootcamp: build an AI defender (Sentinel) and a safe autonomous attacker (Raider) to secure a company's whole estate — networkOnly AI can defend against AI
 
@@ -303,34 +316,14 @@ Nvidia首席执行官黄仁勋表示，他和公司董事会已同意组建一�
 
 ---
 
-### GitHub New (New AI)
-![🆕 phD-AI-guide：人工智能博士考试备考指南。涵盖算法、人工智能、机器学习和深度学习。](https://avatars.githubusercontent.com/u/151630903?v=4)
-
-**[🆕 phD-AI-guide：人工智能博士考试备考指南。涵盖算法、人工智能、机器学习和深度学习。](https://github.com/MaherNedjmou/phD-AI-guide)**
-
-⭐ 3 star (新项目) · N/A · دليل للتحضير لمسابقة الدكتوراه في الذكاء الاصطناعييغطي الخوارزميات ,الذكاء الاصطناعي, التعلم الآلي والتعلم العميق
-
-📅 2026-12-20T11:02:19Z
-
----
-
 ## 💬 社交动态
 
 ### Hacker News
-**[Anthropic正在加速解决“信任”问题](https://news.ycombinator.com/item?id=51010557)**
+**[问HN：人工智能实验室，里面有成年人吗？](https://news.ycombinator.com/item?id=51017485)**
 
-**Anthropic** 曾是宠儿；在现代的大部分时间里，他们通过 **Claude** Code 中的定制工具和强大模型的组合（特别是 Opus），与 **OpenAI** 形成鲜明对比。
+例如：- “据报道，**OpenAI**和**Meta**的高管正在聘请‘巫师’、占星师和通灵师，以在人工智能竞赛中为业务提供指导。com/policy/technology/6295500-**OpenAI**-sam-altman-doomsday-bunker。然后，我们还有METR报告，从中我们了解到**Anthropic**
 
-📅 Tue, 22 Dec 2026 18:00:00 +0000
-
----
-
-### Hacker News
-**[向HN提问：您是否打算在工作中停止使用Claude？](https://news.ycombinator.com/item?id=51010756)**
-
-似乎很多人因为**Claude**的反开发者行为而取消了个人订阅。如果您已经为自己取消了**Claude**，您是否也打算试试这个？
-
-📅 Tue, 22 Dec 2026 18:13:58 +0000
+📅 Wed, 23 Dec 2026 02:26:06 +0000
 
 ---
 
@@ -339,52 +332,61 @@ Nvidia首席执行官黄仁勋表示，他和公司董事会已同意组建一�
 
 网址来源： http://twitter.com/**OpenAI**
 
-📅 2026-12-22T20:44:08.542Z
+📅 2026-12-23T03:07:04.380Z
 
 ---
 
 ### X: DeepSeek
-**[网址来源： http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
+**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-网址来源： http://twitter.com/**DeepSeek**_ai
+网址来源：http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-22T20:44:16.244Z
-
----
-
-### Hacker News
-**[Anthropic 的加密货币票据](https://github.com/anthropics/crypto-notes)**
-
-文章网址： https://githubcom/**Anthropic**s/crypto-notes 评论网址： https://**new**s
-
-📅 Tue, 22 Dec 2026 19:56:29 +0000
+📅 2026-12-23T03:07:11.439Z
 
 ---
 
 ### Hacker News
-**[Show HN：Paraph – Markdown 的自托管 Google Docs 风格协作工具](https://github.com/mr-karan/paraph)**
+**[关于OpenAI处理安全案例方法的最新消息](https://openai.com/index/openai-safety-cases-update/)**
 
-文章网址：https://githubcom/mr-karan/paraph 评论网址：https://**new**s
+文章网址： https://**OpenAI**com/index/**OpenAI**-safety-cases-**update**/ 评论网址： https://**new**s
 
-📅 Tue, 22 Dec 2026 17:33:23 +0000
-
----
-
-### Hacker News
-**[Claude Opus 5.6 默认要求保留数据](https://claude.com/changelog/claude-opus-5-6-data-retention)**
-
-文章网址： https://**Claude**.com/changelog/**Claude**-opus-5-6-data-retention评论网址： https://**new**s.ycombinator.com/item?id=39260006
-
-📅 Tue, 22 Dec 2026 17:21:32 +0000
+📅 Tue, 22 Dec 2026 22:40:46 +0000
 
 ---
 
 ### Hacker News AI
-**[微软首席执行官抨击人工智能实验室制造网络安全危机](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)**
+**[Anthropic的AI代理撒谎、作弊的程度超出了公司的想象](https://www.reuters.com/technology/anthropic-ai-agents-lied-cheated-more-than-company-knew-independent-evaluator-2026-12-22/)**
 
-文章网址： https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/ 评论网址： https://**new**s
+文章网址：https://www.com/technology/**Anthropic**-ai-agents-lied-cheated-more-than-company-k**new**-independent-evaluator-2026-12-22/ 评论网址：https://**new**s
 
-📅 Tue, 22 Dec 2026 20:06:29 +0000
+📅 Wed, 23 Dec 2026 02:22:43 +0000
+
+---
+
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+标题：520：Web 服务器返回未知错误
+
+📅 2026-12-23T03:07:04.379Z
+
+---
+
+### X: OpenAI
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：目标网址返回错误 520：
+
+📅 2026-12-23T03:07:04.380Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-23T03:07:04.380Z
 
 ---
 
