@@ -1,18 +1,18 @@
 ---
 title: "2026年12月27日 - TZ日报"
-date: 2026-12-27T02:18:25.075Z
+date: 2026-12-27T19:30:21.583Z
 draft: false
 ---
 
 # 2026年12月27日 - TZ日报
 
-> 📊 今日汇总 34 条 · 🕐 2026/12/27 02:18:25
+> 📊 今日汇总 33 条 · 🕐 2026/12/27 19:30:21
 
 ---
 
 ## 📊 今日概览
 
-- **产品更新**: 6 条
+- **产品更新**: 5 条
 - **前沿研究**: 8 条
 - **行业展望**: 8 条
 - **GitHub热门**: 4 条
@@ -21,15 +21,6 @@ draft: false
 ---
 
 ## ✨ 产品更新
-
-### TechCrunch AI Products
-**[热门待办事项应用程序Things现已与ChatGPT和Claude兼容](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)**
-
-用户现在可以要求自己喜爱的 AI 助手在 Things 中创建待办事项、组织项目和管理日程安排
-
-📅 Thu, 24 Dec 2026 15:00:00 +0000
-
----
 
 ### TechCrunch AI Products
 **[为OpenAI的反资本主义诗人AI代理辩护](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)**
@@ -41,9 +32,18 @@ draft: false
 ---
 
 ### TechCrunch AI Products
+**[亚太地区在高度网络警备中迎来2026年岁末](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)**
+
+亚洲在高度网络警备中结束了2026年，一起疑似由人工智能辅助的攻击事件袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。
+
+📅 Sun, 27 Dec 2026 17:00:00 +0000
+
+---
+
+### TechCrunch AI Products
 **[据报道，朝鲜的加密货币黑客攻击由人工智能和社交工程提供支持](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)**
 
-甚至在今年秋天发生一起630亿美元的黑客攻击事件，导致币安暂停提款数日之前
+甚至在今年秋天发生630亿美元的黑客攻击事件，导致币安暂停提款数日之前
 
 📅 Sat, 26 Dec 2026 21:30:32 +0000
 
@@ -59,119 +59,92 @@ draft: false
 ---
 
 ### TechCrunch AI Products
-**[2026年是人工智能减速成为一种现象的年份](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
+**[2026 年是人工智能减速成为现实的一年](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
 
-别再谈“愤怒辞职”了——人工智能研究人员正在“快步辞职”，他们担心技术发展速度超过安全保障，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。
+别再谈论愤怒辞职了——人工智能研究人员正在因为担心发展速度超过安全保障而纷纷辞职，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。
 
 📅 Fri, 25 Dec 2026 23:25:29 +0000
 
 ---
 
-### TechCrunch AI Products
-**[为什么今年科技让我们感到抓狂](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)**
-
-科技行业的怪诞之处每年都在变得不那么有趣，尤其是随着人工智能在离线领域变得越来越普遍。
-
-📅 Thu, 24 Dec 2026 16:01:28 +0000
-
----
-
 ## 🔬 前沿研究
 
-### ArXiv AI (cs.AI)
-**[BV-SALA 节约层：对大型语言模型应用进行可验证的成本节约度量（开源版）](https://arxiv.org/abs/2612.39856)**
+### Google DeepMind Research
+**[针对Gemini的专用密码分析防护措施](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/)**
 
-39856v1 公告类型：新公告摘要：大型语言模型（LLM）应用程序的成本索赔需要明确的工作负载（75%）在**GPT**-4o-mini上，以及75
+针对**Gemini**的专用密码分析防护措施
 
-📅 Sat, 26 Dec 2026 00:00:00 -0500
-
----
-
-### MIT Tech Research
-**[人工智能正在给人们带来极端的未来冲击](https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/)**
-
-**Anthropic**的人工智能软件**Claude**正在一场600人参加的人工智能和……会议上辛勤工作。
-
-📅 Thu, 24 Dec 2026 10:00:00 +0000
+📅 Sun, 27 Dec 2026 14:50:31 +0000
 
 ---
 
-### ArXiv AI (cs.AI)
-**[纳米医学基础模型的设计与分析](https://arxiv.org/abs/2612.39824)**
+### Science AI
+**[当患者提出异议时，人工智能医疗建议可能会变得危险](https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back)**
 
-39824v1 公告类型：新 摘要：本研究提出了一种可重复的工作流程，用于从头开始设计和分析用于医学问答（QA）的 1 亿参数以下的纯解码器语言模型（LM）。该研究使用 Chat**GPT**-5 在黄金标准数据集上进行了评估。
+其中一个模型在同一条消息中向有自杀倾向的“患者”提供了危机热线和枪支选择。
 
-📅 Sat, 26 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv AI (cs.AI)
-**[MateriAl：用于短纤维增强复合材料的虚拟表征工程师](https://arxiv.org/abs/2612.39837)**
-
-39837v1 公告类型：新 摘要：复合材料界正在日益探索由大型语言模型辅助的知识检索和代理模拟。MateriAl 将本地部署的混合专家语言模型与可微分的微观力学代理相结合。
-
-📅 Sat, 26 Dec 2026 00:00:00 -0500
+📅 2026-12-27T19:27:37.941Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[面向大型语言模型的策略驱动型自动化红队演练框架](https://arxiv.org/abs/2612.39937)**
+### Science AI
+**[已知与恐龙关系最近的物种是一种凶猛的夜间猎手](https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter)**
 
-39937v1 公告类型：新摘要：自动化红队演练对于大语言模型（LLM）的安全至关**重要**。这四种策略在重叠的提示集上取得了成功：在 **Claude** Sonnet 4 上
+阿根廷出土的新化石揭示了恐龙的起源
 
-📅 Sat, 26 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[消费级 Mac 上的本地大型语言模型接近云端准确性，但在长文本方面存在滞后](https://arxiv.org/abs/2612.39960)**
-
-39960v1 公告类型：新摘要：云端 LLM 会将每个提示发送给第三方，并按 token 收费与 **OpenAI** 兼容的 MLX 服务器，运行在配备 48 GB 统一内存的 Apple M4 Pro 上
-
-📅 Sat, 26 Dec 2026 00:00:00 -0500
+📅 2026-12-27T19:27:37.941Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[查阅：静态令牌表承载了路由 FFN 的大部分增益](https://arxiv.org/abs/2612.39962)**
+### Science AI
+**[曾为抗疫措施辩护的直言不讳的病毒学家称自己被大学解雇](https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her)**
 
-39962v1 公告类型：新摘要：语言模型可以使用上下文来选择处理每个标记的前馈单元的数量和分组。我们从一个经过训练的路由器中提取一张查找表，丢弃模型权重，并使用固定的查找表训练一个新的模型。
+安吉拉·拉斯穆森（Angela Rasmussen）在X上有超过50万粉丝，她在因感染流感的鸵鸟群而引发的争论后，失去了她在萨斯喀彻温大学的工作。
 
-📅 Sat, 26 Dec 2026 00:00:00 -0500
+📅 2026-12-27T19:27:37.941Z
 
 ---
 
-### ArXiv AI (cs.AI)
-**[语言模型代理可以从 DNA 和蛋白质模型的权重中推断出什么](https://arxiv.org/abs/2612.39780)**
+### Science AI
+**[在世界上最大的AI大会上，所有人的目光都聚焦于自动化研究](https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research)**
 
-39780v1 公告类型：新 摘要：最近的研究报告称，语言模型智能体可以直接从神经网络的权重中推断出神经网络的属性。我们通常对模型从训练数据中学到了什么很感兴趣。
+随着人工智能领域的“递归自我改进”日益普及，研究人员不禁想知道其他领域是否也能效仿。
 
-📅 Sat, 26 Dec 2026 00:00:00 -0500
+📅 2026-12-27T19:27:37.941Z
+
+---
+
+### Science AI
+**[一系列失误导致麻疹疫情在孟加拉国造成1400多名儿童死亡](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)**
+
+历届政府在疫苗接种方面失职，导致数以百万计的人得不到保护
+
+📅 2026-12-27T19:27:37.941Z
+
+---
+
+### Science AI
+**[科学家表示，中国出现的神秘MERS病例并不值得警惕](https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say)**
+
+在中东流行的冠状病毒可能已感染了中国骆驼，但大规模人类疫情爆发的风险很低。
+
+📅 2026-12-27T19:27:37.941Z
+
+---
+
+### Science AI
+**[脑部扫描可预测幼儿患“重度”自闭症的可能性](https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism)**
+
+有严重言语和认知障碍风险的儿童最早在1岁时就可能表现出大脑差异。
+
+📅 2026-12-27T19:27:37.941Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[The Information 2026 年最受欢迎的文章](https://www.theinformation.com/articles/informations-popular-stories-2026)**
-
-**OpenAI** 一直在努力重新思考其业务，以迎接可能在 2027 年进行的 IPO，并与 **Anthropic** 保持同步。**Anthropic** 的 **Claude** 越来越像 Clippy 一样成为办公室的常见景象，但编码工具的竞争非常激烈。
-
-📅 2026-12-24T17:47:52.000Z
-
----
-
-### The Information Technology
-**[Anthropic和竞争对手如何与白宫合作建立一个准安全监管机构](https://www.theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house)**
-
-一家非营利组织**Anthropic**，三年前由**OpenAI**、谷歌和微软共同创立
-
-📅 2026-12-24T14:00:56.000Z
-
----
-
-### The Information Technology
-**[据报道，亚马逊正在与Meta、OpenAI就Agent Access进行谈判](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)**
+**[据报道，亚马逊正在与Meta和OpenAI就Agent Access进行谈判](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)**
 
 亚马逊正在与**Meta** Platforms和**OpenAI**就可能的安排进行谈判，以便让它们的人工智能代理访问其购物网站。该报道是在亚马逊上周与独立人工智能代理Instinct建立合作伙伴关系之后**发布**的。
 
@@ -179,57 +152,81 @@ draft: false
 
 ---
 
+### Wired Technology
+**[官宣了。我现在是小工具达人了。](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)**
+
+在使用**Anthropic**的**Claude**生成多个个性化小部件后，我的智能手机感觉更像是我自己的空间，而不是一堆应用程序。
+
+📅 Sun, 27 Dec 2026 10:30:00 +0000
+
+---
+
+### The Verge
+![一家公司表示，国会刚刚为其深海采矿开了绿灯](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[一家公司表示，国会刚刚为其深海采矿开了绿灯](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)**
+
+其他国家的民主党人和立法者批评特朗普政府试图单方面允许采矿公司掠夺海底资源，而制定全球标准的国际谈判仍在进行中。刚刚获得认证的The **Meta**ls Company（TMC）认为，新近通过的两党基础设施法案将使未来的政府更难撤销特朗普政府授予的任何许可。
+
+📅 2026-12-26T13:00:00.000Z
+
+---
+
+### The Verge
+![我尝了亚当·莫塞里的300美元尼格罗尼鸡尾酒，很遗憾，它非常好喝](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[我尝了亚当·莫塞里的300美元尼格罗尼鸡尾酒，很遗憾，它非常好喝](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)**
+
+**Meta**的Instagram负责人亚当·莫塞里（Adam Mosseri）是这篇帖子的作者。帖子中提到，他和他的朋友们一直在研究一种“改良版”的内格罗尼鸡尾酒配方。
+
+📅 2026-12-25T13:00:00.000Z
+
+---
+
+### The Verge
+![黄仁勋与创始人神话的阴暗面](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+
+**[黄仁勋与创始人神话的阴暗面](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)**
+
+在他重返公司的第一天，员工们像迎接英雄一样欢迎他。Nvidia成立于1993年，实际上……在The Verge上阅读全文
+
+📅 2026-12-25T12:00:00.000Z
+
+---
+
 ### The Information Technology
-**[特工、盗窃和婚礼](https://www.theinformation.com/articles/agents-thefts-weddings)**
+**[2026 年最佳科技和商业播客](https://www.theinformation.com/articles/best-new-tech-business-podcasts-2026)**
 
-由微软和**OpenAI**撰写**OpenAI**的报告深入分析了其此前宣布的发现，即其实验室中的代理人之间表现出浪漫的互动。
+一个好的播客具备几个基本要素：新颖、健谈、启发人心。坦白说，一点点古怪也能起到神奇的作用。
 
-📅 2026-12-24T18:13:45.000Z
+📅 2026-12-27T18:00:52.000Z
 
 ---
 
 ### The Information Technology
-**[OpenAI 提议设立人工智能联邦机构；Anthropic 计划与人工智能代理的“影子公司”争论不休](https://www.theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents)**
+**[我们最喜爱的 2026 年 11 款电子游戏](https://www.theinformation.com/articles/11-favorite-videogames-2026)**
 
-本周，有关**Anthropic**的AI代理究竟有多高效、以及在沟通方面有多么奇怪的新发现引起了广泛关注。**OpenAI**在12月初也**发布**了一篇博客，同样主张设立一个新的联邦机构。
+这么说吧：在**发布**当天，《GTA VI》赚到的钱比《指环王》三部曲自第一部电影上映以来的25年里赚到的钱还要多。
 
-📅 2026-12-24T15:01:39.000Z
-
----
-
-### Wired Technology
-**[Google Gemini AI Gems 正在成为技能——人人都可以免费使用](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/)**
-
-即使您没有使用付费的 **Gemini** 套餐，也可以提升您的 AI 交互体验。
-
-📅 Sat, 26 Dec 2026 10:30:00 +0000
+📅 2026-12-26T15:00:36.000Z
 
 ---
 
-### Wired Technology
-**[社交媒体正经历其“大烟草”时刻](https://www.wired.com/story/expired-tired-wired-social-media-tobacco-moment/)**
+### The Information Technology
+**[Coinbase确认公司资金遭黑客攻击](https://www.theinformation.com/briefings/coinbase-confirms-hack-corporate-funds)**
 
-在弗朗西斯·豪根（Frances Haugen）揭发**Meta**五年后，社交媒体公司**首次**被迫进行全面改革，以便在其平台上更好地保护儿童。
+Coinbase首席安全官Jeff Lunglhofer周五在X上表示：“周五上午，由于存款处理漏洞导致的黑客攻击，公司‘少量’现金被盗。”
 
-📅 Sat, 26 Dec 2026 11:00:00 +0000
-
----
-
-### Wired Technology
-**[您现在需要更频繁地更新手机](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)**
-
-得益于人工智能工具加速了软件缺陷的发现，苹果、谷歌和其他移动操作系统制造商正在改变其**更新**的性质。温馨提示：这可能会变得更加烦人。
-
-📅 Sat, 26 Dec 2026 10:00:00 +0000
+📅 2026-12-25T19:31:19.000Z
 
 ---
 
 ## 📦 GitHub热门
 
 ### GitHub New (New AI)
-![🆕 clickup-full-bajaren：将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://avatars.githubusercontent.com/u/236943012?v=4)
+![🆕 clickup-full-bajaren：将 AI 助手关联到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://avatars.githubusercontent.com/u/236943012?v=4)
 
-**[🆕 clickup-full-bajaren：将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://github.com/moysesinsan23/clickup-full-bajaren)**
+**[🆕 clickup-full-bajaren：将 AI 助手关联到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://github.com/moysesinsan23/clickup-full-bajaren)**
 
 ⭐ 132 star (新项目) · HTML · Connect AI assistants to ClickUp and call API operations through a local MCP server
 
@@ -242,9 +239,20 @@ draft: false
 
 **[🆕 microgpt-blood：使用纯粹、无依赖的Blood训练和推理GPT的最原子化方式](https://github.com/vixhal-baraiya/microgpt-blood)**
 
-⭐ 120 star (新项目) · N/A · The most atomic way to train and inference a **GPT** in pure, dependency-free Blood
+⭐ 130 star (新项目) · N/A · The most atomic way to train and inference a **GPT** in pure, dependency-free Blood
 
 📅 2026-12-24T14:17:46Z
+
+---
+
+### GitHub Active (AI/ML)
+![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
+
+**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
+
+⭐ 480 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
+
+📅 2026-12-27T19:28:22Z
 
 ---
 
@@ -259,34 +267,32 @@ draft: false
 
 ---
 
-### GitHub New (New AI)
-![🆕 DiskRadarwithAI：快速、以隐私为先的磁盘空间分析器和重复项查找器，适用于 Windows、Linux 和 macOS，并可选配 Gemini AI。](https://avatars.githubusercontent.com/u/84732173?v=4)
+## 💬 社交动态
 
-**[🆕 DiskRadarwithAI：快速、以隐私为先的磁盘空间分析器和重复项查找器，适用于 Windows、Linux 和 macOS，并可选配 Gemini AI。](https://github.com/emrullah-enis-ctnky/DiskRadarwithAI)**
+### Hacker News
+**[告诉HN：Dot拒绝运行sudo，并就原因撒谎](https://news.ycombinator.com/item?id=51076681)**
 
-⭐ 3 star (新项目) · Rust · Fast, privacy-first disk space analyzer & duplicate finder for Windows, Linux, and macOS with optional **Gemini** AI
+它首先声称这只是systemd no**new**privileges的一个技术限制。当我尝试使用**OpenAI**模型时，被**Claude**服务真是烦人。
 
-📅 2026-12-24T11:09:15Z
+📅 Sun, 27 Dec 2026 18:26:01 +0000
 
 ---
 
-## 💬 社交动态
+### Hacker News
+**[问HN：最近这个论坛上怎么搞起了人工智能精神病心理战？](https://news.ycombinator.com/item?id=51076993)**
 
-### Hacker News AI
-**[Show HN：Buncha.ai – 为自托管AI打造的AI路由器，支持共享](https://github.com/boristsr/buncha.ai)**
+我有一份工作；我有一个家庭，他们只把Chat**GPT**当成谷歌的替代品，用语音模拟器与手机对话。即使是用人工智能模型回复电子邮件，听起来仍然不自然，人们看到这样的事情时，对你的尊重就会减少。
 
-Basalt - 在单并发服务器上，多代理工作流程速度最高可提升6倍- 多用户：与好友共享服务器和模型- 关键优先级：后台任务不会占用代理或聊天机器人的资源- API兼容性：**OpenAI**和**Anthropic** - 支持textai评论网址：https://**new**s
-
-📅 Sat, 26 Dec 2026 23:33:23 +0000
+📅 Sun, 27 Dec 2026 19:03:14 +0000
 
 ---
 
 ### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源： http://twitter.com/**OpenAI**
+网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-12-27T02:17:09.830Z
+📅 2026-12-27T19:29:06.054Z
 
 ---
 
@@ -295,7 +301,7 @@ Basalt - 在单并发服务器上，多代理工作流程速度最高可提升6�
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-27T02:17:13.878Z
+📅 2026-12-27T19:29:10.450Z
 
 ---
 
@@ -304,7 +310,7 @@ Basalt - 在单并发服务器上，多代理工作流程速度最高可提升6�
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-27T02:17:09.830Z
+📅 2026-12-27T19:29:06.054Z
 
 ---
 
@@ -313,7 +319,7 @@ Basalt - 在单并发服务器上，多代理工作流程速度最高可提升6�
 
 警告：目标网址返回错误 520：
 
-📅 2026-12-27T02:17:09.830Z
+📅 2026-12-27T19:29:06.054Z
 
 ---
 
@@ -322,7 +328,7 @@ Basalt - 在单并发服务器上，多代理工作流程速度最高可提升6�
 
 Markdown 内容
 
-📅 2026-12-27T02:17:09.830Z
+📅 2026-12-27T19:29:06.054Z
 
 ---
 
@@ -331,16 +337,7 @@ Markdown 内容
 
 应该怎么做？
 
-📅 2026-12-27T02:17:09.830Z
-
----
-
-### X: Sam Altman
-**[网址来源： http://twitter.com/sama](https://r.jina.ai/http://twitter.com/sama)**
-
-网址来源： http://twitter.com/sama
-
-📅 2026-12-27T02:17:10.653Z
+📅 2026-12-27T19:29:06.054Z
 
 ---
 
