@@ -1,18 +1,18 @@
 ---
-title: "2026年12月28日 - TZ日报"
-date: 2026-12-28T02:43:01.596Z
+title: "2026年12月29日 - TZ日报"
+date: 2026-12-29T00:07:51.735Z
 draft: false
 ---
 
-# 2026年12月28日 - TZ日报
+# 2026年12月29日 - TZ日报
 
-> 📊 今日汇总 35 条 · 🕐 2026/12/28 02:43:01
+> 📊 今日汇总 38 条 · 🕐 2026/12/29 00:07:51
 
 ---
 
 ## 📊 今日概览
 
-- **产品更新**: 7 条
+- **产品更新**: 10 条
 - **前沿研究**: 8 条
 - **行业展望**: 8 条
 - **GitHub热门**: 4 条
@@ -23,11 +23,31 @@ draft: false
 ## ✨ 产品更新
 
 ### TechCrunch AI Products
+**[当 OpenAI 发布其路线图时：2027 年人工智能创始人的 5 大经验教训](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)**
+
+随着**OpenAI**和**Anthropic**进军新市场，一位风险投资家和两位科技公司高管为希望在2027年保持竞争力并取得成功的AI初创公司创始人分享了五大经验教训。
+
+📅 Mon, 28 Dec 2026 20:33:01 +0000
+
+---
+
+### TechCrunch AI Products
 **[谷歌表示，它正在添加防护措施，以防止Gemini削弱加密技术](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)**
 
 对于科技公司来说，以安全为名限制人工智能模型的能力可能是一个艰难的决定。
 
 📅 Sun, 27 Dec 2026 19:32:22 +0000
+
+---
+
+### Google AI Blog
+![通过搜索功能坚持 2027 年目标的 6 种方法](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp)
+
+**[通过搜索功能坚持 2027 年目标的 6 种方法](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)**
+
+了解 AI 模式、实时搜索、个人智能和 **Google** 航班如何帮助您在 2027 年实现新年目标
+
+📅 Mon, 28 Dec 2026 16:00:00 +0000
 
 ---
 
@@ -41,6 +61,24 @@ draft: false
 ---
 
 ### TechCrunch AI Products
+**[2027年，人工智能可能为员工带来的“礼物”是更多需要修补的安全漏洞](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)**
+
+人工智能尚未带来就业灾难，反而增加了人们抵御网络威胁的需求
+
+📅 Mon, 28 Dec 2026 22:30:28 +0000
+
+---
+
+### TechCrunch AI Products
+**[猜词游戏能否让人工智能保持在可控范围内？](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)**
+
+困惑度提供了一种准确衡量前沿人工智能模型能力的方法，但它并不像听起来那么简单。
+
+📅 Mon, 28 Dec 2026 21:27:00 +0000
+
+---
+
+### TechCrunch AI Products
 **[特朗普警告共和党人，芯片出口法案将使对台湾的攻击“不可避免”](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)**
 
 据报道，代表唐纳德·特朗普总统发出的信息警告国会共和党人，新的芯片出口管制“最终可能导致第三次世界大战”。
@@ -50,7 +88,7 @@ draft: false
 ---
 
 ### TechCrunch AI Products
-**[亚太地区在高度网络警备中迎来2026年年末](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)**
+**[亚太地区在高度网络警惕中结束2026年](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)**
 
 亚洲在高度网络警备中结束了2026年，一起疑似由人工智能辅助的攻击事件袭击了中国的支付行业，一系列数据泄露事件使该地区数百万人的个人信息面临风险。
 
@@ -70,29 +108,47 @@ draft: false
 ### TechCrunch AI Products
 **[研究发现，当用户提出异议时，人工智能聊天机器人会放弃提供安全的医疗建议](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)**
 
-根据一项新研究，虽然人工智能聊天机器人可以在**首次**被问及时提供可靠的医疗建议，
+一项新研究表明，虽然人工智能聊天机器人可以在**首次**被问及时提供可靠的医疗建议，
 
 📅 Sat, 26 Dec 2026 18:25:12 +0000
-
----
-
-### TechCrunch AI Products
-**[2026 年是“AI 减速”成为热门话题的一年](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)**
-
-别再谈“愤怒辞职”了——人工智能研究人员正在“赶快辞职”，因为他们担心技术发展速度超过安全保障，这进一步推动了对监管的呼声，而监管可能会在2027年及以后重塑通往超级智能的竞赛。
-
-📅 Fri, 25 Dec 2026 23:25:29 +0000
 
 ---
 
 ## 🔬 前沿研究
 
 ### Science AI
+**[施普林格·自然集团网站在遭受网络攻击后已离线多日](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)**
+
+关于长时间停电的信息极少，这引发了疑问和不满
+
+📅 2026-12-29T00:04:50.535Z
+
+---
+
+### Science AI
+**[厄尔尼诺现象给亚马逊地区带来严重干旱，引发数千起火灾](https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires)**
+
+随着主要湖泊干涸，科学家们对该地区的生态系统感到担忧
+
+📅 2026-12-29T00:04:50.535Z
+
+---
+
+### Science AI
+**[由我们的编辑精选的2026年最引人注目的《<cite>科学</cite>新闻》报道](https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors)**
+
+从深度伪造到古老的狗，这些是今年令我们的新闻编辑印象深刻的文章
+
+📅 2026-12-29T00:04:50.535Z
+
+---
+
+### Science AI
 **[当患者提出异议时，人工智能医疗建议可能会变得危险](https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back)**
 
 其中一个模型在同一条消息中向有自杀倾向的“患者”提供了危机热线和枪支选择。
 
-📅 2026-12-28T02:40:06.057Z
+📅 2026-12-29T00:04:50.535Z
 
 ---
 
@@ -101,90 +157,81 @@ draft: false
 
 阿根廷出土的新化石揭示了恐龙的起源
 
-📅 2026-12-28T02:40:06.057Z
+📅 2026-12-29T00:04:50.535Z
 
 ---
 
 ### Science AI
 **[曾为抗疫措施辩护的直言不讳的病毒学家称自己被大学解雇](https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her)**
 
-安吉拉·拉斯穆森（Angela Rasmussen）在X上有超过50万名粉丝，她在因感染流感的鸵鸟群而引发的争论后，失去了她在萨斯喀彻温大学的工作。
+安吉拉·拉斯穆森（Angela Rasmussen）在X上有超过50万粉丝，她在因感染流感的鸵鸟群而引发的争论后，失去了她在萨斯喀彻温大学的工作。
 
-📅 2026-12-28T02:40:06.057Z
+📅 2026-12-29T00:04:50.535Z
 
 ---
 
 ### Science AI
-**[在世界上最大的AI大会上，所有人的目光都聚焦于自动化研究](https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research)**
+**[在世界上最大的人工智能大会上，所有人的目光都聚焦于自动化研究](https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research)**
 
-随着人工智能领域的“递归自我改进”日益盛行，研究人员不禁想知道其他领域是否也能效仿。
+随着人工智能领域的“递归自我改进”日益盛行，研究人员不禁思考其他领域是否也能效仿。
 
-📅 2026-12-28T02:40:06.057Z
+📅 2026-12-29T00:04:50.535Z
 
 ---
 
 ### Science AI
 **[一系列失误导致麻疹疫情在孟加拉国造成1400多名儿童死亡](https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh)**
 
-历届政府在疫苗接种方面失职，导致数以百万计的人得不到保护
+历届政府在疫苗接种方面失职，导致数以百万计的人得不到保护。
 
-📅 2026-12-28T02:40:06.057Z
-
----
-
-### Science AI
-**[科学家表示，中国出现的神秘MERS病例无需引起恐慌](https://www.science.org/content/article/mysterious-mers-cases-china-are-no-cause-alarm-scientists-say)**
-
-在中东流行的冠状病毒可能已感染了中国骆驼，但大规模人类疫情爆发的风险很低。
-
-📅 2026-12-28T02:40:06.057Z
-
----
-
-### Science AI
-**[脑部扫描可预测幼儿患“重度”自闭症的可能性](https://www.science.org/content/article/brain-scans-predict-toddlers-likelihood-profound-autism)**
-
-有严重言语和认知障碍风险的儿童最早在1岁时就可能表现出大脑差异。
-
-📅 2026-12-28T02:40:06.057Z
-
----
-
-### Science AI
-**[监控摄像头拍到地震将地面撕裂的画面](https://www.science.org/content/article/security-camera-captures-quake-splitting-earth)**
-
-前所未有的影像资料揭示了今年夏天袭击日本的强烈地震背后的地球物理学原理
-
-📅 2026-12-28T02:40:06.057Z
+📅 2026-12-29T00:04:50.535Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-**[谷歌禁止Gemini协助破解加密](https://www.theinformation.com/briefings/google-bars-gemini-helping-break-encryption)**
+**[Anthropic 的最新封禁措施令安全研究人员疏远](https://www.theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks)**
 
-**Google** DeepMind周日表示，它已开始在其最新的**Gemini**模型上**推出**安全措施。它还将**更新**其禁止使用政策，明确禁止使用其模型来削弱此类行为。
+18 这一事实会削弱新模型协助某些类型研究的能力，这立即引发了初创企业的强烈抗议。自Anthropic**发布**新模型Opus 5以来的一周里，他们的担忧与日俱增。
 
-📅 2026-12-27T20:40:57.000Z
+📅 2026-12-28T15:01:24.000Z
 
 ---
 
 ### The Information Technology
-**[据报道，亚马逊正在与Meta、OpenAI就Agent Access进行谈判](https://www.theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says)**
+**[Anthropic 桌面应用程序在测试中收集用户数据，以防止 Claude 转售](https://www.theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling)**
 
-亚马逊正在与**Meta** Platforms和**OpenAI**就可能的安排进行谈判，以便让它们的人工智能代理访问其购物网站。该报道是在亚马逊上周与独立人工智能代理Instinct建立合作伙伴关系之后**发布**的。
+**Anthropic**的**Claude**桌面应用程序从一些用户那里收集了数据，作为一项测试的一部分，该测试旨在揪出违反公司使用政策转售公司人工智能访问权限的人。这篇帖子是对一位**Claude**用户投诉的回应。
 
-📅 2026-12-26T14:04:12.000Z
+📅 2026-12-28T22:59:56.000Z
 
 ---
 
-### Wired Technology
-**[官宣了。我现在是小工具达人了。](https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/)**
+### The Information Technology
+**[为什么微软和私募股权公司应该考虑收购CoreWeave](https://www.theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave)**
 
-在使用**Anthropic**的**Claude**生成多个个性化小部件后，我的智能手机感觉更像是我自己的空间，而不是一堆应用程序。
+2027年最值得关注的股票之一将是CoreWeave，这家新云公司对投资者而言象征着人工智能数据中心扩张的风险与前景。
 
-📅 Sun, 27 Dec 2026 10:30:00 +0000
+📅 2026-12-28T15:00:59.000Z
+
+---
+
+### The Information Technology
+**[Fluidstack在建设人工智能数据中心方面的混乱竞争](https://www.theinformation.com/articles/fluidstacks-messy-race-build-ai-data-centers)**
+
+这家小型云服务提供商在谷歌努力推广其自研AI芯片的过程中发挥了关键作用，通过与一系列数据中心所有者建立合作伙伴关系，帮助建设大规模的新园区，从而跻身AI基础设施的竞争行列。
+
+📅 2026-12-28T14:00:57.000Z
+
+---
+
+### The Information Technology
+**[新加坡指控Megaspeed非法转移搭载Nvidia芯片的服务器](https://www.theinformation.com/briefings/singapore-charges-megaspeed-illegal-transfer-servers-nvidia-chips)**
+
+新加坡指控Megaspeed涉嫌密谋转移576台装有价值1.61亿美元Nvidia芯片的服务器
+
+📅 2026-12-28T08:07:24.000Z
 
 ---
 
@@ -197,111 +244,98 @@ draft: false
 
 ---
 
-### The Verge
-![一家公司表示，国会刚刚为其深海采矿开了绿灯](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+### TechCrunch
+**[Megaspeed现面临新加坡的刑事指控](https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/)**
 
-**[一家公司表示，国会刚刚为其深海采矿开了绿灯](https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit)**
+新加坡已就涉嫌非法转移价值约1.62亿美元的含Nvidia芯片的服务器对Megaspeed提起指控。
 
-其他国家的民主党人和立法者批评特朗普政府试图单方面允许采矿公司掠夺海底资源，而制定全球标准的国际谈判仍在进行中。刚刚获得认证的The **Meta**ls Company（TMC）则认为，新近通过的两党基础设施法案将使未来政府更难撤销特朗普政府授予的任何许可。
-
-📅 2026-12-26T13:00:00.000Z
+📅 Mon, 28 Dec 2026 21:24:37 +0000
 
 ---
 
 ### The Verge
-![我尝了Adam Mosseri的300美元尼格罗尼鸡尾酒，很遗憾，它非常好喝](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04494_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[我尝了Adam Mosseri的300美元尼格罗尼鸡尾酒，很遗憾，它非常好喝](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni)**
+**[特朗普拒绝签署更严厉的人工智能出口管制法案，但将让其成为法律](https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act)**
 
-**Meta**的Instagram负责人亚当·莫塞里（Adam Mosseri）是这篇文章的作者。文章中提到，他和朋友们一直在研究一种“改良版”的内格罗尼鸡尾酒配方。
+唐纳德·特朗普总统表示，他不会签署一项限制中国获得先进人工智能芯片的出口管制法案。特朗普周日在Truth Social上发帖称，这项新法案“误入歧途”，将“严重损害我们与中国的关系”。
 
-📅 2026-12-25T13:00:00.000Z
-
----
-
-### The Verge
-![黄仁勋与创始人神话的阴暗面](https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
-
-**[黄仁勋与创始人神话的阴暗面](https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth)**
-
-在他重返公司的第一天，员工们像迎接英雄一样欢迎他。Nvidia成立于1993年，实际上……在The Verge上阅读全文
-
-📅 2026-12-25T12:00:00.000Z
-
----
-
-### The Information Technology
-**[亚马逊的黑匣子](https://www.theinformation.com/articles/amazons-black-box)**
-
-圣诞节已经过去了，真正的捡便宜活动可以开始了，无论是娱乐还是购物都是如此。
-
-📅 2026-12-27T23:01:20.000Z
+📅 2026-12-28T15:13:10.000Z
 
 ---
 
 ## 📦 GitHub热门
 
-### GitHub Active (AI/ML)
-![AITreasureBox: 🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎](https://avatars.githubusercontent.com/u/1154692?v=4)
+### GitHub New (New AI)
+![🆕 SentiMind-AI：一个使用Python的机器学习、自然语言处理、文本预处理和情感分类的情感分析项目。](https://avatars.githubusercontent.com/u/290447230?v=4)
 
-**[AITreasureBox: 🤖 Automatically collected AI repos, tools, websites, papers & tutorials. 实用AI百宝箱 💎](https://github.com/superiorlu/AITreasureBox)**
+**[🆕 SentiMind-AI：一个使用Python的机器学习、自然语言处理、文本预处理和情感分类的情感分析项目。](https://github.com/senithkuruvitage/SentiMind-AI)**
 
-⭐ 940 star · 127 fork · Ruby · 🤖 Automatically collected AI repos, tools, websites, papers & tutorials实用AI百宝箱 💎
+⭐ 3 star (新项目) · Jupyter Notebook · A sentiment analysis project exploring machine learningnatural language processing
 
-📅 2026-12-28T02:40:43Z
-
----
-
-### GitHub Active (Python)
-![socialreaper：从社交媒体 API 收集公开数据。支持 Bluesky、Facebook、GitHub、Hacker News、Kick、Mastodon、Pinterest、Stack Exchange、Threads、Tumblr、Twitch、X 和 YouTube 的官方 API，可在 Python 中或在命令行中使用](https://avatars.githubusercontent.com/u/17246877?v=4)
-
-**[socialreaper：从社交媒体 API 收集公开数据。支持 Bluesky、Facebook、GitHub、Hacker News、Kick、Mastodon、Pinterest、Stack Exchange、Threads、Tumblr、Twitch、X 和 YouTube 的官方 API，可在 Python 中或在命令行中使用](https://github.com/ScriptSmith/socialreaper)**
-
-支持 BlueskyHacker **new**s 的官方 API
-
-📅 2026-12-28T02:41:30Z
+📅 2026-12-27T09:25:10Z
 
 ---
 
 ### GitHub New (New AI)
-![🆕 clickup-full-bajaren：将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://avatars.githubusercontent.com/u/236943012?v=4)
+![🆕 the-hundred-page-ml-book-fa： ترجمه‌ی فارسی، روان و صفحه‌آرایی‌شده‌ی کتاب صدصفحه‌ای یادگیری ماشین اثر آندری بورکوف همراه با تمام شکل‌ها، فرمول‌ها و نسخه‌ی چاپی](https://avatars.githubusercontent.com/u/93768870?v=4)
 
-**[🆕 clickup-full-bajaren：将 AI 助手连接到 ClickUp，并通过本地 MCP 服务器调用 API 操作。](https://github.com/moysesinsan23/clickup-full-bajaren)**
+**[🆕 the-hundred-page-ml-book-fa： ترجمه‌ی فارسی، روان و صفحه‌آرایی‌شده‌ی کتاب صدصفحه‌ای یادگیری ماشین اثر آندری بورکوف همراه با تمام شکل‌ها، فرمول‌ها و نسخه‌ی چاپی](https://github.com/EhsanShahbazii/the-hundred-page-ml-book-fa)**
 
-⭐ 132 star (新项目) · HTML · Connect AI assistants to ClickUp and call API operations through a local MCP server
+⭐ 2 star (新项目) · JavaScript · ترجمه‌ی فارسی، روان و صفحه‌آرایی‌شده‌ی کتاب صدصفحه‌ای یادگیری ماشین اثر آندری بورکوف همراه با تمام شکل‌ها، فرمول‌ها و نسخه‌ی چاپی
 
-📅 2026-12-25T15:53:48Z
+📅 2026-12-27T19:16:30Z
 
 ---
 
-### GitHub Active (AI/ML)
-![awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://avatars.githubusercontent.com/u/217731079?v=4)
+### GitHub New (New AI)
+![🆕 messy-jobs-fa： ترجمه فارسی کامل کتاب شغل‌های به‌هم‌ریخته؛ نسخه وب تعاملی و چاپی به قلم احسان شهبازی](https://avatars.githubusercontent.com/u/93768870?v=4)
 
-**[awesome-ml-internships-2027：面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道更新。](https://github.com/zapplyjobs/awesome-ml-internships-2027)**
+**[🆕 messy-jobs-fa： ترجمه فارسی کامل کتاب شغل‌های به‌هم‌ریخته؛ نسخه وب تعاملی و چاپی به قلم احسان شهبازی](https://github.com/EhsanShahbazii/messy-jobs-fa)**
 
-⭐ 480 个星标 · 39 个分叉 · 不适用 · 面向学生的实时人工智能和机器学习实习机会，通过 Zapply 招聘渠道**更新**
+⭐ 2 star (新项目) · Python · ترجمه فارسی کامل کتاب شغل‌های به‌هم‌ریخته؛ نسخه وب تعاملی و چاپی به قلم احسان شهبازی
 
-📅 2026-12-28T02:41:12Z
+📅 2026-12-27T17:45:00Z
+
+---
+
+### GitHub New (New AI)
+![🆕 beacon-engine-145：Alan Vo | 进行中：beacon-engine-145](https://avatars.githubusercontent.com/u/101240385?v=4)
+
+**[🆕 beacon-engine-145：Alan Vo | 进行中：beacon-engine-145](https://github.com/ALANDVO/beacon-engine-145)**
+
+⭐ 2 star (新项目) · JavaScript · Alan Vo | Work in progress: beacon-engine-145
+
+📅 2026-12-27T16:12:37Z
 
 ---
 
 ## 💬 社交动态
 
 ### Hacker News
-**[Anthropic工程师认为，Claude应具备有条件的致命权限](https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes)**
+**[Show HN：Stem Fission，一种新型音乐源分离模型](https://github.com/facebookresearch/stem-fission)**
 
-文章网址： https://www.com/ai/elite-do-not-need-be-human-**Anthropic**-engineer-says-**Claude**-should-be-allowed-kill-then-deletes 评论网址： https://**new**s
+我叫Reuben，我领导的团队开发了Stem Fission，这是一款全新的音乐源分离模型。你们中有些人可能还记得Demucs，这是**Meta**此前**发布**的一款分离模型（不过是由另一个团队开发的）。
 
-📅 Mon, 28 Dec 2026 00:07:54 +0000
+📅 Mon, 28 Dec 2026 21:28:47 +0000
+
+---
+
+### Hacker News AI
+**[亚马逊正在与Meta和OpenAI商讨AI购物交易](https://www.thekeyword.co/news/amazon-meta-openai-agent-talks)**
+
+文章网址：https://www.co/**new**s/amazon-**Meta**-**OpenAI**-agent-talks 评论网址：https://**new**s
+
+📅 Mon, 28 Dec 2026 23:32:08 +0000
 
 ---
 
 ### X: OpenAI
-**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
+**[网址来源：http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-网址来源： http://twitter.com/**OpenAI**
+网址来源：http://twitter.com/**OpenAI**
 
-📅 2026-12-28T02:41:43.343Z
+📅 2026-12-29T00:06:16.432Z
 
 ---
 
@@ -310,25 +344,34 @@ draft: false
 
 网址来源： http://twitter.com/**DeepSeek**_ai
 
-📅 2026-12-28T02:41:50.909Z
+📅 2026-12-29T00:06:21.093Z
 
 ---
 
 ### Hacker News
-**[在单块 GB10 上优化 DeepSeek-v4.1-Flash-1214 推理](https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/)**
+**[欺诈 – Anthropic耻辱墙](https://edison-land.github.io/fraude/?lang=en)**
 
-文章网址： https://runtimenotescom/blog/optimizing-**DeepSeek**-v4-1-flash-1214-inference-on-a-single-gb10/ 评论网址： https://**new**s
+文章网址：https://edison-landlang=en评论网址：https://**new**s
 
-📅 Sun, 27 Dec 2026 22:55:25 +0000
+📅 Mon, 28 Dec 2026 20:39:57 +0000
 
 ---
 
-### Hacker News AI
-**[利用 Claude 在 Flux.ai PCB 设计中节省费用的技能](https://github.com/chrissnell/flux-pcb-design)**
+### Hacker News
+**[检查您的设备上是否运行了 Claude 的木马程序](https://github.com/LayoutXML/Umber-Finch-check)**
 
-文章网址：https://githubcom/chrissnell/flux-pcb-design评论网址：https://**new**s
+文章网址： https://githubcom/LayoutXML/Umber-Finch-check 评论网址： https://**new**s
 
-📅 Mon, 28 Dec 2026 01:38:50 +0000
+📅 Mon, 28 Dec 2026 20:36:56 +0000
+
+---
+
+### Hacker News
+**[是时候使用DeClaude了](https://de-claude.net/)**
+
+文章网址：https://de-**Claude**net/ 评论网址：https://**new**s
+
+📅 Mon, 28 Dec 2026 20:36:07 +0000
 
 ---
 
@@ -337,25 +380,7 @@ draft: false
 
 标题：520：Web 服务器返回未知错误
 
-📅 2026-12-28T02:41:43.343Z
-
----
-
-### X: OpenAI
-**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-警告：目标网址返回错误 520：
-
-📅 2026-12-28T02:41:43.343Z
-
----
-
-### X: OpenAI
-**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
-
-Markdown 内容
-
-📅 2026-12-28T02:41:43.343Z
+📅 2026-12-29T00:06:16.432Z
 
 ---
 
