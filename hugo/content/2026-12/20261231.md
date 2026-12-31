@@ -1,12 +1,12 @@
 ---
 title: "2026年12月31日 - TZ日报"
-date: 2026-12-31T03:27:49.109Z
+date: 2026-12-31T21:16:42.148Z
 draft: false
 ---
 
 # 2026年12月31日 - TZ日报
 
-> 📊 今日汇总 38 条 · 🕐 2026/12/31 03:27:49
+> 📊 今日汇总 38 条 · 🕐 2026/12/31 21:16:42
 
 ---
 
@@ -23,263 +23,281 @@ draft: false
 ## ✨ 产品更新
 
 ### Google AI Blog
-![60 of our biggest announcements in 2026](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp)
+![2026年我们的60项重大发布](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/00-hero-2026-static-no-months.max-600x600.format-webp.webp)
 
-**[60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)**
+**[2026年我们的60项重大发布](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)**
 
-A month-by-month timeline of 60 of our top **Google** AI **launch**es in 2026, including **Gemini** 4, **Gemini** Omni, Pixel 11, and more
+2026年我们60项顶级**Google** AI**发布**的逐月时间表，包括**Gemini** 4、**Gemini** Omni、Pixel 11等
 
 📅 Tue, 29 Dec 2026 15:00:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[How to get the AI pop-ups in your Google Docs to go away](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)**
+**[如何让 Google 文档中的 AI 弹出窗口消失](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)**
 
-Here's what you need to do to get those pesky "write with **Gemini**" pop-ups to go away.
+以下是让那些烦人的“使用**Gemini**撰写”弹出窗口消失的方法。
 
 📅 Wed, 30 Dec 2026 15:27:00 +0000
 
 ---
 
-### TechCrunch AI Products
-**[When OpenAI ships your roadmap: 5 lessons for AI founders in 2027](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)**
-
-As **OpenAI** and **Anthropic** expand into **new** marketsa venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027
-
-📅 Mon, 28 Dec 2026 20:33:01 +0000
-
----
-
 ### Google AI Blog
-![The latest AI news we announced in December 2026](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp)
+![我们在2026年12月发布的最新人工智能新闻](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp)
 
-**[The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)**
+**[我们在2026年12月发布的最新人工智能新闻](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)**
 
-Here are **Google**’s latest AI **update**s from December 2026
+以下是 **Google** 2026 年 12 月的最新人工智能动态
 
 📅 Tue, 29 Dec 2026 15:00:00 +0000
 
 ---
 
-### Google AI Blog
-![6 ways to stick to your 2027 resolutions with Search](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp)
+### TechCrunch AI Products
+**[人工智能的坟场：一个不断更新的失败项目和初创公司名单](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)**
 
-**[6 ways to stick to your 2027 resolutions with Search](https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/)**
+从苹果公司一再推迟的Siri人工智能，到**OpenAI**混乱的“超级应用”**发布**，本文将带您了解那些夭折或未达预期的AIGC项目。
 
-See how AI Mode, Search Live, Personal Intelligence and **Google** Flights can help you tackle **new** Year’s resolutions in 2027
-
-📅 Mon, 28 Dec 2026 16:00:00 +0000
+📅 Thu, 31 Dec 2026 18:30:00 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)**
+**[Meta一直在宣扬一个关于人工智能的阳光故事，但私下里，其首席人工智能官却描绘了一幅截然不同的图景。](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)**
 
-If you think anything is private anymore, ask Alexandr Wang how his day is going.
+如果您还认为有什么东西是私密的，不妨问问亚历山大·王（Alexandr Wang）他今天过得怎么样。
 
 📅 Wed, 30 Dec 2026 00:02:26 +0000
 
 ---
 
 ### TechCrunch AI Products
-**[Nvidia’s biggest startup bets since 2023, from AI labs to robots](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
+**[英伟达自2023年以来对初创企业下注的最大赌注，从人工智能实验室到机器人](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)**
 
-Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startupsHere are the semiconductor giant's largest investments
+在过去几年里，英伟达利用其不断膨胀的财富投资了100多家人工智能初创公司。以下是这家半导体巨头的最大投资。
 
 📅 Tue, 29 Dec 2026 16:05:00 +0000
 
 ---
 
 ### GitHub Blog
-**[Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**
+**[Niels Provos谈bcrypt、蜜罐、AI代理以及想象事情如何出错](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)**
 
-**Google** Safe BrowsingThe post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog
+**Google** 安全浏览Niels Provos 谈 bcrypt、蜜罐、AI 代理以及如何想象事情出错的文章首次**发布**在 GitHub 博客上
 
 📅 Tue, 29 Dec 2026 16:00:00 +0000
 
 ---
 
-### TechCrunch AI Products
-**[We dug, we pestered, we published: our favorite scoops of 2026](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)**
+### Hugging Face
+**[Agentic Resource Discovery 1.0 和 Banyan：将代理连接到全球开放数据](https://huggingface.co/blog/agentic-resource-discovery)**
 
-Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech
+Agentic Resource Discovery 1.0 和 Banyan：将代理连接到全球开放数据
+
+📅 Wed, 30 Dec 2026 00:00:00 GMT
+
+---
+
+### TechCrunch AI Products
+**[人工智能正在提出连专家都觉得奇怪的数学方法](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)**
+
+人工智能现在可能正在产生自己的想法，包括一种奇怪的新型数学。
+
+📅 Thu, 31 Dec 2026 19:27:58 +0000
+
+---
+
+### TechCrunch AI Products
+**[我们挖掘、我们追问、我们发布：我们最喜爱的 2026 年独家新闻](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)**
+
+以下是我们最喜爱的一些文章，内容涉及网络安全与防御、人工智能、电动汽车和自动驾驶汽车、风险投资以及气候科技。
 
 📅 Tue, 29 Dec 2026 23:23:56 +0000
 
 ---
 
-### TechCrunch AI Products
-**[XPeng CEO says humanoid robots could become more profitable than its cars](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)**
-
-XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years
-
-📅 Tue, 29 Dec 2026 20:15:00 +0000
-
----
-
 ## 🔬 前沿研究
 
-### ArXiv Natural Language Processing (cs.CL)
-**[Accent Bias in Automatic Speech Recognition for South and Southeast Asian English Speakers](https://arxiv.org/abs/2612.41478)**
+### Science AI
+**[法官下令，美国国家科学基金会必须暂停关闭社会科学部门](https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders)**
 
-41478v1 **announce** Type: **new** Abstract: Automatic speech recognition (ASR) works better for some speakers than for othersFirst-language text resources fail to predict which groups fare worst
+社会、行为与经济科学局（Social, Behavioral and Economic Sciences Directorate）资助了美国的大多数社会科学研究，但在白宫提出预算提案后，该局被削弱。
 
-📅 Tue, 29 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[Solo or Spawn: Do Coding Agents Delegate When It Pays Off?](https://arxiv.org/abs/2612.41716)**
-
-41716v1 **announce** Type: **new** Abstract: Coding systems equipped with modern coding harnesses can delegate work to subagentsIn a separate experiment, we show that explicitly asking **Claude** Opus 5
-
-📅 Tue, 29 Dec 2026 00:00:00 -0500
+📅 2026-12-31T21:13:21.574Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[Compositional Gender Associations in Language Models](https://arxiv.org/abs/2612.41493)**
+### Science AI
+**[是无心之失还是欺诈？对科学论文进行人工智能审核引发诸多问题](https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions)**
 
-41493v1 **announce** Type: **new** Abstract: Gender association audits usually score cues in isolationalthough the association expressed by a language model may depend on how cues are combined
+人工智能发现的大量模糊研究错误可能会超出人类跟进的能力
 
-📅 Tue, 29 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](https://arxiv.org/abs/2612.41495)**
-
-41495v1 **announce** Type: **new** Abstract: Improving a text-to-SQL model requires researchers to identify promising methodsFirst, proposal quality alone is an unreliable guide to training outcomes
-
-📅 Tue, 29 Dec 2026 00:00:00 -0500
+📅 2026-12-31T21:13:21.574Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[Learned Rhythmic Transport for Compact Persian Poetic Meter Recognition](https://arxiv.org/abs/2612.41526)**
+### Science AI
+**[我们2026年的最佳新闻摄影作品](https://www.science.org/content/article/our-best-news-photography-2026)**
 
-41526v1 **announce** Type: **new** Abstract: Recognizing Persian poetic meter from writing requires recovering regularities in syllable weight from a script that leaves many short vowels implicitPerformance declined sharply for meters with little training data
+《科学》杂志的数字媒体团队精选了一些他们最喜爱的视觉作品，这些作品有助于讲述引人入胜的故事
 
-📅 Tue, 29 Dec 2026 00:00:00 -0500
-
----
-
-### ArXiv Natural Language Processing (cs.CL)
-**[TurkicLex: A Lexical Knowledge Graph for the Turkic Languages](https://arxiv.org/abs/2612.41561)**
-
-41561v1 **announce** Type: **new** Abstract: We present TurkicLex, an open lexical knowledge graph for the Turkic languagesIt combines 97 publicly available resources, such as Wiktionary, wordnets, bilingual dictionaries and cognate lists
-
-📅 Tue, 29 Dec 2026 00:00:00 -0500
+📅 2026-12-31T21:13:21.574Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[Predicting Annotators' Offensive Judgments Using Moral Profiles, Demographic, and In-Context Exemplars](https://arxiv.org/abs/2612.41598)**
+### Science AI
+**[实验室动物可能会经历糟糕的迷幻体验，从而使致幻剂研究变得混乱](https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies)**
 
-41598v1 **announce** Type: **new** Abstract: Predicting offensiveness is inherently subjective: what one annotator finds offensive, another may notwe find that a stated moral profile shifts how often the model labels a text as offensive
+一些研究人员认为，对“药物和环境”的关注应指导在非人类物种中进行药物测试。
 
-📅 Tue, 29 Dec 2026 00:00:00 -0500
+📅 2026-12-31T21:13:21.574Z
 
 ---
 
-### ArXiv Natural Language Processing (cs.CL)
-**[TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives](https://arxiv.org/abs/2612.41622)**
+### Science AI
+**[施普林格·自然集团网站在遭受网络攻击后已离线多日](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)**
 
-41622v1 **announce** Type: **new** Abstract: Aligning language models to multiple human preferences is essential for serving diverse user needsour training-free setting assumes only access to existing expert models
+关于长时间停电的信息很少，这引起了疑问和不满
 
-📅 Tue, 29 Dec 2026 00:00:00 -0500
+📅 2026-12-31T21:13:21.574Z
+
+---
+
+### Science AI
+**[厄尔尼诺现象给亚马逊带来严重干旱，引发数千起火灾](https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires)**
+
+随着主要湖泊干涸，科学家们对该地区的生态系统感到担忧
+
+📅 2026-12-31T21:13:21.574Z
+
+---
+
+### Science AI
+**[由我们的编辑精选的2026年最引人注目的《<cite>科学</cite>新闻》报道](https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors)**
+
+从深度伪造到古老的狗，这些是今年令我们的新闻编辑印象深刻的文章
+
+📅 2026-12-31T21:13:21.574Z
+
+---
+
+### Science AI
+**[当患者提出异议时，人工智能医疗建议可能会变得危险](https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back)**
+
+其中一个模型在同一条消息中向有自杀倾向的“患者”提供了危机热线和枪支选择。
+
+📅 2026-12-31T21:13:21.574Z
 
 ---
 
 ## 🌍 行业展望
 
 ### The Information Technology
-![OpenAI’s Jalapeño Chip Is Getting Real](https://tii.imgix.net/article/pictures/newsletters-production/ee48caed-0b3c-4235-be01-78688fa15e03-WNUEJ6.png?auto=compress)
+![OpenAI 的 Jalapeño 芯片即将面世](https://tii.imgix.net/article/pictures/newsletters-production/ee48caed-0b3c-4235-be01-78688fa15e03-WNUEJ6.png?auto=compress)
 
-**[OpenAI’s Jalapeño Chip Is Getting Real](https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real)**
+**[OpenAI 的 Jalapeño 芯片即将面世](https://www.theinformation.com/articles/openais-jalapeno-chip-getting-real)**
 
-In Other **new**s Elon Musk said Tesla signed a long-term usage agreement with **Anthropic** last week for its **Claude** models**new** From Our Reporters Predictions Predictions 2027: **Google** Will Buy Instinct By Ryan Barwick Exclusive Intel CEO Talks Up a Startup Acquisition That Could Help Its CPU Slump By Aaron Tilley and Valida Pau Exclusive Oracle Borrowing Up To $16 Billion to Buy **OpenAI**’s Jalapeño Chips By Phoebe Liu and Dakin Campbell Upcoming Events Tuesday
+其他新闻埃隆·马斯克表示，特斯拉上周与**Anthropic**签署了其**Claude**模型的长期使用协议记者新讯预测2027年预测：谷歌将收购Instinct作者：Ryan Barwick独家英特尔首席执行官谈论可能有助于其CPU低迷的初创公司收购作者：Aaron Tilley和Valida Pau独家甲骨文借款高达160亿美元，用于购买**OpenAI**的Jalapeño芯片作者：Phoebe Liu和Dakin Campbell近期活动周二
 
 📅 2026-12-31T01:00:41.000Z
 
 ---
 
 ### The Information Technology
-**[Security is Anthropic’s ‘Top Priority,’ Says Dario Amodei](https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei)**
+**[达里奥·阿莫代（Dario Amodei）表示，安全是Anthropic的“重中之重”](https://www.theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei)**
 
-“**Anthropic** is making security its top priority in the **new** year,” wrote CEO Dario Amodei in a social media post WednesdayThe statement follows **Google**’s disclosure on Tuesday that hackers stole code belonging to two of its **Gemini** models
+首席执行官Dario Amodei周三在社交媒体上发帖写道：“**Anthropic**在新的一年里将安全放在首位。”此番言论是在谷歌周二披露黑客窃取了其两个**Gemini**模型的代码之后发表的。
 
 📅 2026-12-31T01:10:36.000Z
 
 ---
 
 ### The Information Technology
-![I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy](https://tii.imgix.net/production/articles/18443/2b45d73e-2966-4873-bb97-5026136361cb.png?auto=compress,format&amp;fit=crop&amp;w=560)
+**[2027 年预测：马斯克将放弃前沿人工智能](https://www.theinformation.com/articles/predictions-2027-musk-will-give-frontier-ai)**
 
-**[I Tried to Track Insurers’ AI Debt Holdings—It Wasn’t Easy](https://www.theinformation.com/articles/tried-track-insurers-ai-debt-holdings-it-easy)**
+他所说的这款新的人工智能是Grok 4，这是其聊天机器人的一个版本，其能力与**Anthropic**和**OpenAI**的领先模型相当。预计马斯克将放弃先进的人工智能模型开发，并将大部分时间用于他最擅长的事情：建设实体基础设施。
 
-Researchers have started tallying overall AI exposure—for instance, Moody’s reported U**new** From Our Reporters 12 Charts That Explain 2026 By Shane Burke and The Information Staff Exclusive Oracle Borrowing Up To $16 Billion to Buy **OpenAI**’s Jalapeño Chips By Phoebe Liu and Dakin Campbell True Value Why Microsoft
-
-📅 2026-12-30T20:49:26.000Z
-
----
-
-### The Information Technology
-**[SpaceX Cut Off Employee Access to Anthropic Claude Following Distillation](https://www.theinformation.com/briefings/spacex-cut-employee-access-anthropic-claude-following-distillation)**
-
-SpaceX and Tesla shut off employee access to **Anthropic**’s **Claude** last month after **Anthropic** complained about SpaceX engineers covertly distilling **Claude** to train SpaceX’s Grok model**Anthropic** prohibits the practice of distillation, through which one model is trained
-
-📅 2026-12-30T18:35:54.000Z
-
----
-
-### The Information Technology
-**[Predictions 2027: Google Will Buy Instinct](https://www.theinformation.com/articles/predictions-2027-google-will-buy-instinct)**
-
-**Google** may have gotten its AI groove back a little with the latest **Gemini** 4 modelsAdding those tools to **Gemini** represent **Google**’s third attempt at rolling out a personal agent: In May, it **launch**ed a personal assistant called Spark
-
-📅 2026-12-30T16:14:58.000Z
-
----
-
-### The Information Technology
-**[The Google Model Hack Should Spur Better Security, Experts Say](https://www.theinformation.com/articles/google-model-hack-spur-better-security-experts-say)**
-
-**Google**’s startling disclosure Tuesday that attackers had obtained copies of code from **Google**’s **Gemini** 4 Hydrogen and **Gemini** 4 Carbon models appears to mark the first time a major AI developer had disclosed such a theftBut security experts said similar incidents are all but guaranteed—and may have already occurred
-
-📅 2026-12-30T15:01:13.000Z
+📅 2026-12-31T14:00:50.000Z
 
 ---
 
 ### The Verge
-![Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![作为儿童安全协议的一部分，Snapchat将为青少年添加90分钟的时间限制](https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Snapchat will add a 90-minute time limit for teens as part of child safety settlement](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)**
+**[作为儿童安全协议的一部分，Snapchat将为青少年添加90分钟的时间限制](https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement)**
 
-Snapchat has agreed to implement a 90-minute daily time limit for teensIn an **announce**ment on Wednesday
+Snapchat在周三的公告中表示，已同意对青少年用户实施每天90分钟的限时使用。
 
 📅 2026-12-30T15:23:46.000Z
 
 ---
 
 ### The Verge
-![Google’s Gemini AI code breach is being investigated by the FBI](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
+![美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件](https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100)
 
-**[Google’s Gemini AI code breach is being investigated by the FBI](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)**
+**[美国联邦调查局正在调查谷歌Gemini人工智能代码泄露事件](https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi)**
 
-The FBI is reportedly investigating the cyberattack against **Google** that enabled hackers to steal code from two recently **release**d **Gemini** AI modelsthough the extent of what was stolen from the **Gemini** 4 Hydrogen and Carbon models remains unconfirmed
+据报道，联邦调查局正在调查针对**Google**的此次网络攻击，此次攻击使黑客能够从最近**发布**的两个**Gemini** AI模型中窃取代码，但从**Gemini** 4 Hydrogen和Carbon模型中窃取的代码的范围仍未得到确认。
 
 📅 2026-12-30T14:28:47.000Z
 
 ---
 
+### The Information Technology
+**[2027年预测：Anthropic将失去一位联合创始人](https://www.theinformation.com/articles/predictions-2027-anthropic-will-lose-co-founder)**
+
+在成立后的六年里，**Anthropic**经历了大起大落，但有一项资产始终如一：七位联合创始人的领导团队一直保持不变，他们领导着对人工智能模型内部运作方式的研究。
+
+📅 2026-12-31T19:12:04.000Z
+
+---
+
+### The Information Technology
+**[独家报道：Meta人工智能负责人就言论泄露向员工道歉](https://www.theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks)**
+
+**Meta** Platforms的首席人工智能官亚历山大·王（Alexandr Wang）在一次内部道歉中告诉员工，他不认为人类是“愚蠢的或可被替代的”。此前，《纽约时报》报道了他在一场私人人工智能聚会上发表的言论。“如果我真的认为人类是愚蠢的或可被替代的，
+
+📅 2026-12-31T18:28:59.000Z
+
+---
+
+### MIT Tech Review
+**[2027年网络安全的四大预测](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/)**
+
+在2026年的最后阶段，似乎每天都有新的宕机、数据泄露、漏洞或网络攻击的消息。与软件**更新**相关的宕机——其中一些是为了紧急修复人工智能发现的缺陷——让微软深受其害。
+
+📅 Tue, 29 Dec 2026 10:00:00 +0000
+
+---
+
 ## 📦 GitHub热门
 
-### GitHub New (New AI)
-![🆕 Memesis: A robot trying to be funny.](https://avatars.githubusercontent.com/u/56457056?v=4)
+### GitHub Active (AI/ML)
+![PyTorch：在 Python 中实现张量和动态神经网络，并具备强大的 GPU 加速功能](https://avatars.githubusercontent.com/u/21003710?v=4)
 
-**[🆕 Memesis: A robot trying to be funny.](https://github.com/qwestive-dev/Memesis)**
+**[PyTorch：在 Python 中实现张量和动态神经网络，并具备强大的 GPU 加速功能](https://github.com/pytorch/pytorch)**
+
+⭐ 106,599 个星标 · 30444 个分叉 · Python · 使用 Python 实现张量和动态神经网络，并提供强大的 GPU 加速
+
+📅 2026-12-31T21:11:15Z
+
+---
+
+### GitHub New (New AI)
+![🆕 aiskilltree：人工智能学习路线图，涵盖 76 项技能，拥有近 5 万个资源。探索 AI 代理、本地 LLM、机器学习和生成式 AI。](https://avatars.githubusercontent.com/u/257170713?v=4)
+
+**[🆕 aiskilltree：人工智能学习路线图，涵盖 76 项技能，拥有近 5 万个资源。探索 AI 代理、本地 LLM、机器学习和生成式 AI。](https://github.com/unicodef1wn/aiskilltree)**
+
+⭐ 69 star (新项目) · Python · AI learning roadmap with nearly 50,000 resources across 76 skillsExplore AI agents, local LLMs, machine learning and generative AI
+
+📅 2026-12-30T19:40:55Z
+
+---
+
+### GitHub New (New AI)
+![🆕 Memesis：一个试图搞笑的机器人。](https://avatars.githubusercontent.com/u/56457056?v=4)
+
+**[🆕 Memesis：一个试图搞笑的机器人。](https://github.com/qwestive-dev/Memesis)**
 
 ⭐ 12 star (新项目) · Python · A robot trying to be funny.
 
@@ -288,109 +306,87 @@ The FBI is reportedly investigating the cyberattack against **Google** that enab
 ---
 
 ### GitHub New (New AI)
-![🆕 aiskilltree: AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.](https://avatars.githubusercontent.com/u/257170713?v=4)
+![🆕 AION社区：AION：以本地为先的自主人工智能工作空间。研究、记忆、代理、软件、原创游戏、创意多媒体、办公和数字业务。正在寻找合作者；透明测试和隐私设计。](https://avatars.githubusercontent.com/u/294296432?v=4)
 
-**[🆕 aiskilltree: AI learning roadmap with nearly 50,000 resources across 76 skills. Explore AI agents, local LLMs, machine learning and generative AI.](https://github.com/unicodef1wn/aiskilltree)**
+**[🆕 AION社区：AION：以本地为先的自主人工智能工作空间。研究、记忆、代理、软件、原创游戏、创意多媒体、办公和数字业务。正在寻找合作者；透明测试和隐私设计。](https://github.com/greenoiahmed9-hub/AION-Community)**
 
-⭐ 8 star (新项目) · Python · AI learning roadmap with nearly 50,000 resources across 76 skillsExplore AI agents, local LLMs, machine learning and generative AI
+⭐ 6 star (新项目) · HTML · AION: local-first autonomous AI workspaceSeeking collaborators; transparent testing and privacy by design
 
-📅 2026-12-30T19:40:55Z
-
----
-
-### GitHub New (New AI)
-![🆕 EcoSphere-AI-: EcoSphere AI — Precision Environmental Intelligence Platform EcoSphere AI is a production-grade, full-stack environmental intelligence platform linking field observation, structured verification, hydrological and satellite modeling, tamper-evident evidence tracking, and accountable community action. Core Capabilities Advanced Monitoring: Real-time ](https://avatars.githubusercontent.com/u/350502728?v=4)
-
-**[🆕 EcoSphere-AI-: EcoSphere AI — Precision Environmental Intelligence Platform EcoSphere AI is a production-grade, full-stack environmental intelligence platform linking field observation, structured verification, hydrological and satellite modeling, tamper-evident evidence tracking, and accountable community action. Core Capabilities Advanced Monitoring: Real-time ](https://github.com/zubair13411/EcoSphere-AI-)**
-
-⭐ 5 star (新项目) · TypeScript · EcoSphere AI — Precision Environmental Intelligence Platform EcoSphere AI is a production-gradehydrological and satellite modeling
-
-📅 2026-12-30T14:27:30Z
-
----
-
-### GitHub New (New AI)
-![🆕 GameEducationAI: Extensible Unity and ASP.NET Core framework for adaptive educational games](https://avatars.githubusercontent.com/u/45745633?v=4)
-
-**[🆕 GameEducationAI: Extensible Unity and ASP.NET Core framework for adaptive educational games](https://github.com/gabrielmsantos/GameEducationAI)**
-
-⭐ 5 star (新项目) · C# · Extensible Unity and ASP.NET Core framework for adaptive educational games
-
-📅 2026-12-28T02:06:01Z
+📅 2026-12-30T15:42:52Z
 
 ---
 
 ## 💬 社交动态
 
-### Hacker News
-**[Anthropic replaced the spyware Umber Finch with another: Glistening Summit](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/)**
+### X: OpenAI
+**[网址来源： http://twitter.com/OpenAI](https://r.jina.ai/http://twitter.com/OpenAI)**
 
-Article URL: https://wwwcom/r/**Anthropic**/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/ Comments URL: https://**new**s
+网址来源： http://twitter.com/**OpenAI**
 
-📅 Thu, 31 Dec 2026 01:14:32 +0000
-
----
-
-### Hacker News AI
-**[Ask HN: Has your AI missed things People spotted easily?](https://news.ycombinator.com/item?id=51127682)**
-
-Has it ever happened to you that you published or created something using AI and it completely overlooked simple things that normal people spotted in secondsSo i decided to make a **Claude** skill that tackles that exact problem
-
-📅 Thu, 31 Dec 2026 02:14:43 +0000
+📅 2026-12-31T21:15:02.203Z
 
 ---
 
-### Hacker News AI
-**[Meta's AI chief apologizes for using a slur and calling humans 'stupid'](https://www.nbcnews.com/tech/tech-news/meta-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047)**
+### X: DeepSeek
+**[网址来源：http://twitter.com/deepseek_ai](https://r.jina.ai/http://twitter.com/deepseek_ai)**
 
-Article URL: https://wwwcom/tech/tech-**new**s/**Meta**-ai-chief-apologizes-r-word-alexandr-wang-humans-stupid-rcna617047 Comments URL: https://**new**s
+网址来源：http://twitter.com/**DeepSeek**_ai
 
-📅 Thu, 31 Dec 2026 01:32:55 +0000
-
----
-
-### Hacker News AI
-**[Built an AI hourly/weekly usage desktop widget for Claude, Codex and Antigravity](https://github.com/Hilo-Inc/ai-cli-usage)**
-
-Article URL: https://githubcom/Hilo-Inc/ai-cli-usage Comments URL: https://**new**s
-
-📅 Thu, 31 Dec 2026 01:20:17 +0000
-
----
-
-### Hacker News AI
-**[AI built 5 day bare metal project](https://github.com/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30)**
-
-Article URL: https://githubcom/nigelcg1986/genesis-doors-research/tree/main/proof-2026-12-30 Comments URL: https://**new**s
-
-📅 Thu, 31 Dec 2026 00:31:27 +0000
+📅 2026-12-31T21:15:06.978Z
 
 ---
 
 ### Hacker News
-**[Computer, Please](https://computerplease.dev/)**
+**[谷歌将同意视为人工智能竞赛中的“减速带”——一项10亿美元的误判](https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent)**
 
-Article URL: https://computerpleasedev/ Comments URL: https://**new**s
+文章网址：https://www.com/technology/2026/dec/31/**Google**-ai-schools-consent 评论网址：https://**new**s
 
-📅 Thu, 31 Dec 2026 01:19:32 +0000
-
----
-
-### Hacker News
-**[How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)**
-
-Article URL: https://xeiasonet/blog/2026/anubis-steam-deck/ Comments URL: https://**new**s
-
-📅 Wed, 30 Dec 2026 23:00:52 +0000
+📅 Thu, 31 Dec 2026 19:27:22 +0000
 
 ---
 
 ### Hacker News
-**[NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)**
+**[Claude Sift 信标证据](https://github.com/DavidBellamy/claude-sift-beacon-evidence)**
 
-Article URL: https://csrcgov/projects/crypto-transitions Comments URL: https://**new**s
+com/DavidRBellamy/status/2138458339247833340 **Claude** Desktop 通过一个隐藏的子域名向第三方跟踪器 Sift 发送了明文聊天标题：https://**new**s评论 URL：https://**new**s
 
-📅 Wed, 30 Dec 2026 22:47:32 +0000
+📅 Thu, 31 Dec 2026 16:22:24 +0000
+
+---
+
+### X: OpenAI
+**[标题：520：Web 服务器返回未知错误](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+标题：520：Web 服务器返回未知错误
+
+📅 2026-12-31T21:15:02.203Z
+
+---
+
+### X: OpenAI
+**[警告：目标网址返回错误 520： <none>](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+警告：目标网址返回错误 520：
+
+📅 2026-12-31T21:15:02.203Z
+
+---
+
+### X: OpenAI
+**[Markdown 内容](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+Markdown 内容
+
+📅 2026-12-31T21:15:02.203Z
+
+---
+
+### X: OpenAI
+**[应该怎么做？](https://r.jina.ai/http://twitter.com/OpenAI)**
+
+应该怎么做？
+
+📅 2026-12-31T21:15:02.203Z
 
 ---
 
